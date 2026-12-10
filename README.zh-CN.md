@@ -24,7 +24,7 @@
 
 1. **打开 Cuty AI。** 进入 [Cuty AI 的 HappyWan 页面](https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=quickstart&utm_term=zh-CN)。
 2. **选择 HappyWan。** 在视频工作室的模型里选 HappyWan（上面的链接已经为你选好）。
-3. **粘贴提示词。** 从下面任意一条复制提示词，粘贴进去，按提示词的时间轴选好时长，然后点生成。
+3. **粘贴提示词。** 从下面任意一条复制提示词，粘贴进去，按提示词的时间轴选好时长（Cuty AI 上最长 45 秒），然后点生成。
 
 **使用提示**
 

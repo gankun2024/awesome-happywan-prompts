@@ -24,7 +24,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 
 1. **Open Cuty AI.** Go to the [HappyWan page on Cuty AI](https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=quickstart).
 2. **Pick HappyWan.** Make sure HappyWan is the selected model in the video studio (the link above opens it for you).
-3. **Paste the prompt.** Copy any prompt below, paste it in, choose a duration that fits its timeline, and generate.
+3. **Paste the prompt.** Copy any prompt below, paste it in, choose a duration that fits its timeline (up to 45 seconds on Cuty AI), and generate.
 
 **Tips for using the prompts**
 
