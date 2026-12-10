@@ -14,6 +14,21 @@
 
 </div>
 
+## 精选预览
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="#p02"><img src="assets/showcase/p02.gif" width="280" alt="小狐狸与北极熊（时间轴故事）"></a><br><a href="#p02"><b>#2 小狐狸与北极熊（时间轴故事）</b></a><br><sub><code>@NoOneIsHere2603</code></sub></td>
+<td align="center" width="33%"><a href="#p19"><img src="assets/showcase/p19.gif" width="280" alt="燃烧集装箱港口：巨型机器人大战海怪（18 个镜头）"></a><br><a href="#p19"><b>#19 燃烧集装箱港口：巨型机器人大战海怪（18 个镜头）</b></a><br><sub><code>@MadMax_Series</code></sub></td>
+<td align="center" width="33%"><a href="#p28"><img src="assets/showcase/p28.gif" width="280" alt="粗粝健身房一镜到底舞蹈（照片作为角色）"></a><br><a href="#p28"><b>#28 粗粝健身房一镜到底舞蹈（照片作为角色）</b></a><br><sub><code>@tarumainfo</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="#p32"><img src="assets/showcase/p32.gif" width="280" alt="香水短视频广告：角色设定图 + 产品图"></a><br><a href="#p32"><b>#32 香水短视频广告：角色设定图 + 产品图</b></a><br><sub><code>@dantedelao89</code></sub></td>
+<td align="center" width="33%"><a href="#p39"><img src="assets/showcase/p39.gif" width="280" alt="竖屏时尚视频，30 秒（电梯门）"></a><br><a href="#p39"><b>#39 竖屏时尚视频，30 秒（电梯门）</b></a><br><sub><code>@SerJArt7trp</code></sub></td>
+<td align="center" width="33%"><a href="#p48"><img src="assets/showcase/p48.gif" width="280" alt="沉没剧院中的对决（15 个镜头不停歇的法术战斗）"></a><br><a href="#p48"><b>#48 沉没剧院中的对决（15 个镜头不停歇的法术战斗）</b></a><br><sub><code>@CHAseUnre</code></sub></td>
+</tr>
+</table>
+
 ## 简介
 
 这是一份精选的 **HappyWan 提示词合集**，共 50 条，覆盖 **AI 视频提示词**的主要玩法：**文生视频（text-to-video）**、**参考生视频（reference-to-video）**、图生视频和**多镜头（multi-shot）**叙事。提示词来自创作者的帖子和提示词指南，收集于 HappyWan 上线后的头几天（2026-12-05 至 12-10），每条都对照原文核对并署名。很多条目附有创作者视频的循环预览。
@@ -26,6 +41,8 @@
 2. **选择 HappyWan。** 在视频工作室的模型里选 HappyWan（上面的链接已经为你选好）。
 3. **粘贴提示词。** 从下面任意一条复制提示词，粘贴进去，按提示词的时间轴选好时长（Cuty AI 上最长 45 秒），然后点生成。
 
+**为什么选 Cuty AI：** HappyWan 和其他顶级 AI 视频模型，都在 Cuty AI 一个平台上。
+
 **使用提示**
 
 - 提示词里出现 `{image1}`、`@image1`、`Image 1`、`[ref N]` 或 `<<<image_N>>>` 时，说明需要你按顺序上传参考图（有的还需要视频或音频参考）。
@@ -35,6 +52,22 @@
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=quickstart&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%BF%90%E8%A1%8C%E8%BF%99%E4%BA%9B%E6%8F%90%E7%A4%BA%E8%AF%8D_%E2%86%92-7C3AED?style=for-the-badge" alt="在 Cuty AI 上运行这些提示词"></a></p>
 
 ## 目录
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="#cat1"><img src="assets/covers/thumbs/cat1-cinematic.jpg" width="400" alt="电影感与多镜头叙事"></a><br><a href="#cat1"><b>电影感与多镜头叙事 (16)</b></a></td>
+<td align="center" width="33%"><a href="#cat2"><img src="assets/covers/thumbs/cat2-action.jpg" width="400" alt="动作、生物与物理"></a><br><a href="#cat2"><b>动作、生物与物理 (10)</b></a></td>
+<td align="center" width="33%"><a href="#cat3"><img src="assets/covers/thumbs/cat3-dance.jpg" width="400" alt="角色、舞蹈与音乐 MV"></a><br><a href="#cat3"><b>角色、舞蹈与音乐 MV (2)</b></a></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="#cat4"><img src="assets/covers/thumbs/cat4-reference.jpg" width="400" alt="参考与复刻（角色设定图、产品、动作、音频）"></a><br><a href="#cat4"><b>参考与复刻（角色设定图、产品、动作、音频） (7)</b></a></td>
+<td align="center" width="33%"><a href="#cat5"><img src="assets/covers/thumbs/cat5-ugc.jpg" width="400" alt="UGC、广告与产品"></a><br><a href="#cat5"><b>UGC、广告与产品 (8)</b></a></td>
+<td align="center" width="33%"><a href="#cat6"><img src="assets/covers/thumbs/cat6-anime.jpg" width="400" alt="动漫与风格化"></a><br><a href="#cat6"><b>动漫与风格化 (7)</b></a></td>
+</tr>
+</table>
+
+<details>
+<summary>全部 50 条提示词</summary>
 
 **电影感与多镜头叙事** (16)
 
@@ -108,7 +141,11 @@
 - [致谢](#credits)
 - [参与贡献](#contributing)
 
+</details>
+
 <br>
+
+<a id="cat1"></a>
 
 ## 电影感与多镜头叙事
 
@@ -125,8 +162,25 @@
 **备注：** 30 秒多镜头故事，带连续性约束和负面限制。  
 **X 数据：** ♥ 176 · ↻ 48 · 🔖 6 · 👁 14.8K
 
-<p align="center"><img src="assets/gifs/p01.gif" width="480" alt="末日营地大门对峙（9 个镜头，30 秒）"></p>
+<p align="center"><img src="assets/gifs/p01.gif" width="400" alt="末日营地大门对峙（9 个镜头，30 秒）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@doctorwasif</code>，2026-12-09</sub></p>
+
+```text
+30-second realistic post-apocalyptic survival drama. At a ruined town's fortified scrap-metal gate beside a rusted yellow school bus, an injured bearded stranger runs toward safety as infected survivors chase him through the mist.
+
+Mara, a short-haired woman in an olive jacket holding a metal rod, watches from the bus rooftop platform.
+
+Sequence:
+0–3s: Stranger runs toward the gate, infected crowd behind.
+3–6s: Mara notices him, gripping her rod.
+6–10s: He pounds the gate: "Open up! Please!"
+10–13s: Infected approach closer; Mara hesitates.
+13–17s: He removes loose cloth from his left arm, revealing a minor scratch: "It's just a scratch!"
+...
+```
+
+<details>
+<summary>展开完整提示词（205 词）</summary>
 
 ```text
 30-second realistic post-apocalyptic survival drama. At a ruined town's fortified scrap-metal gate beside a rusted yellow school bus, an injured bearded stranger runs toward safety as infected survivors chase him through the mist.
@@ -149,6 +203,8 @@ Continuity: Mara stays on the platform until Shot 7, then uses the ladder. Stran
 Style: Cinematic realism, handheld movement, cold mist, muted colors, golden sunrise, film grain. Natural sound only: footsteps, breathing, wind, crows and distant groans. No subtitles, music or reverse motion.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p01&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -162,8 +218,28 @@ Style: Cinematic realism, handheld movement, cold mist, muted colors, golden sun
 **备注：** 每 3 秒一个节拍，结尾有一句情绪收束。  
 **X 数据：** ♥ 122 · ↻ 2 · 🔖 8 · 👁 8K
 
-<p align="center"><img src="assets/gifs/p02.gif" width="480" alt="小狐狸与北极熊（时间轴故事）"></p>
+<p align="center"><img src="assets/gifs/p02.gif" width="400" alt="小狐狸与北极熊（时间轴故事）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@NoOneIsHere2603</code>，2026-12-09</sub></p>
+
+```text
+0–3 SEC — LOST IN THE SNOWSTORM
+
+A tiny orange fox cub struggles through a massive snowstorm in an endless frozen forest. Strong winds blow snow across its face. The little fox looks frightened and exhausted. It suddenly collapses beside a snow-covered tree.
+
+3–6 SEC — THE GIANT APPEARS
+
+A huge polar bear slowly emerges from behind the snowy trees. The camera shows its enormous paws approaching the tiny fox. The bear gently lowers its head and carefully sniffs the little animal.
+
+6–9 SEC — AN UNEXPECTED FRIENDSHIP
+
+The polar bear notices the fox shivering. It gently lies down beside the little cub, protecting it from the freezing wind with its enormous body. The fox slowly opens its eyes.
+
+9–12 SEC — THE JOURNEY BEGINS
+...
+```
+
+<details>
+<summary>展开完整提示词（480 词）</summary>
 
 ```text
 0–3 SEC — LOST IN THE SNOWSTORM
@@ -223,6 +299,8 @@ No anime, no cartoon style, no human characters, no clothing, no accessories, no
 Final emotion: Sometimes the most unexpected friendship becomes the most beautiful adventure.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p02&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -236,8 +314,20 @@ Final emotion: Sometimes the most unexpected friendship becomes the most beautif
 **备注：** 30 秒，一次生成。原帖第一行解释了 [ref N] 的写法。  
 **X 数据：** ♥ 1 · ↻ 0 · 🔖 0 · 👁 114
 
-<p align="center"><img src="assets/gifs/p03.gif" width="432" alt="一镜到底的黑色喜剧（30 秒，角色 + 场景设定图）"></p>
+<p align="center"><img src="assets/gifs/p03.gif" width="360" alt="一镜到底的黑色喜剧（30 秒，角色 + 场景设定图）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@machina9000</code>，2026-12-08</sub></p>
+
+```text
+30-second live-action dark comedy scene, one continuous generation, 16:9, realistic cinematic footage shot on ARRI Alexa 35, natural motivated light, handheld energy, oblique angles, depth in layers, never symmetrical, every shot has a motivated camera move. English dialogue only, clear lip-sync with faces visible when they speak. NO background music, only diegetic sound: engine roar, wind howl, alarms, screams, rattling bins, cans. NO on-screen text, captions, subtitles or name labels anywhere.
+
+CHARACTERS (match the references exactly; exactly ONE of each, no look-alikes, no duplicates):
+DORIS = [ref 1], flight attendant, perfectly calm and deadpan the whole time.
+GARY = [ref 2], panicking passenger, aisle seat in the middle of the cabin.
+...
+```
+
+<details>
+<summary>展开完整提示词（655 词）</summary>
 
 ```text
 30-second live-action dark comedy scene, one continuous generation, 16:9, realistic cinematic footage shot on ARRI Alexa 35, natural motivated light, handheld energy, oblique angles, depth in layers, never symmetrical, every shot has a motivated camera move. English dialogue only, clear lip-sync with faces visible when they speak. NO background music, only diegetic sound: engine roar, wind howl, alarms, screams, rattling bins, cans. NO on-screen text, captions, subtitles or name labels anywhere.
@@ -261,6 +351,8 @@ CONTINUITY RULES: The plane is crashing for the whole scene. Inside, the cabin i
 25-30s: Low angle at Doris's jump seat by the FRONT door, wind still howling through the cabin: Doris sits, buckles a bright orange parachute pack onto her chest and smooths her scarf. Gary staggers into frame, furious: "Where's MY parachute?" Doris gives a tiny sweet smile: "Premium Plus." Sharp cut to black on a heavy impact thud.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p03&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -274,8 +366,22 @@ CONTINUITY RULES: The plane is crashing for the whole scene. Inside, the cabin i
 **备注：** 30 秒，16:9，无剪辑。  
 **X 数据：** ♥ 4 · ↻ 1 · 🔖 0 · 👁 67
 
-<p align="center"><img src="assets/gifs/p04.gif" width="480" alt="一镜到底 FPV 无人机：老鹰与古董钥匙"></p>
+<p align="center"><img src="assets/gifs/p04.gif" width="400" alt="一镜到底 FPV 无人机：老鹰与古董钥匙"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@Kiber_Alla</code>，2026-12-09</sub></p>
+
+```text
+30 seconds, 16:9, one continuous FPV drone shot with no cuts, from the first frame to the last. A golden eagle snatches an antique key from a woman's hand and carries it across a magical sunny town on the Amalfi coast. The FPV drone chases it, loses it over the rooftops, flies on alone past a string of little stories, and finds the eagle again just as it drops the key into the hand of a man sitting on a balcony on the other side of the bay.
+
+THE KEY
+An old ornate brass key about the length of a hand, with a loop of red silk ribbon tied to its bow. It stays clearly visible in the eagle's talons whenever the eagle is in the frame.
+
+DIALOGUE RULES
+Spoken lines are marked 「 」. The woman's shouts are an OFF-SCREEN VOICE: they are heard, but her face and mouth are never seen. No subtitles and no text anywhere in the frame.
+...
+```
+
+<details>
+<summary>展开完整提示词（1,296 词）</summary>
 
 ```text
 30 seconds, 16:9, one continuous FPV drone shot with no cuts, from the first frame to the last. A golden eagle snatches an antique key from a woman's hand and carries it across a magical sunny town on the Amalfi coast. The FPV drone chases it, loses it over the rooftops, flies on alone past a string of little stories, and finds the eagle again just as it drops the key into the hand of a man sitting on a balcony on the other side of the bay.
@@ -312,6 +418,8 @@ STRICT RULES
 One continuous shot from the first to the last frame. The eagle has exactly two wings and two legs, never touches or comes close to anything on its way, and the key with the red ribbon never leaves its talons until the man catches it. No ropes, wires, laundry lines or bells along the flight path. The gargoyle's eyes are plain carved stone with no light in them. The man at the end is one whole person seen from behind, and the hand that catches the key is clearly his own. People in the little stories are seen only from the side, from behind or far away, and only for a moment; no close-up faces of people anywhere. The woman is only heard, never seen except for her hand in the first shot. No text, no subtitles, no logos, no rain, no frozen first or last frame.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p04&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -325,8 +433,20 @@ One continuous shot from the first to the last frame. The eagle has exactly two 
 **备注：** 30 秒，2.39:1，明暗对照光，同步对白。  
 **X 数据：** ♥ 7 · ↻ 1 · 🔖 4 · 👁 1.1K
 
-<p align="center"><img src="assets/gifs/p05.gif" width="480" alt="细腻心理剧：马克与埃琳娜（30 秒，原生对白）"></p>
+<p align="center"><img src="assets/gifs/p05.gif" width="400" alt="细腻心理剧：马克与埃琳娜（30 秒，原生对白）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@khangnguyen_ai</code>，2026-12-08</sub></p>
+
+```text
+Generate a 30-second, cinematic realism, native synchronized dialogue short dramatic scene.
+Aspect ratio: 2.39:1 widescreen, 24fps cinematic aesthetic, subtle 35mm film grain, shallow depth of field.
+Setting: A dimly lit, upscale urban apartment living room at night. Rain streaks on the floor-to-ceiling windows behind them; cold blue ambient city lights mix with a warm, single overhead tungsten lamp creating high-contrast chiaroscuro lighting.
+Tone: Intimate psychological drama, suppressed resentment boiling over into a quiet, devastating confession. No theatrical melodrama; relies strictly on micro-expressions, pacing, subtle breathing, and eye contact.
+Man (Mark): 36 years old, Caucasian, sharp jawline, stubble, messy dark hair, wearing a loosened black tie and crumpled white dress shirt. Deep, fatigued baritone voice.
+...
+```
+
+<details>
+<summary>展开完整提示词（806 词）</summary>
 
 ```text
 Generate a 30-second, cinematic realism, native synchronized dialogue short dramatic scene.
@@ -377,6 +497,8 @@ Mark: Cold, resonant, gravelly low-register baritone with an abrupt spike in ten
 Elena: Dynamic emotional trajectory: Sharp defensive counter-attack -> Pained self-vindication -> Voice cracking on core vulnerability -> Weeping, breathless confession.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p05&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -390,8 +512,21 @@ Elena: Dynamic emotional trajectory: Sharp defensive counter-attack -> Pained se
 **备注：** 45 秒，9:16，1080p，24 次硬切；作者称整条视频成本 0.90 美元。  
 **X 数据：** ♥ 1 · ↻ 0 · 🔖 0 · 👁 136
 
-<p align="center"><img src="assets/gifs/p06.gif" width="236" alt="24 镜头竖屏短片（服装设定图 + 场景参考）"></p>
+<p align="center"><img src="assets/gifs/p06.gif" width="224" alt="24 镜头竖屏短片（服装设定图 + 场景参考）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@Ottermind_ai</code>，2026-12-09</sub></p>
+
+```text
+=== FORMAT ===
+45 seconds, 9:16 vertical, cinematic live action, 1080p, 24 fps cadence, 35mm lens character, shallow depth of field, fine film grain. Twenty-four shots joined only by hard cuts: no dissolves, no transitions, no speed ramps, no montage overlays. Every shot is on a locked-off camera. The only camera motion in the entire film is a very slow push-in on three shots, noted below.
+
+=== REFERENCE IMAGES ===
+IMAGE 1 — the female lead in her rainy-street costume, presented as a four-panel character sheet. Take her face from the top-left panel only and her clothing from the full-body panels. Ignore all panel seams, the duplicated figures, the grey backdrop and any printed lettering.
+IMAGE 2 — the same woman in her office costume, same sheet layout, same rule.
+...
+```
+
+<details>
+<summary>展开完整提示词（1,684 词）</summary>
 
 ```text
 === FORMAT ===
@@ -464,6 +599,8 @@ Heavy rain, rain on the umbrella canopy (duller and louder than on fabric), heel
 No on-screen text, subtitles, captions, watermarks or logos. No faces from any source footage. No costume changes within a shot. The rain never stops in Act I. The burgundy coat never drifts to khaki, camel, beige or black; the plaid scarf never disappears. No third character in close-up. No slow motion, no drone moves, no whip pans, no split screens. No recognizable city landmark. No glossy skin, no beauty filter.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p06&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -484,6 +621,18 @@ A 45-second sequence from a nature documentary film: in the Altai mountains at d
 Characters: AIGERIM, a 14-year-old girl with rosy wind-burnt cheeks, fox-fur hat, embroidered red wool coat, thick leather glove; her golden eagle, dark brown with golden nape, leather hood.
 
 Look: 35mm documentary cinema, low golden sunrise, frost, breath vapour, vast snowy peaks, real textures. Camera: tight, intimate and always moving with purpose: wide-angle lenses (18-24mm) held inches from faces and hands, or long lenses compressing tightly on the action; real operator energy, physical handheld and Steadicam, decisive fast moves timed to the action, real focus pulls, strong natural motion blur, shallow depth of field, so it feels like real footage shot on set, never like CGI.
+...
+```
+
+<details>
+<summary>展开完整提示词（348 词）</summary>
+
+```text
+A 45-second sequence from a nature documentary film: in the Altai mountains at dawn, a young eagle huntress on horseback releases her golden eagle, and the camera flies with it.
+
+Characters: AIGERIM, a 14-year-old girl with rosy wind-burnt cheeks, fox-fur hat, embroidered red wool coat, thick leather glove; her golden eagle, dark brown with golden nape, leather hood.
+
+Look: 35mm documentary cinema, low golden sunrise, frost, breath vapour, vast snowy peaks, real textures. Camera: tight, intimate and always moving with purpose: wide-angle lenses (18-24mm) held inches from faces and hands, or long lenses compressing tightly on the action; real operator energy, physical handheld and Steadicam, decisive fast moves timed to the action, real focus pulls, strong natural motion blur, shallow depth of field, so it feels like real footage shot on set, never like CGI.
 
 0-7s: Long-lens handheld snapping tight on Aigerim's face as she rides at a gallop along a snowy ridge, breath steaming, the hooded eagle on her raised fist.
 7-13s: Fast dolly-in to extreme close-up as her gloved fingers pull the leather hood off. The eagle's golden eye opens, pupil tightening in the sunlight.
@@ -496,6 +645,8 @@ Sound: wind, hooves on frozen snow, leather creaking, the eagle's sharp cry, roa
 
 Use hard cuts only between shots, no morphing or dissolves. Keep every character identical in every shot. No subtitles, no captions, no on-screen text, no readable words, no logos, no brand names, no watermarks.
 ```
+
+</details>
 
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p07&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
@@ -520,6 +671,21 @@ Look: authentic 1989 VHS camcorder footage, 4:3, soft blurry image, colour bleed
 
 0-8s: The camcorder pushes in close to Lily's face over the candles: a sunny suburban backyard, balloons, kids running. Lily blows out seven candles; everybody claps.
 8-15s: The camcorder whips to Mom laughing, then to the dog stealing a hot dog.
+...
+```
+
+<details>
+<summary>展开完整提示词（266 词）</summary>
+
+```text
+A 45-second home video recorded on a VHS camcorder in 1989: a family filming a child's birthday party in the backyard when something huge passes in the sky.
+
+Characters: The DAD (behind the camera, only his voice), LILY, a girl turning seven with a paper crown, MOM, in a pastel sweater.
+
+Look: authentic 1989 VHS camcorder footage, 4:3, soft blurry image, colour bleed, tracking lines, date stamp in the corner reading 'JUN 17 1989', auto-focus hunting, handheld.
+
+0-8s: The camcorder pushes in close to Lily's face over the candles: a sunny suburban backyard, balloons, kids running. Lily blows out seven candles; everybody claps.
+8-15s: The camcorder whips to Mom laughing, then to the dog stealing a hot dog.
 15-22s: All the kids suddenly stop and look up. The camcorder jerks fast up to the sky.
 22-32s: The dad runs a few steps, camcorder bouncing, zooming in hard: a gigantic silent triangular craft with soft white lights slides over the houses, so big it covers the whole sky; the auto-focus hunts.
 32-40s: The camcorder snaps back down to the balloons and follows them up; the image distorts with tracking lines; balloons drift up toward the craft.
@@ -529,6 +695,8 @@ Sound: camcorder hiss, kids laughing, birthday cheers, a dog barking, then sudde
 
 Use hard cuts only between shots, no morphing or dissolves. Keep every character identical in every shot. No subtitles, no captions, no on-screen text, no logos, no watermarks.
 ```
+
+</details>
 
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p08&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
@@ -550,6 +718,18 @@ A 45-second sequence from a fantasy film: at night, a girl glides on a small boa
 Characters: MEI, a 12-year-old girl, short black bob, oversized indigo jacket, a paper lantern in her hand.
 
 Look: 35mm cinema, warm lantern light reflected on black water, mist, deep blues and amber, real faces and textures, never cartoonish. Camera: tight, intimate and always moving with purpose: wide-angle lenses (18-24mm) held inches from faces and hands, or long lenses compressing tightly on the action; real operator energy, physical handheld and Steadicam, decisive fast moves timed to the action, real focus pulls, strong natural motion blur, shallow depth of field, so it feels like real footage shot on set, never like CGI.
+...
+```
+
+<details>
+<summary>展开完整提示词（339 词）</summary>
+
+```text
+A 45-second sequence from a fantasy film: at night, a girl glides on a small boat through a floating lantern market on a vast lake, where the stalls float on the backs of giant sleeping turtles.
+
+Characters: MEI, a 12-year-old girl, short black bob, oversized indigo jacket, a paper lantern in her hand.
+
+Look: 35mm cinema, warm lantern light reflected on black water, mist, deep blues and amber, real faces and textures, never cartoonish. Camera: tight, intimate and always moving with purpose: wide-angle lenses (18-24mm) held inches from faces and hands, or long lenses compressing tightly on the action; real operator energy, physical handheld and Steadicam, decisive fast moves timed to the action, real focus pulls, strong natural motion blur, shallow depth of field, so it feels like real footage shot on set, never like CGI.
 
 0-7s: Camera skimming just above the black water, then dipping halfway under the surface, as Mei's little boat glides into the mist toward hundreds of lights.
 7-14s: Steadicam close behind her shoulder as the boat passes between giant turtle shells carrying wooden stalls, steam rising from noodle pots, lanterns swaying.
@@ -562,6 +742,8 @@ Sound: water lapping, distant chatter and sizzling food, wind chimes, plucked st
 
 Use hard cuts only between shots, no morphing or dissolves. Keep every character identical in every shot. No subtitles, no captions, no on-screen text, no readable words, no logos, no brand names, no watermarks.
 ```
+
+</details>
 
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p09&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
@@ -698,6 +880,8 @@ Sound: rain fading into a gentle piano melody, ending with guests applauding.
 
 <br>
 
+<a id="cat2"></a>
+
 ## 动作、生物与物理
 
 <p align="center"><img src="assets/covers/cat2-action.jpg" alt="动作、生物与物理" width="100%"></p>
@@ -713,8 +897,28 @@ Sound: rain fading into a gentle piano melody, ending with guests applauding.
 **备注：** 30 秒追车；[Style] / 时间轴结构。  
 **X 数据：** ♥ 45 · ↻ 0 · 🔖 7 · 👁 2.7K
 
-<p align="center"><img src="assets/gifs/p17.gif" width="480" alt="冰封狂飙：黄车对绿车冰湖追逐"></p>
+<p align="center"><img src="assets/gifs/p17.gif" width="400" alt="冰封狂飙：黄车对绿车冰湖追逐"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@NoOneIsHere2603</code>，2026-12-09</sub></p>
+
+```text
+FROZEN FURY — YELLOW VS GREEN
+
+30-Second Cinematic Ice Lake Car Chase
+
+[Style]
+
+Ultra-realistic Hollywood racing film, high-end automotive cinematography, 4K visuals, realistic vehicle physics, breathtaking frozen landscapes, dynamic drone shots, cinematic slow motion, dramatic lighting, detailed ice reflections, snow particles and realistic engine sounds.
+
+Cars and Drivers:
+
+Yellow Beast: Bright metallic yellow supercar, aggressive aerodynamic body, black racing wheels, black spoiler, powerful engine. Driver wearing a black racing helmet.
+
+Green Phantom: Emerald metallic green supercar, aggressive sports design, black racing wheels, large rear spoiler. Driver wearing a dark green racing helmet.
+...
+```
+
+<details>
+<summary>展开完整提示词（571 词）</summary>
 
 ```text
 FROZEN FURY — YELLOW VS GREEN
@@ -820,6 +1024,8 @@ Powerful supercar engine roars, turbo acceleration, tyre friction on ice, sharp 
 Preserve the exact yellow and green car designs, body shapes, spoilers, wheels, paint colors and driver identities in every shot.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p17&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -833,8 +1039,16 @@ Preserve the exact yellow and green car designs, body shapes, spoilers, wheels, 
 **备注：** 720p，16:9，20 秒，开启音频（据原帖）。原帖文案是日文，提示词本身是英文。  
 **X 数据：** ♥ 0 · ↻ 0 · 🔖 0 · 👁 120
 
-<p align="center"><img src="assets/gifs/p18.gif" width="432" alt="东京湾大桥灾难（无参考图）"></p>
+<p align="center"><img src="assets/gifs/p18.gif" width="400" alt="东京湾大桥灾难（无参考图）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@aru_ai_sns</code>，2026-12-08</sub></p>
+
+```text
+Gritty 35mm documentary and IMAX live-action disaster film footage shot during a violent nocturnal rainstorm on a towering Tokyo Bay suspension bridge choked with stalled traffic, cinematic 24fps motion, heavy rain droplets and glowing embers striking the camera lens, wet asphalt reflections of red brake lights and lightning flashes, crushing real-world physical mass and inertia. STRICTLY ZERO readable road signs, ZERO license plate text, ZERO logos, ZERO billboards, ZERO subtitles, ZERO watermark, ZERO spoken dialogue. The exact same colossal 120-meter black volcanic basalt sea kaiju with three jagged swept-back head horns, glowing amber eyes, massive barnacle-crusted shoulders, smoldering molten-amber chest fissures, and thick black smoke still trailing from its wounded left shoulder (NO neon cyan glow).
+...
+```
+
+<details>
+<summary>展开完整提示词（561 词）</summary>
 
 ```text
 Gritty 35mm documentary and IMAX live-action disaster film footage shot during a violent nocturnal rainstorm on a towering Tokyo Bay suspension bridge choked with stalled traffic, cinematic 24fps motion, heavy rain droplets and glowing embers striking the camera lens, wet asphalt reflections of red brake lights and lightning flashes, crushing real-world physical mass and inertia. STRICTLY ZERO readable road signs, ZERO license plate text, ZERO logos, ZERO billboards, ZERO subtitles, ZERO watermark, ZERO spoken dialogue. The exact same colossal 120-meter black volcanic basalt sea kaiju with three jagged swept-back head horns, glowing amber eyes, massive barnacle-crusted shoulders, smoldering molten-amber chest fissures, and thick black smoke still trailing from its wounded left shoulder (NO neon cyan glow).
@@ -847,6 +1061,8 @@ Gritty 35mm documentary and IMAX live-action disaster film footage shot during a
 
 [15s-20s] SHOT 4 — APOCALYPTIC VOLCANIC BREATH SHOCKWAVE FINALE: Hard cut to tight low-angle handheld shot framed down the wrecked car-strewn suspension bridge straight at the towering three-horned black basalt kaiju silhouetted by lightning. The titan unleashes an apocalyptic thunderous roar and blasts a blinding torrent of searing molten-orange volcanic fire and acoustic shockwave across the bay—shattering every remaining car windshield and streetlamp along the bridge in a chain-reaction of glittering glass and fireballs, knocking the camera violently backward through rain spray, embers, and blinding orange flash! Audio: earth-shattering monstrous sub-bass roar, cataclysmic volcanic firestorm blast, shattering chorus of car glass cutting sharply into storm rain and ringing silence.
 ```
+
+</details>
 
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p18&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
@@ -861,8 +1077,20 @@ Gritty 35mm documentary and IMAX live-action disaster film footage shot during a
 **备注：** 45 秒，18 次硬切，2.39:1。  
 **X 数据：** ♥ 24 · ↻ 1 · 🔖 7 · 👁 613
 
-<p align="center"><img src="assets/gifs/p19.gif" width="480" alt="燃烧集装箱港口：巨型机器人大战海怪（18 个镜头）"></p>
+<p align="center"><img src="assets/gifs/p19.gif" width="400" alt="燃烧集装箱港口：巨型机器人大战海怪（18 个镜头）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@MadMax_Series</code>，2026-12-09</sub></p>
+
+```text
+[OVERALL]
+Live-action giant-robot-versus-sea-monster battle at night in a storm, inside a burning container port, heavy and physical like real machinery. 45 seconds, 18 shots, hard cuts only, every cut on a whole second. Pacing builds from the robot getting back up, to both giants charging, to one huge thruster-powered punch that knocks the creature down. 2.39:1 widescreen.
+
+[SUBJECTS]
+The robot: an 80-meter humanoid war machine, dark navy steel armor with scratched paint and white hazard markings, a single glowing amber visor, a round turbine in its chest glowing orange-red, searchlights on its shoulders. Its armor is dented and wet. It moves with weight: every step crushes shipping containers. Its design stays identical in every shot.
+...
+```
+
+<details>
+<summary>展开完整提示词（1,013 词）</summary>
 
 ```text
 [OVERALL]
@@ -909,6 +1137,8 @@ Photorealistic live-action blockbuster, smoke and haze, wet reflective surfaces,
 No subtitles. No on-screen text. No slow motion. No daylight. No energy beams. No cartoon or anime look. No extra robots or creatures.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p19&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -930,12 +1160,25 @@ Photorealistic cinematic first-person POV from the driver's seat of Santa's wood
 
 Shot progression, continuous:
 [Start] Swooping low over a snowy winter city at blue-hour dusk, warm yellow windows glowing, rooftops dusted with snow, chimney smoke curling, streets with string lights and Christmas decorations far below. The sleigh banks left and right, weaving in and out between tall brick and glass buildings, narrowly skimming past skyscraper corners and between apartment blocks, rooftops and water towers streaking past, falling snowflakes whipping toward the camera, strong sense of speed.
+...
+```
+
+<details>
+<summary>展开完整提示词（345 词）</summary>
+
+```text
+Photorealistic cinematic first-person POV from the driver's seat of Santa's wooden sleigh at dusk, one continuous unbroken flying shot, handheld-steady camera at eye level. In the foreground bottom of frame: red leather-gloved hands holding the leather reins, the polished gold-trimmed sleigh front rail and curved runners. Ahead, a team of eight reindeer in leather harness with brass bells gallop through the air, antlers silhouetted, breath steaming, hooves kicking, harness straps swaying, a faint soft glow of lantern light on the lead reindeer.
+
+Shot progression, continuous:
+[Start] Swooping low over a snowy winter city at blue-hour dusk, warm yellow windows glowing, rooftops dusted with snow, chimney smoke curling, streets with string lights and Christmas decorations far below. The sleigh banks left and right, weaving in and out between tall brick and glass buildings, narrowly skimming past skyscraper corners and between apartment blocks, rooftops and water towers streaking past, falling snowflakes whipping toward the camera, strong sense of speed.
 [Middle] The city falls away as the sleigh glides out over a vast calm frozen-edged lake, mirror-like water reflecting the purple-orange twilight sky and the silhouettes of the reindeer, the sleigh runners almost touching the surface and kicking up a fine mist of spray, distant pine-covered shores and mountains.
 [Later] Rolling snow-covered farmland opens ahead: patchwork fields, wooden fences, red barns, silos, a few glowing farmhouse windows, snow-laden evergreen trees, the sleigh descending gently and slowing.
 [End] The reindeer gently slow and land softly on the snow-covered pitched rooftop of a farmhouse beside a brick chimney, the sleigh runners settling into deep fresh snow with a soft puff of powder, the camera settling to a gentle stop, bells jingling softly, the final frames hold still with the glowing barn and snowy fields ahead.
 
 Realistic lighting, natural motion blur, volumetric snow in the air, filmic color grade, fine film grain, shallow atmospheric haze, photoreal fur and leather textures. Audio: whooshing wind, jingling sleigh bells, galloping hoofbeats in air, soft landing thump on snow. No text, no logos, no cartoon or animation style, no extra cuts, no distorted reindeer anatomy.
 ```
+
+</details>
 
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p20&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
@@ -950,8 +1193,17 @@ Realistic lighting, natural motion blur, volumetric snow in the air, filmic colo
 **备注：** 45 秒，照片级写实，雨景，激进剪辑。  
 **X 数据：** ♥ 1 · ↻ 0 · 🔖 0 · 👁 116
 
-<p align="center"><img src="assets/gifs/p21.gif" width="384" alt="暴雨纽约科幻怪兽动作（45 秒，快速硬切）"></p>
+<p align="center"><img src="assets/gifs/p21.gif" width="360" alt="暴雨纽约科幻怪兽动作（45 秒，快速硬切）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@EccentrismArt</code>，2026-12-08</sub></p>
+
+```text
+Cinematic 45-second big-budget sci-fi action sequence, photoreal with flawless visual effects, fast aggressive editing with rapid hard cuts. Stormy night in New York City, heavy rain. Gritty, desaturated grade with crushed blacks, wet reflective streets, sodium-orange streetlights, cold white searchlights cutting through rain and smoke. Shot handheld by a camera operator caught in the chaos: shaky, reactive framing, fast reframes, rain and grime on the lens, motion blur, focus that hunts, real lens flares. Helicopter shots have rotor vibration and banking drift. Feels like real footage, not CGI.
+THE MONSTER: @img2 @img1 a 175-foot-tall hunched, two-legged creature with mottled red-gray skin hide slick with rain, rows of thin needle-like spikes down its back and tail, long arms with heavy clawed hands, jagged-toothed jaw, glowing red eyes, and tail. Taller than the Statue. The monster doesnt sound human, sounds guttural and snarling.
+...
+```
+
+<details>
+<summary>展开完整提示词（633 词）</summary>
 
 ```text
 Cinematic 45-second big-budget sci-fi action sequence, photoreal with flawless visual effects, fast aggressive editing with rapid hard cuts. Stormy night in New York City, heavy rain. Gritty, desaturated grade with crushed blacks, wet reflective streets, sodium-orange streetlights, cold white searchlights cutting through rain and smoke. Shot handheld by a camera operator caught in the chaos: shaky, reactive framing, fast reframes, rain and grime on the lens, motion blur, focus that hunts, real lens flares. Helicopter shots have rotor vibration and banking drift. Feels like real footage, not CGI.
@@ -973,6 +1225,8 @@ THE GENERAL: older general in his 60s, gray stubble, lined face, combat helmet w
 00:26-00:28: Hard cut to: Handheld shot behind the General and the soldier at the seawall as the Statue of Liberty wades past through the water toward the city. A wave crashes over the sandbags and drenches them.
 00:28-00:30: Hard cut to: Helicopter shot between the towers. The monster lands a massive punch to her face, tearing loose copper plates and exposing the rusted iron skeleton underneath.
 ```
+
+</details>
 
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p21&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
@@ -1070,6 +1324,8 @@ A young man in white and a swordswoman in brown meet for a duel by a sunset lake
 
 <br>
 
+<a id="cat3"></a>
+
 ## 角色、舞蹈与音乐 MV
 
 <p align="center"><img src="assets/covers/cat3-dance.jpg" alt="角色、舞蹈与音乐 MV" width="100%"></p>
@@ -1085,8 +1341,17 @@ A young man in white and a swordswoman in brown meet for a duel by a sunset lake
 **备注：** 44 秒音乐 MV；2 位表演者 x 2 套造型，服装和场景保持一致。  
 **X 数据：** ♥ 141 · ↻ 7 · 🔖 118 · 👁 4.8K
 
-<p align="center"><img src="assets/gifs/p27.gif" width="480" alt="Hip-Hop x R&amp;B 音乐 MV：20 个镜头、2 位表演者、4 套造型"></p>
+<p align="center"><img src="assets/gifs/p27.gif" width="400" alt="Hip-Hop x R&amp;B 音乐 MV：20 个镜头、2 位表演者、4 套造型"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@ivanka_humeniuk</code>，2026-12-09</sub></p>
+
+```text
+A 44-second high-budget hip-hop and R&B music video with two performers, a rapper and a singer, cut hard on the beat of its song: exactly twenty shots joined by nineteen hard cuts. Six of the shots are long continuous takes. Everything plays at real speed. The rapper and the singer are the only two people in the whole video; every place is otherwise empty.
+References: <<<image_1>>> is the singer's character sheet in her GOLD look: her face, wavy hair, make-up, body and gold outfit. <<<image_2>>> is the same woman in her CRYSTAL look: the same face and body, straight hair, silver crystal dress, silver boots. <<<image_3>>> is the rapper's character sheet in his DESERT look: his face, haircut, beard, body, tattoos, crocodile vest and cream trousers. <<<image_4>>> is the same man in his FUR look: the same face and body, long black fur coat. <<<image_5>>> is the desert: the salt flat and the three lowriders. <<<image_6>>> is the villa terrace at sunset. <<<image_7>>> is the rooftop helipad at night. Every shot builds its own framing of its place. <<<audio_1>>> is the song.
+...
+```
+
+<details>
+<summary>展开完整提示词（2,314 词）</summary>
 
 ```text
 A 44-second high-budget hip-hop and R&B music video with two performers, a rapper and a singer, cut hard on the beat of its song: exactly twenty shots joined by nineteen hard cuts. Six of the shots are long continuous takes. Everything plays at real speed. The rapper and the singer are the only two people in the whole video; every place is otherwise empty.
@@ -1125,6 +1390,8 @@ Camera: always moving, precise and energetic: low wide angles from the ground, d
 Sound: the song <<<audio_1>>> plays whole and unchanged from the first frame to the last; it is the only sound. The female voice of the song belongs to the singer and the male voice to the rapper. From 0 to 2 s the singer sings. From 2 to 16 s the rapper raps; the faint female echoes after his first two lines are backing vocals that nobody on screen sings. From 16 to 36 s the singer sings alone. At 36 s the rapper raps one short line and the singer answers; at 39 s he raps one more short line and she answers; she sings the last line and he doubles it quietly. Whoever is on screen while their own voice is heard moves their lips exactly with it; while the other voice is heard, their lips stay closed.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p27&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -1159,6 +1426,8 @@ Avoid duplicated cast members and glitchy movements. Ensure match-on-action tran
 
 <br>
 
+<a id="cat4"></a>
+
 ## 参考与复刻（角色设定图、产品、动作、音频）
 
 <p align="center"><img src="assets/covers/cat4-reference.jpg" alt="参考与复刻（角色设定图、产品、动作、音频）" width="100%"></p>
@@ -1174,8 +1443,21 @@ Avoid duplicated cast members and glitchy movements. Ensure match-on-action tran
 **备注：** 多角色阵容，每个镜头服装固定。  
 **X 数据：** ♥ 45 · ↻ 5 · 🔖 7 · 👁 1.7K
 
-<p align="center"><img src="assets/gifs/p29.gif" width="432" alt="安静女孩 vs 霸凌者（韩剧学校食堂）"></p>
+<p align="center"><img src="assets/gifs/p29.gif" width="400" alt="安静女孩 vs 霸凌者（韩剧学校食堂）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@manibuildsAI</code>，2026-12-08</sub></p>
+
+```text
+[Style]
+HA-EUN (the quiet girl, 24, Korean): her face, hair and figure come from the references. Long, slightly wavy black hair with soft see-through bangs, soft brown eyes, clear natural skin with visible pores, small gold hoop earrings. Her outfit in this film: a loose oversized cream knit cardigan over a plain white T-shirt, a long dark-navy pleated midi skirt, white sneakers. No bag on her body. Calm, withdrawn face. Same face, hair and outfit in every shot.
+
+JI-A (the bully, 23, Korean): long straight light-brown hair, glossy lip tint, smug and confident. Cropped black tweed jacket, white blouse, short beige pleated skirt, black loafers. Same face, hair and outfit in every shot.
+
+JI-A'S TWO FRIENDS: two Korean female students. One has a high ponytail and a beige trench coat; the other has a short bob and a black leather jacket.
+...
+```
+
+<details>
+<summary>展开完整提示词（620 词）</summary>
 
 ```text
 [Style]
@@ -1201,6 +1483,8 @@ Lighting: warm, bright midday sunlight through the windows with soft natural con
 • 42–45s: Ha-eun snaps her fingers again. The whole cafeteria unfreezes at once and noise and motion return. Then everyone stops and stares at Ji-a, kneeling alone in the aisle with the cloth. Ha-eun picks up her full tray from the table and walks away down the aisle. Cut to black.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p29&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -1214,8 +1498,18 @@ Lighting: warm, bright midday sunlight through the windows with soft natural con
 **备注：** 30 秒，16:9。提示词结尾有明确的声音规则（不要音乐）。  
 **X 数据：** ♥ 0 · ↻ 0 · 🔖 0 · 👁 74
 
-<p align="center"><img src="assets/gifs/p30.gif" width="384" alt="霜之守卫骑士（角色设定图 + 开场画面）"></p>
+<p align="center"><img src="assets/gifs/p30.gif" width="320" alt="霜之守卫骑士（角色设定图 + 开场画面）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@blackbear_room</code>，2026-12-08</sub></p>
+
+```text
+Image 1 is the character sheet of the Frost Warden. Image 2 is the opening frame. Keep the knight's face, short dark hair, armor, ash grey cape, white fur collar and longsword exactly as in Image 1 in every shot. He wears no helmet. Keep the setting, light and color of Image 2.
+
+30-second cinematic sequence, 8 shots, photorealistic, natural muted color, subtle film grain. Use hard cuts only between shots, no morphing or dissolves. The action starts on the very first frame. Every shot has strong motion; nothing stays still. Screen direction stays the same in every shot: the glacier collapses from the far side toward the knight, and the wind keeps the same direction as in Image 2, streaming his cape to his left. The knight never looks at the camera.
+...
+```
+
+<details>
+<summary>展开完整提示词（605 词）</summary>
 
 ```text
 Image 1 is the character sheet of the Frost Warden. Image 2 is the opening frame. Keep the knight's face, short dark hair, armor, ash grey cape, white fur collar and longsword exactly as in Image 1 in every shot. He wears no helmet. Keep the setting, light and color of Image 2.
@@ -1241,6 +1535,8 @@ Shot 8 [25-30s]: Wide low angle from behind and to the side of the knight. He ri
 Sound: sound effects only. Deep rumbling roar of collapsing ice, sharp cracking, howling wind, the metallic ring of the blade, steaming breath. Just before the sword hits the ice the sound drops to only wind for a beat, then a heavy impact and a ringing frost burst. A rising crackle as the glacier freezes, and a massive crystalline shatter at the end. No dialogue. No background music. No humming, no choir, no musical tones.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p30&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -1254,8 +1550,23 @@ Sound: sound effects only. Deep rumbling roar of collapsing ice, sharp cracking,
 **备注：** 30 秒，16:9，每个镜头 1.5-2.5 秒，硬切。  
 **X 数据：** ♥ 3 · ↻ 1 · 🔖 0 · 👁 117
 
-<p align="center"><img src="assets/gifs/p31.gif" width="480" alt="逾期的图书馆之书（魔法爱情喜剧，2 个角色参考）"></p>
+<p align="center"><img src="assets/gifs/p31.gif" width="400" alt="逾期的图书馆之书（魔法爱情喜剧，2 个角色参考）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@Kiber_Alla</code>，2026-12-09</sub></p>
+
+```text
+30 seconds, 16:9, a cinematic magical romantic comedy, hard cuts, shots of 1.5 to 2.5 seconds. A nervous young woman returns a book to a magical old library and tries to talk to the handsome librarian. The book turns out to be three hundred years overdue.
+
+REFERENCES
+Visitor — the young woman: her exact face, dark chin-length bob with bangs, black turtleneck and charcoal wool coat.
+Librarian — the librarian: his exact face, curly salt-and-pepper hair, mustache and goatee, charcoal coat over a burgundy high-collared shirt.
+
+THE PLACE
+A grand old magical library: towering dark oak bookshelves up to a vaulted ceiling, rolling ladders, a stone floor, warm brass reading lamps, dust motes and tiny drifting turquoise sparks of magic in the air. In front of the shelves stands a long wooden counter with stacks of books, a pen, paper forms and an old beige desktop computer whose screen faces away from the camera.
+...
+```
+
+<details>
+<summary>展开完整提示词（881 词）</summary>
 
 ```text
 30 seconds, 16:9, a cinematic magical romantic comedy, hard cuts, shots of 1.5 to 2.5 seconds. A nervous young woman returns a book to a magical old library and tries to talk to the handsome librarian. The book turns out to be three hundred years overdue.
@@ -1302,6 +1613,8 @@ ALWAYS TRUE
 Only the speaking character moves the lips; during the INNER VOICE her lips stay closed. The computer screen, the book stamp and the form are never readable. The echoes appear only in shot 10 and only behind her. No eyes light up. No subtitles, no text. No wide shots of faces, no top-down shots, no frozen first or last frame.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p31&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -1315,7 +1628,7 @@ Only the speaking character moves the lips; during the INNER VOICE her lips stay
 **备注：** 480p，9:16，10 秒，带音频。含一句西班牙语台词，其余为英文。  
 **X 数据：** ♥ 0 · ↻ 0 · 🔖 0 · 👁 8
 
-<p align="center"><img src="assets/gifs/p32.gif" width="236" alt="香水短视频广告：角色设定图 + 产品图"></p>
+<p align="center"><img src="assets/gifs/p32.gif" width="224" alt="香水短视频广告：角色设定图 + 产品图"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@dantedelao89</code>，2026-12-09</sub></p>
 
 ```text
@@ -1384,6 +1697,8 @@ The plush fox from Image 1 sits on a desk and talks to camera in the voice from 
 
 <br>
 
+<a id="cat5"></a>
+
 ## UGC、广告与产品
 
 <p align="center"><img src="assets/covers/cat5-ugc.jpg" alt="UGC、广告与产品" width="100%"></p>
@@ -1400,6 +1715,22 @@ The plush fox from Image 1 sits on a desk and talks to camera in the voice from 
 **X 数据：** ♥ 112 · ↻ 8 · 🔖 46 · 👁 9K
 
 <p align="center"><sub>提示词来自 X 上的 <code>@Voxyz_ai</code>，2026-12-08</sub></p>
+
+```text
+"Create a hyper-realistic 45-second vertical iPhone video in five shots, featuring the man from {image1}.
+
+Use {image1} as the exclusive character identity reference. Strictly preserve his facial features, hairstyle, skin tone and physical characteristics throughout the entire video.
+Use {product_image} as the exclusive product reference. Keep its shape, colors, label and logo identical in every shot.
+
+SCENE & BACKGROUND:
+He is sitting in the driver's seat of a parked car, turned slightly toward the camera, wearing a light gray hoodie.
+It is daytime. Sunlight comes in at an angle through the windshield, with a blurred street and trees outside the windows. The car is clean and lived-in.
+A small black wireless lavalier mic is clipped to the collar of his hoodie.
+...
+```
+
+<details>
+<summary>展开完整提示词（496 词）</summary>
 
 ```text
 "Create a hyper-realistic 45-second vertical iPhone video in five shots, featuring the man from {image1}.
@@ -1458,6 +1789,8 @@ Prioritize natural expressiveness, spontaneous gestures, realistic facial moveme
 thank me later.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p36&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -1473,6 +1806,20 @@ thank me later.
 
 <p align="center"><img src="assets/gifs/p37.gif" width="202" alt="健身房河狸吉祥物广告（竖屏）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@hammertime_one</code>，2026-12-09</sub></p>
+
+```text
+Create a hyper-realistic 10-second vertical 9:16 fitness video featuring the anthropomorphic beaver mascot from {image1}.
+
+Use {image1} as the exclusive reference for his identity, facial features, body proportions, fur color, fur texture, clothing, and overall character design.
+
+The character is a slightly chubby anthropomorphic brown beaver with realistic whiskers, expressive dark eyes, two prominent front teeth, and a large, flat, textured beaver tail. He wears his original bright magenta baseball cap with the white lowercase "picsart" logo, a beige short-sleeved button-up shirt, and loose charcoal-gray trousers.
+
+Setting: a real commercial gym with dark walls, black rubber flooring, silver exercise machines, dumbbell racks, large mirrors, and slightly harsh overhead fluorescent lighting.
+...
+```
+
+<details>
+<summary>展开完整提示词（462 词）</summary>
 
 ```text
 Create a hyper-realistic 10-second vertical 9:16 fitness video featuring the anthropomorphic beaver mascot from {image1}.
@@ -1505,6 +1852,8 @@ Duration: exactly 10 seconds. Aspect ratio: 9:16. Frame rate: 30 FPS.
 Style: hyper-realistic, raw smartphone footage, authentic viral social media content.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p37&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -1518,12 +1867,22 @@ Style: hyper-realistic, raw smartphone footage, authentic viral social media con
 **备注：** HappyWan Prime，16:9，720p，40 秒。包含一个连续无剪辑的手部/物体交互镜头。  
 **X 数据：** ♥ 12 · ↻ 3 · 🔖 1 · 👁 25K
 
-<p align="center"><img src="assets/gifs/p38.gif" width="432" alt="NORTHLINE 冷萃咖啡电视广告（40 秒）"></p>
+<p align="center"><img src="assets/gifs/p38.gif" width="360" alt="NORTHLINE 冷萃咖啡电视广告（40 秒）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@marcusyul</code>，2026-12-07</sub></p>
 
 ```text
 A 40-second cinematic TV commercial for a fictional cold brew coffee brand called "NORTHLINE". Story: a tired night-shift nurse finishes her shift at dawn. Shot 1: wide establishing shot of a city hospital at blue hour, rain-soaked street, neon reflections. Shot 2: medium shot, she walks out of the sliding doors, exhausted, rubbing her eyes, her ID badge stays clipped to her scrubs the whole time. Shot 3: close-up of her hand taking a matte black can with bold white text "NORTHLINE" out of the fridge of a small corner shop. Shot 4: one continuous close-up with no cut: she pulls the tab, the can opening clicks open facing her, and she brings that same opening straight to her lips and takes the first sip; the opening she drinks from is exactly where the tab was pulled; the first sunrise light hits her eyes. Shot 5: smooth tracking shot as she walks home along the river holding the open can, the city waking up, she smiles. Shot 6: product hero shot of the can on a wet stone ledge with the skyline behind, clean on-screen text "NORTHLINE. Made for the after-shift." Physically realistic hand and object interactions, consistent props between shots, warm cinematic color grade, 35mm film texture, shallow depth of field, ambient city sounds, soft piano score that builds to the final shot.
+...
 ```
+
+<details>
+<summary>展开完整提示词（224 词）</summary>
+
+```text
+A 40-second cinematic TV commercial for a fictional cold brew coffee brand called "NORTHLINE". Story: a tired night-shift nurse finishes her shift at dawn. Shot 1: wide establishing shot of a city hospital at blue hour, rain-soaked street, neon reflections. Shot 2: medium shot, she walks out of the sliding doors, exhausted, rubbing her eyes, her ID badge stays clipped to her scrubs the whole time. Shot 3: close-up of her hand taking a matte black can with bold white text "NORTHLINE" out of the fridge of a small corner shop. Shot 4: one continuous close-up with no cut: she pulls the tab, the can opening clicks open facing her, and she brings that same opening straight to her lips and takes the first sip; the opening she drinks from is exactly where the tab was pulled; the first sunrise light hits her eyes. Shot 5: smooth tracking shot as she walks home along the river holding the open can, the city waking up, she smiles. Shot 6: product hero shot of the can on a wet stone ledge with the skyline behind, clean on-screen text "NORTHLINE. Made for the after-shift." Physically realistic hand and object interactions, consistent props between shots, warm cinematic color grade, 35mm film texture, shallow depth of field, ambient city sounds, soft piano score that builds to the final shot.
+```
+
+</details>
 
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p38&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
@@ -1538,8 +1897,20 @@ A 40-second cinematic TV commercial for a fictional cold brew coffee brand calle
 **备注：** 30 秒，9:16，24fps。  
 **X 数据：** ♥ 0 · ↻ 0 · 🔖 0 · 👁 12
 
-<p align="center"><img src="assets/gifs/p39.gif" width="270" alt="竖屏时尚视频，30 秒（电梯门）"></p>
+<p align="center"><img src="assets/gifs/p39.gif" width="226" alt="竖屏时尚视频，30 秒（电梯门）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@SerJArt7trp</code>，2026-12-09</sub></p>
+
+```text
+Create a realistic 30-second fashion video in vertical 9:16 format at 24 fps. Cinematic fashion photography: natural skin texture, detailed fabrics, fluid movement, and soft lighting.
+
+Main character: A woman around 30 with long, straight black hair parted in the middle, a warm skin tone, and brown eyes. Maintain exactly the same face, hairstyle, age, and body proportions throughout every scene.
+
+Location: A modern elevator with brushed metal panels and warm lighting. The camera is positioned in the hallway, directly facing the elevator doors. Whenever the doors open, show the woman’s entire body, including her shoes. Keep the camera position and lighting consistent throughout all elevator reveals.
+...
+```
+
+<details>
+<summary>展开完整提示词（508 词）</summary>
 
 ```text
 Create a realistic 30-second fashion video in vertical 9:16 format at 24 fps. Cinematic fashion photography: natural skin texture, detailed fabrics, fluid movement, and soft lighting.
@@ -1569,6 +1940,8 @@ Use rhythmic instrumental house music with a fashion-show feel. Each elevator re
 Important:
 No visible clothing transformations while the doors are open. No changes to the woman’s face or body shape. No additional people, text, or logos. The doors must never intersect her body. She begins stepping out only after the doors have fully opened.
 ```
+
+</details>
 
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p39&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
@@ -1648,6 +2021,8 @@ A clear glass dropper bottle of serum stands in shallow water in front of a soft
 
 <br>
 
+<a id="cat6"></a>
+
 ## 动漫与风格化
 
 <p align="center"><img src="assets/covers/cat6-anime.jpg" alt="动漫与风格化" width="100%"></p>
@@ -1663,8 +2038,17 @@ A clear glass dropper bottle of serum stands in shallow water in front of a soft
 **备注：** 预渲染 CG 游戏预告片质感，英文对白。  
 **X 数据：** ♥ 5 · ↻ 0 · 🔖 4 · 👁 336
 
-<p align="center"><img src="assets/gifs/p44.gif" width="480" alt="3A 级奇幻游戏 CG 预告片"></p>
+<p align="center"><img src="assets/gifs/p44.gif" width="400" alt="3A 级奇幻游戏 CG 预告片"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@itsPixieVerse</code>，2026-12-08</sub></p>
+
+```text
+AAA game cinematic trailer, pre-rendered CG like a high-budget fantasy game launch trailer: stylized semi-realistic characters with idealized faces, large luminous eyes, porcelain skin with subsurface glow, individually simulated hair strands, real fabric with weave and wear; massive particle and energy effects, volumetric god rays, haze and floating dust, low golden-hour backlight with sun flare, deep contrast, bloom, subtle chromatic aberration and film grain, anamorphic lens, shallow depth of field, fast handheld and drone camera work with real motion blur. NOT live-action, NOT a collectible figurine or statue, NOT a toy, NOT 2D anime, NOT a gameplay screenshot, NO HUD, no plastic skin.
+PERFORMANCE: warm and heroic: a sly, clever rider who never panics for long, and a storyteller with a secret. Every face shows a change within its shot; eyes always on something specific. The Scarab King acts only through its glowing eyes, its horn and its wings.
+...
+```
+
+<details>
+<summary>展开完整提示词（1,349 词）</summary>
 
 ```text
 AAA game cinematic trailer, pre-rendered CG like a high-budget fantasy game launch trailer: stylized semi-realistic characters with idealized faces, large luminous eyes, porcelain skin with subsurface glow, individually simulated hair strands, real fabric with weave and wear; massive particle and energy effects, volumetric god rays, haze and floating dust, low golden-hour backlight with sun flare, deep contrast, bloom, subtle chromatic aberration and film grain, anamorphic lens, shallow depth of field, fast handheld and drone camera work with real motion blur. NOT live-action, NOT a collectible figurine or statue, NOT a toy, NOT 2D anime, NOT a gameplay screenshot, NO HUD, no plastic skin.
@@ -1713,6 +2097,8 @@ SHOTS
 AUDIO: a crackling campfire, desert night crickets, the storyteller's warm voice, a whoosh of sparks / a roaring dune eruption, beating wings, a rising sandstorm, camels groaning, caravan bells / her call / music starts as she turns back: driving frame drums, oud and a soaring string section / a sharp wind slash and a metallic clang off bronze / a ground-shaking pursuit, smashing stone arches / a toppling spire / a howling sandstorm, a board splintering, a body tumbling / a rushing sand avalanche, her strained breath / a deep distant caravan horn, once / her whisper / a colossal roaring whirlwind and the full orchestra / the horn twice / a rush of wind, fluttering silk, a massive stone door grinding shut behind her / a deep rumble fading into the dunes / back to the crackling fire and crickets / the little girl's voice / a soft, warm final note on the oud. Dialogue in English.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p44&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -1726,8 +2112,20 @@ AUDIO: a crackling campfire, desert night crickets, the storyteller's warm voice
 **备注：** 黑、白和一抹深红；单条提示词生成。  
 **X 数据：** ♥ 2 · ↻ 0 · 🔖 0 · 👁 96
 
-<p align="center"><img src="assets/gifs/p45.gif" width="480" alt="LAST PETAL：水墨动漫动作短片"></p>
+<p align="center"><img src="assets/gifs/p45.gif" width="400" alt="LAST PETAL：水墨动漫动作短片"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@gridzzle</code>，2026-12-08</sub></p>
+
+```text
+A Japanese hand-drawn anime action short with a sumi-e ink-painting style: rough black brush strokes, splashes of ink, white paper texture, and a single colour, deep red, used only for the camellia flower and the scarf. Animated on twos at 12 drawings per second with impact frames, speed lines and held poses.
+
+Character: a lone wandering swordswoman, tall, a long black ponytail, a white hakama and grey kimono, a long tattered deep-red scarf, a katana with a black handle. Enemies: thirty identical faceless warriors made of black ink, with straw hats and short swords, whose bodies burst into ink splashes when cut.
+
+Location: a wide snowfield at dusk; one bare camellia tree with a single red flower still on a branch.
+...
+```
+
+<details>
+<summary>展开完整提示词（446 词）</summary>
 
 ```text
 A Japanese hand-drawn anime action short with a sumi-e ink-painting style: rough black brush strokes, splashes of ink, white paper texture, and a single colour, deep red, used only for the camellia flower and the scarf. Animated on twos at 12 drawings per second with impact frames, speed lines and held poses.
@@ -1757,6 +2155,8 @@ SOUND: silence and wind, a single shakuhachi note, then sharp sword sounds and i
 ALWAYS TRUE: black, white, and one deep red only. One swordswoman. No subtitles, no text, no logos, no watermark.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p45&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -1770,8 +2170,24 @@ ALWAYS TRUE: black, white, and one deep red only. One swordswoman. No subtitles,
 **备注：** 45 秒，每 3 秒一个时间戳节拍。  
 **X 数据：** ♥ 2 · ↻ 0 · 🔖 0 · 👁 184
 
-<p align="center"><img src="assets/gifs/p46.gif" width="432" alt="热血动漫对决：悬浮废墟之上（45 秒）"></p>
+<p align="center"><img src="assets/gifs/p46.gif" width="360" alt="热血动漫对决：悬浮废墟之上（45 秒）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@Goodmanprotocol</code>，2026-12-09</sub></p>
+
+```text
+Create a 45-second, high-budget original hot-blooded anime action short film featuring two legendary warriors fighting their ultimate duel above ancient floating ruins during a violent thunderstorm.
+
+0–3 SECONDS | EXPLOSIVE HOOK
+
+Open with an enormous thunderclap. One warrior suddenly appears inches from the other's face, launching a devastating strike. The opponent blocks it with a glowing weapon, creating a massive energy explosion that sends shockwaves through the floating ruins. Instant visual impact.
+
+3–12 SECONDS | HIGH-SPEED COMBAT
+
+Both warriors launch into an intense aerial battle. Rapid sword clashes, unpredictable dodges, mid-air spins, powerful counterattacks and high-speed pursuit. The camera follows their movements with dynamic tracking shots, dramatic close-ups and brief slow-motion impact frames. Every collision releases visible shockwaves.
+...
+```
+
+<details>
+<summary>展开完整提示词（434 词）</summary>
 
 ```text
 Create a 45-second, high-budget original hot-blooded anime action short film featuring two legendary warriors fighting their ultimate duel above ancient floating ruins during a violent thunderstorm.
@@ -1809,6 +2225,8 @@ STRICT REQUIREMENTS: Completely original characters, weapons, costumes, abilitie
 OBJECTIVE: Deliver an emotionally intense, visually spectacular anime duel that feels like a theatrical blockbuster condensed into 45 seconds, with an unforgettable opening and an explosive climax.
 ```
 
+</details>
+
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p46&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
 ---
@@ -1829,11 +2247,24 @@ Scene 1 (00:00-00:05 | 2D Cel Anime):
 Warm hand-painted 2D cel animation with lush watercolor forest backgrounds and soft golden sunbeams piercing emerald mist. A low tracking camera follows a barefoot young girl in a fluttering saffron-yellow hooded cape sprinting across giant moss-covered tree roots, reaching toward a swirl of glowing paper-lantern fireflies. She leaps joyfully off a fern-lined cliff edge into swirling sunlit clouds and lands softly onto the broad feathered back of a giant gentle sky-owl gliding over a verdant valley. Crisp hand-drawn linework, lively cape fabric motion, gentle wind rush, cheerful laughter, and warm orchestral harp and string swell.
 
 Scene 2 (00:05-00:10 | Yarn & Denim Stop-Motion):
+...
+```
+
+<details>
+<summary>展开完整提示词（302 词）</summary>
+
+```text
+Scene 1 (00:00-00:05 | 2D Cel Anime):
+Warm hand-painted 2D cel animation with lush watercolor forest backgrounds and soft golden sunbeams piercing emerald mist. A low tracking camera follows a barefoot young girl in a fluttering saffron-yellow hooded cape sprinting across giant moss-covered tree roots, reaching toward a swirl of glowing paper-lantern fireflies. She leaps joyfully off a fern-lined cliff edge into swirling sunlit clouds and lands softly onto the broad feathered back of a giant gentle sky-owl gliding over a verdant valley. Crisp hand-drawn linework, lively cape fabric motion, gentle wind rush, cheerful laughter, and warm orchestral harp and string swell.
+
+Scene 2 (00:05-00:10 | Yarn & Denim Stop-Motion):
 Tactile miniature handcrafted stop-motion animation built entirely from chunky knitted wool yarn, brushed felt, and stitched indigo denim under warm tabletop studio lighting. A side-on macro tracking camera follows a tiny red-panda sailor in a brass-buttoned corduroy coat steering a walnut-shell sailboat across rolling quilted-denim ocean waves. A playful giant coral-pink crocheted whale breaches beside the boat, tossing a shiny mother-of-pearl button onto the masthead as sparkling glass-bead spray arcs across the deck. Visible wool fibers, shallow macro depth of field, cozy wooden creaks, soft fabric rustle, and whimsical marimba melody.
 
 Scene 3 (00:10-00:15 | 35mm Live-Action Cinema):
 Photorealistic live-action 35mm anamorphic cinema at blue-hour dusk on a rain-slicked cobblestone harbor pier with warm amber lighthouse beams cutting through sea fog. A handheld medium-wide tracking shot follows a young fisherman in a dark olive oilskin jacket stepping off a wooden gangplank, dropping his canvas sea bag into a puddle splash, and kneeling on the wet stones as an excited golden-brown border collie sprints out of the mist and leaps straight into his arms. Raindrops splashing off shoulders, wet fur texture, genuine joyful relief, harbor rain ambience, splashing footsteps, and warm cello notes.
 ```
+
+</details>
 
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p47&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
@@ -1848,8 +2279,20 @@ Photorealistic live-action 35mm anamorphic cinema at blue-hour dusk on a rain-sl
 **备注：** 规则式提示词：在精确的时间点硬切，最长到 42 秒。  
 **X 数据：** ♥ 15 · ↻ 0 · 🔖 5 · 👁 875
 
-<p align="center"><img src="assets/gifs/p48.gif" width="480" alt="沉没剧院中的对决（15 个镜头不停歇的法术战斗）"></p>
+<p align="center"><img src="assets/gifs/p48.gif" width="400" alt="沉没剧院中的对决（15 个镜头不停歇的法术战斗）"></p>
 <p align="center"><sub>视频与提示词来自 X 上的 <code>@CHAseUnre</code>，2026-12-09</sub></p>
+
+```text
+TITLE — DUEL IN THE DROWNED THEATRE, V5
+
+RULE 1 — NON-STOP DUEL: 15 SHOTS, hard cuts at exactly 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39 and 42 s. Each shot opens with the previous spell still flying and ends with a new one flying: cut on action. Nobody stands still or poses. Real-time speed, no slow motion.
+RULE 2 — EXACTLY TWO PEOPLE, adult women in their twenties: CHASE and the RIVAL. At least one of them in every shot; never only objects or empty space. Faces never blend.
+RULE 3 — FIXED SIDES: the camera always stays on the same side of the line between them. CHASE is on frame left and casts toward frame right; the RIVAL is on frame right and casts toward frame left, in every shot, including over-the-shoulder shots and the courtyard. When both are in frame they look at each other.
+...
+```
+
+<details>
+<summary>展开完整提示词（1,485 词）</summary>
 
 ```text
 TITLE — DUEL IN THE DROWNED THEATRE, V5
@@ -1892,6 +2335,8 @@ DIALOGUE (CHASE only; lips still otherwise): 42.6-44.0 s Korean: "다음 판, �
 SOUND: echoing hall inside, open air in the courtyard; no silent gaps. No music, no narration, no subtitles.
 EXCLUDE: on-screen text, logos, school robes, crests, pointed hats, wooden wands, a third person, slow motion, CG look, night, neon, rain, sunset, golden hour, blood or gore, sexualised framing. Damage persists.
 ```
+
+</details>
 
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p48&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
 
