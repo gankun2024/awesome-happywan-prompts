@@ -1,82 +1,132 @@
-# Awesome HappyWan Prompts
+<div align="center">
 
-> 50 hand-picked, copy-ready video prompts for **HappyWan** (Alibaba's 45-second, multi-shot AI video model, also known as Wan 4.0 / "Black Falcon" on blind-test arenas). Text-to-video and reference-to-video, collected from X, official model guides and prompt packs in the first days after launch (Dec 5-10, 2026).
+<img src="assets/hero.jpg" alt="Awesome HappyWan Prompts" width="100%">
 
-**How to use:** copy a prompt from a code block, swap in your own subject, and run it on any platform that offers HappyWan (fal, Higgsfield, Runway, Pika, Renoise, Pollo AI, Picsart, CapCut, Arcads, Ottermind, [Cuty AI](https://www.cuty.ai) and others). Prompts that use `{image1}`, `@image1`, `Image 1`, `[ref N]` or `<<<image_N>>>` expect you to attach reference images in that order. Timed beats ("0-7s: …") work best when the last time marker equals your chosen duration.
+<h1>Awesome HappyWan Prompts</h1>
 
-**Rules of this list:** every prompt is copied **verbatim** from its source (nothing rewritten). Each entry links to the original post or page and credits its author. Engagement numbers were read from X on 2026-12-10 and are only shown for X sources. All 50 entries are HappyWan prompts (no Wan-family fill-ins).
+<p><b>50 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
+
+<p><a href="https://github.com/gankun2024/awesome-happywan-prompts"><img src="https://img.shields.io/github/stars/gankun2024/awesome-happywan-prompts?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub stars"></a></p>
+
+<p><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=hero"><img src="https://img.shields.io/badge/Run_these_prompts_on_Cuty_AI_%E2%86%92-7C3AED?style=for-the-badge" alt="Run these prompts on Cuty AI" height="52"></a></p>
+
+<p><b>English</b> | <a href="README.zh-CN.md">简体中文</a></p>
+
+</div>
+
+## About
+
+A curated collection of **50 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-10, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
+
+Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you want to try it.
+
+## Quickstart: 3 steps
+
+1. **Open Cuty AI.** Go to the [HappyWan page on Cuty AI](https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=quickstart).
+2. **Pick HappyWan.** Make sure HappyWan is the selected model in the video studio (the link above opens it for you).
+3. **Paste the prompt.** Copy any prompt below, paste it in, choose a duration that fits its timeline, and generate.
+
+**Tips for using the prompts**
+
+- Prompts that use `{image1}`, `@image1`, `Image 1`, `[ref N]` or `<<<image_N>>>` expect you to upload reference images in that order (some also use video or audio references).
+- Timed beats ("0-7s: ...") work best when the last time marker equals your chosen duration.
+- Swap in your own subject, product or setting and keep the structure.
+
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=quickstart"><img src="https://img.shields.io/badge/Run_these_prompts_on_Cuty_AI_%E2%86%92-7C3AED?style=for-the-badge" alt="Run these prompts on Cuty AI"></a></p>
 
 ## Contents
 
-- [Cinematic & Multi-shot Storytelling](#cinematic-multi-shot-storytelling) (16)
-  - 1. Post-Apocalyptic Gate Standoff (9 shots, 30s)
-  - 2. The Fox Cub and the Polar Bear (timeline story)
-  - 3. Dark Comedy in One Take (30s, character + location sheets)
-  - 4. One Continuous FPV Drone Shot: Eagle and the Antique Key
-  - 5. Intimate Psychological Drama: Mark and Elena (30s, native dialogue)
-  - 6. 24-Shot Vertical Short Film with Costume-Sheet and Location References
-  - 7. The Eagle Huntress (45s nature documentary)
-  - 8. The Birthday Sighting (1989 VHS home video)
-  - 9. Lantern Market on the Turtles (fantasy)
-  - 10. Manta Riders of the Sky Islands
-  - 11. The Koi Dragon at Dawn
-  - 12. Kitchen Dialogue at Night
-  - 13. Continuous Travel Shot (Lisbon street market)
-  - 14. Quiet Tears After a Fight (acting)
-  - 15. Old Village at Dawn (21:9 drone)
-  - 16. Wedding Opening: Three Shots, First Meeting to Wedding Day
-- [Action, Creature & Physics](#action-creature-physics) (10)
-  - 17. Frozen Fury: Yellow vs Green Ice-Lake Car Chase
-  - 18. Tokyo Bay Bridge Disaster (no references)
-  - 19. Giant Robot vs Sea Monster in a Burning Container Port (18 shots)
-  - 20. First-Person Santa Sleigh Flight (one continuous shot)
-  - 21. Stormy NYC Sci-Fi Monster Action (45s, rapid hard cuts)
-  - 22. The Polite Monster
-  - 23. The Fruit Bites Back (farmers' market horror-comedy)
-  - 24. Spider Babies of Midtown
-  - 25. Merfolk vs. the Crab Army (underwater)
-  - 26. Duel at a Sunset Lake
-- [Character, Dance & Music Video](#character-dance-music-video) (2)
-  - 27. Hip-Hop x R&B Music Video: 20 Shots, 2 Performers, 4 Looks
-  - 28. Gritty Gym One-Take Dance (photo as character)
-- [Reference & Remake (character sheets, product, motion, audio)](#reference-remake-character-sheets-product-motion-audio) (7)
-  - 29. The Quiet Girl vs the Bully (K-drama school cafeteria)
-  - 30. Frost Warden Knight (character sheet + opening frame)
-  - 31. The Overdue Library Book (magical rom-com, 2 character refs)
-  - 32. Perfume Reel Ad: Character Sheet + Product Shot
-  - 33. Character + Location + Wardrobe (3 image refs)
-  - 34. Borrow the Motion, Keep the Look (dance transfer)
-  - 35. A Voice for the Mascot (plush fox)
-- [UGC, Ads & Product](#ugc-ads-product) (8)
-  - 36. 45s Talking AI Influencer in a Car (5 shots)
-  - 37. AI Gym Beaver Mascot Ad (vertical)
-  - 38. NORTHLINE Cold Brew TV Commercial (40s)
-  - 39. Vertical Fashion Video, 30s (elevator doors)
-  - 40. Product Hero Film (matte black coffee grinder)
-  - 41. Packshot to Lifestyle (pour shot)
-  - 42. Product Page Video (sneaker, 1:1)
-  - 43. Skincare Product Shot (serum dropper, 3:4)
-- [Anime & Stylized](#anime-stylized) (7)
-  - 44. AAA Fantasy Game Cinematic Trailer
-  - 45. LAST PETAL: Sumi-e Ink Anime Action Short
-  - 46. Hot-Blooded Anime Duel Above Floating Ruins (45s)
-  - 47. Three Styles in 15 Seconds: 2D Cel, Yarn Stop-Motion, 35mm Live-Action
-  - 48. Duel in the Drowned Theatre (15 shots of non-stop spell combat)
-  - 49. Wool-Felt Fox (style first)
-  - 50. Hand-drawn Short: The Girl and the Orange Cat
-- [Tips from the sources](#tips-from-the-sources)
+**Cinematic & Multi-shot Storytelling** (16)
+
+- [1. Post-Apocalyptic Gate Standoff (9 shots, 30s)](#p01)
+- [2. The Fox Cub and the Polar Bear (timeline story)](#p02)
+- [3. Dark Comedy in One Take (30s, character + location sheets)](#p03)
+- [4. One Continuous FPV Drone Shot: Eagle and the Antique Key](#p04)
+- [5. Intimate Psychological Drama: Mark and Elena (30s, native dialogue)](#p05)
+- [6. 24-Shot Vertical Short Film with Costume-Sheet and Location References](#p06)
+- [7. The Eagle Huntress (45s nature documentary)](#p07)
+- [8. The Birthday Sighting (1989 VHS home video)](#p08)
+- [9. Lantern Market on the Turtles (fantasy)](#p09)
+- [10. Manta Riders of the Sky Islands](#p10)
+- [11. The Koi Dragon at Dawn](#p11)
+- [12. Kitchen Dialogue at Night](#p12)
+- [13. Continuous Travel Shot (Lisbon street market)](#p13)
+- [14. Quiet Tears After a Fight (acting)](#p14)
+- [15. Old Village at Dawn (21:9 drone)](#p15)
+- [16. Wedding Opening: Three Shots, First Meeting to Wedding Day](#p16)
+
+**Action, Creature & Physics** (10)
+
+- [17. Frozen Fury: Yellow vs Green Ice-Lake Car Chase](#p17)
+- [18. Tokyo Bay Bridge Disaster (no references)](#p18)
+- [19. Giant Robot vs Sea Monster in a Burning Container Port (18 shots)](#p19)
+- [20. First-Person Santa Sleigh Flight (one continuous shot)](#p20)
+- [21. Stormy NYC Sci-Fi Monster Action (45s, rapid hard cuts)](#p21)
+- [22. The Polite Monster](#p22)
+- [23. The Fruit Bites Back (farmers' market horror-comedy)](#p23)
+- [24. Spider Babies of Midtown](#p24)
+- [25. Merfolk vs. the Crab Army (underwater)](#p25)
+- [26. Duel at a Sunset Lake](#p26)
+
+**Character, Dance & Music Video** (2)
+
+- [27. Hip-Hop x R&B Music Video: 20 Shots, 2 Performers, 4 Looks](#p27)
+- [28. Gritty Gym One-Take Dance (photo as character)](#p28)
+
+**Reference & Remake (character sheets, product, motion, audio)** (7)
+
+- [29. The Quiet Girl vs the Bully (K-drama school cafeteria)](#p29)
+- [30. Frost Warden Knight (character sheet + opening frame)](#p30)
+- [31. The Overdue Library Book (magical rom-com, 2 character refs)](#p31)
+- [32. Perfume Reel Ad: Character Sheet + Product Shot](#p32)
+- [33. Character + Location + Wardrobe (3 image refs)](#p33)
+- [34. Borrow the Motion, Keep the Look (dance transfer)](#p34)
+- [35. A Voice for the Mascot (plush fox)](#p35)
+
+**UGC, Ads & Product** (8)
+
+- [36. 45s Talking AI Influencer in a Car (5 shots)](#p36)
+- [37. AI Gym Beaver Mascot Ad (vertical)](#p37)
+- [38. NORTHLINE Cold Brew TV Commercial (40s)](#p38)
+- [39. Vertical Fashion Video, 30s (elevator doors)](#p39)
+- [40. Product Hero Film (matte black coffee grinder)](#p40)
+- [41. Packshot to Lifestyle (pour shot)](#p41)
+- [42. Product Page Video (sneaker, 1:1)](#p42)
+- [43. Skincare Product Shot (serum dropper, 3:4)](#p43)
+
+**Anime & Stylized** (7)
+
+- [44. AAA Fantasy Game Cinematic Trailer](#p44)
+- [45. LAST PETAL: Sumi-e Ink Anime Action Short](#p45)
+- [46. Hot-Blooded Anime Duel Above Floating Ruins (45s)](#p46)
+- [47. Three Styles in 15 Seconds: 2D Cel, Yarn Stop-Motion, 35mm Live-Action](#p47)
+- [48. Duel in the Drowned Theatre (15 shots of non-stop spell combat)](#p48)
+- [49. Wool-Felt Fox (style first)](#p49)
+- [50. Hand-drawn Short: The Girl and the Orange Cat](#p50)
+
+- [Tips from the sources](#tips)
 - [Credits](#credits)
 - [Contributing](#contributing)
 
+<br>
+
 ## Cinematic & Multi-shot Storytelling
+
+<p align="center"><img src="assets/covers/cat1-cinematic.jpg" alt="Cinematic &amp; Multi-shot Storytelling" width="100%"></p>
+
+*Long-form stories, timed beats, continuous takes and acting.*
+
+<a id="p01"></a>
 
 ### 1. Post-Apocalyptic Gate Standoff (9 shots, 30s)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [@doctorwasif on X](https://x.com/doctorwasif/status/2130542243811668270) · 2026-12-09
-- **Engagement:** ♥ 176 · ↻ 48 · 🔖 6 · 👁 14.8K
-- **Notes:** 30s multi-shot story with continuity + negative controls. Author posted it with a short test write-up (feedback section omitted here; only the prompt is reproduced).
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 30s multi-shot story with continuity and negative controls.  
+**On X:** ♥ 176 · ↻ 48 · 🔖 6 · 👁 14.8K
+
+<p align="center"><img src="assets/gifs/p01.gif" width="480" alt="Post-Apocalyptic Gate Standoff (9 shots, 30s) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@doctorwasif</code> on X, 2026-12-09</sub></p>
 
 ```text
 30-second realistic post-apocalyptic survival drama. At a ruined town's fortified scrap-metal gate beside a rusted yellow school bus, an injured bearded stranger runs toward safety as infected survivors chase him through the mist.
@@ -99,14 +149,21 @@ Continuity: Mara stays on the platform until Shot 7, then uses the ladder. Stran
 Style: Cinematic realism, handheld movement, cold mist, muted colors, golden sunrise, film grain. Natural sound only: footsteps, breathing, wind, crows and distant groans. No subtitles, music or reverse motion.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p01"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p02"></a>
+
 ### 2. The Fox Cub and the Polar Bear (timeline story)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Made on:** Renoise
-- **Source:** [@NoOneIsHere2603 on X](https://x.com/NoOneIsHere2603/status/2130552811524067553) · 2026-12-09
-- **Engagement:** ♥ 122 · ↻ 2 · 🔖 8 · 👁 8K
-- **Notes:** Timed 3-second beats with a closing emotion line.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** Timed 3-second beats with a closing emotion line.  
+**On X:** ♥ 122 · ↻ 2 · 🔖 8 · 👁 8K
+
+<p align="center"><img src="assets/gifs/p02.gif" width="480" alt="The Fox Cub and the Polar Bear (timeline story) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@NoOneIsHere2603</code> on X, 2026-12-09</sub></p>
 
 ```text
 0–3 SEC — LOST IN THE SNOWSTORM
@@ -166,14 +223,21 @@ No anime, no cartoon style, no human characters, no clothing, no accessories, no
 Final emotion: Sometimes the most unexpected friendship becomes the most beautiful adventure.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p02"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p03"></a>
+
 ### 3. Dark Comedy in One Take (30s, character + location sheets)
 
-- **Type:** Reference-to-Video
-- **Inputs:** One character sheet per character + location/prop sheets, referenced as [ref N]
-- **Made on:** Pika
-- **Source:** [@machina9000 on X](https://x.com/machina9000/status/2130289192991174896) · 2026-12-08
-- **Engagement:** ♥ 1 · ↻ 0 · 🔖 0 · 👁 114
-- **Notes:** 30s, one generation. The post's first line explains the [ref N] convention.
+**Type:** Reference-to-Video · **Inputs:** One character sheet per character + location/prop sheets, referenced as [ref N]
+
+**Notes:** 30s, one generation. The post's first line explains the [ref N] convention.  
+**On X:** ♥ 1 · ↻ 0 · 🔖 0 · 👁 114
+
+<p align="center"><img src="assets/gifs/p03.gif" width="432" alt="Dark Comedy in One Take (30s, character + location sheets) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@machina9000</code> on X, 2026-12-08</sub></p>
 
 ```text
 30-second live-action dark comedy scene, one continuous generation, 16:9, realistic cinematic footage shot on ARRI Alexa 35, natural motivated light, handheld energy, oblique angles, depth in layers, never symmetrical, every shot has a motivated camera move. English dialogue only, clear lip-sync with faces visible when they speak. NO background music, only diegetic sound: engine roar, wind howl, alarms, screams, rattling bins, cans. NO on-screen text, captions, subtitles or name labels anywhere.
@@ -197,14 +261,21 @@ CONTINUITY RULES: The plane is crashing for the whole scene. Inside, the cabin i
 25-30s: Low angle at Doris's jump seat by the FRONT door, wind still howling through the cabin: Doris sits, buckles a bright orange parachute pack onto her chest and smooths her scarf. Gary staggers into frame, furious: "Where's MY parachute?" Doris gives a tiny sweet smile: "Premium Plus." Sharp cut to black on a heavy impact thud.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p03"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p04"></a>
+
 ### 4. One Continuous FPV Drone Shot: Eagle and the Antique Key
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only (no references)
-- **Made on:** Higgsfield
-- **Source:** [@Kiber_Alla on X](https://x.com/Kiber_Alla/status/2130725873150030229) · 2026-12-09
-- **Engagement (main post):** ♥ 4 · ↻ 1 · 🔖 0 · 👁 67
-- **Notes:** 30s, 16:9, no cuts. Prompt is in the author's reply; main post says 'Prompt below'. Parent post: https://x.com/Kiber_Alla/status/2130725198135451777
+**Type:** Text-to-Video · **Inputs:** Text only (no references)
+
+**Notes:** 30s, 16:9, no cuts.  
+**On X:** ♥ 4 · ↻ 1 · 🔖 0 · 👁 67
+
+<p align="center"><img src="assets/gifs/p04.gif" width="480" alt="One Continuous FPV Drone Shot: Eagle and the Antique Key preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@Kiber_Alla</code> on X, 2026-12-09</sub></p>
 
 ```text
 30 seconds, 16:9, one continuous FPV drone shot with no cuts, from the first frame to the last. A golden eagle snatches an antique key from a woman's hand and carries it across a magical sunny town on the Amalfi coast. The FPV drone chases it, loses it over the rooftops, flies on alone past a string of little stories, and finds the eagle again just as it drops the key into the hand of a man sitting on a balcony on the other side of the bay.
@@ -241,14 +312,21 @@ STRICT RULES
 One continuous shot from the first to the last frame. The eagle has exactly two wings and two legs, never touches or comes close to anything on its way, and the key with the red ribbon never leaves its talons until the man catches it. No ropes, wires, laundry lines or bells along the flight path. The gargoyle's eyes are plain carved stone with no light in them. The man at the end is one whole person seen from behind, and the hand that catches the key is clearly his own. People in the little stories are seen only from the side, from behind or far away, and only for a moment; no close-up faces of people anywhere. The woman is only heard, never seen except for her hand in the first shot. No text, no subtitles, no logos, no rain, no frozen first or last frame.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p04"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p05"></a>
+
 ### 5. Intimate Psychological Drama: Mark and Elena (30s, native dialogue)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Made on:** Renoise
-- **Source:** [@khangnguyen_ai on X](https://x.com/khangnguyen_ai/status/2130247651157500090) · 2026-12-08
-- **Engagement:** ♥ 7 · ↻ 1 · 🔖 4 · 👁 1.1K
-- **Notes:** 30s, 2.39:1, chiaroscuro lighting, synchronized dialogue.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 30s, 2.39:1, chiaroscuro lighting, synchronized dialogue.  
+**On X:** ♥ 7 · ↻ 1 · 🔖 4 · 👁 1.1K
+
+<p align="center"><img src="assets/gifs/p05.gif" width="480" alt="Intimate Psychological Drama: Mark and Elena (30s, native dialogue) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@khangnguyen_ai</code> on X, 2026-12-08</sub></p>
 
 ```text
 Generate a 30-second, cinematic realism, native synchronized dialogue short dramatic scene.
@@ -299,14 +377,21 @@ Mark: Cold, resonant, gravelly low-register baritone with an abrupt spike in ten
 Elena: Dynamic emotional trajectory: Sharp defensive counter-attack -> Pained self-vindication -> Voice cracking on core vulnerability -> Weeping, breathless confession.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p05"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p06"></a>
+
 ### 6. 24-Shot Vertical Short Film with Costume-Sheet and Location References
 
-- **Type:** Reference-to-Video
-- **Inputs:** 6 image references: character sheets (female lead in two costumes, male lead, …) + location references (IMAGE 1–6)
-- **Made on:** Ottermind
-- **Source:** [@Ottermind_ai on X](https://x.com/Ottermind_ai/status/2130693663579640153) · 2026-12-09
-- **Engagement:** ♥ 1 · ↻ 0 · 🔖 0 · 👁 136
-- **Notes:** 45s, 9:16, 1080p, 24 hard cuts; author says the whole video cost $0.90.
+**Type:** Reference-to-Video · **Inputs:** 6 image references: character sheets (female lead in two costumes, male lead, …) + location references (IMAGE 1-6)
+
+**Notes:** 45s, 9:16, 1080p, 24 hard cuts; author says the whole video cost $0.90.  
+**On X:** ♥ 1 · ↻ 0 · 🔖 0 · 👁 136
+
+<p align="center"><img src="assets/gifs/p06.gif" width="236" alt="24-Shot Vertical Short Film with Costume-Sheet and Location References preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@Ottermind_ai</code> on X, 2026-12-09</sub></p>
 
 ```text
 === FORMAT ===
@@ -379,12 +464,19 @@ Heavy rain, rain on the umbrella canopy (duller and louder than on fabric), heel
 No on-screen text, subtitles, captions, watermarks or logos. No faces from any source footage. No costume changes within a shot. The rain never stops in Act I. The burgundy coat never drifts to khaki, camel, beige or black; the plaid scarf never disappears. No third character in close-up. No slow motion, no drone moves, no whip pans, no split screens. No recognizable city landmark. No glossy skin, no beauty filter.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p06"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p07"></a>
+
 ### 7. The Eagle Huntress (45s nature documentary)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [fal.ai — What is HappyWan?](https://fal.ai/learn/devs/happywan) · fal (official model guide)
-- **Notes:** 45s, timed beats, characters named once. Platform: fal text-to-video endpoint.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 45s, timed beats, characters named once.
+
+<p align="center"><sub>Prompt by fal (official model guide)</sub></p>
 
 ```text
 A 45-second sequence from a nature documentary film: in the Altai mountains at dawn, a young eagle huntress on horseback releases her golden eagle, and the camera flies with it.
@@ -405,12 +497,19 @@ Sound: wind, hooves on frozen snow, leather creaking, the eagle's sharp cry, roa
 Use hard cuts only between shots, no morphing or dissolves. Keep every character identical in every shot. No subtitles, no captions, no on-screen text, no readable words, no logos, no brand names, no watermarks.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p07"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p08"></a>
+
 ### 8. The Birthday Sighting (1989 VHS home video)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [fal.ai — What is HappyWan?](https://fal.ai/learn/devs/happywan) · fal (official model guide)
-- **Notes:** 45s, 4:3 camcorder look with one line of dialogue. Platform: fal text-to-video endpoint.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 45s, 4:3 camcorder look with one line of dialogue.
+
+<p align="center"><sub>Prompt by fal (official model guide)</sub></p>
 
 ```text
 A 45-second home video recorded on a VHS camcorder in 1989: a family filming a child's birthday party in the backyard when something huge passes in the sky.
@@ -431,12 +530,19 @@ Sound: camcorder hiss, kids laughing, birthday cheers, a dog barking, then sudde
 Use hard cuts only between shots, no morphing or dissolves. Keep every character identical in every shot. No subtitles, no captions, no on-screen text, no logos, no watermarks.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p08"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p09"></a>
+
 ### 9. Lantern Market on the Turtles (fantasy)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [fal.ai — What is HappyWan?](https://fal.ai/learn/devs/happywan) · fal (official model guide)
-- **Notes:** 45s, one recurring character across six shots. Platform: fal text-to-video endpoint.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 45s, one recurring character across six shots.
+
+<p align="center"><sub>Prompt by fal (official model guide)</sub></p>
 
 ```text
 A 45-second sequence from a fantasy film: at night, a girl glides on a small boat through a floating lantern market on a vast lake, where the stalls float on the backs of giant sleeping turtles.
@@ -457,78 +563,127 @@ Sound: water lapping, distant chatter and sizzling food, wind chimes, plucked st
 Use hard cuts only between shots, no morphing or dissolves. Keep every character identical in every shot. No subtitles, no captions, no on-screen text, no readable words, no logos, no brand names, no watermarks.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p09"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p10"></a>
+
 ### 10. Manta Riders of the Sky Islands
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [Runway — HappyWan prompt pack](https://runway.com/prompts/happywan-prompt-pack) · Runway (official HappyWan prompt pack)
-- **Notes:** Duration: 15s. Numbered shot list + SOUND line. Platform: Runway.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** Duration: 15s. Numbered shot list + SOUND line.
+
+<p align="center"><sub>Prompt by Runway (official HappyWan prompt pack)</sub></p>
 
 ```text
 LOOK: Bright midday sun, deep blue sky, vivid saturated color, crisp and clean. Pink grass, golden trees, white waterfalls, a rainbow through the spray. Shot on an ARRI ALEXA 65, ultra-wide, fast handheld and swooping aerials, hard cuts. A chain of floating islands above a sea of turquoise clouds, waterfalls pouring off every edge. 1. Aerial: the islands hang in the sky, a rainbow arcing through the falls. 2. Handheld, running with her: a girl in an orange jacket and flying goggles sprints through tall pink grass toward the edge. 3. Low: she leaps off the cliff into open sky. 4. Wide: a giant grey manta ray swoops under her and she lands on its back, gripping the reins. 5. Tight: she laughs, hair whipping in the wind. 6. Aerial, tracking alongside: she joins a flock of riders on mantas, gliding through a stone arch draped in purple flowers. 7. Wide: the flock banks past an old stone tower as petals blow across the frame. Cut. SOUND: NO MUSIC. Wind roaring, waterfalls thundering, grass rustling, a whoop, the deep whoosh of manta wings, riders calling to each other.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p10"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p11"></a>
+
 ### 11. The Koi Dragon at Dawn
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [Runway — HappyWan prompt pack](https://runway.com/prompts/happywan-prompt-pack) · Runway (official HappyWan prompt pack)
-- **Notes:** . Numbered shot list + SOUND line. Platform: Runway.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** Numbered shot list + SOUND line.
+
+<p align="center"><sub>Prompt by Runway (official HappyWan prompt pack)</sub></p>
 
 ```text
 LOOK: Soft morning sun, light mist on the water, rich natural color. Pink cherry blossom along the shore, turquoise lake, gold scales. Shot on an ARRI ALEXA 65, wide-angle, slow handheld into fast whip pans, hard cuts. A still mountain lake at dawn, an old fisherman in a straw hat alone in a wooden boat. 1. Wide and low on the water: mist drifting, cherry trees on the far shore. 2. Tight: the surface bulges, a slow dome of water rising. 3. Handheld in the boat: the fisherman grips his oar, eyes wide. 4. Wide: a giant golden koi dragon bursts out of the lake, whiskers trailing, water pouring off its scales. 5. Low, looking up: it arcs overhead across the sun, petals swirling around it. 6. Tight: its golden eye passes the lens. 7. Wide: it crashes back into the lake and a wave rolls toward the boat. 8. Handheld in the boat: the wave lifts him, blossom raining down. Cut. SOUND: NO MUSIC. Birdsong, lapping water, a deep rumble under the surface, an explosion of water, a long rushing roar, falling spray, the boat creaking.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p11"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p12"></a>
+
 ### 12. Kitchen Dialogue at Night
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [each::labs — HappyWan Prompts: 12 Copy-Ready Prompts](https://www.eachlabs.ai/blog/happywan-prompts) · each::labs (Eftal Yurtseven)
-- **Notes:** 30s, 1080p, two-person dialogue with quoted lines.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 30s, 1080p, two-person dialogue with quoted lines.
+
+<p align="center"><sub>Prompt by each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
 Naturalistic drama, warm practical light, a small kitchen at night. Maya, early thirties, grey hoodie, and her father, sixties, reading glasses on his head. 0-10s: medium two-shot, Maya says "You kept the old radio." 10-20s: close-up on the father, he pauses, then says "It still works. Mostly." 20-30s: reverse close-up on Maya, she laughs quietly and looks down. Sound: the radio playing faintly, a fridge hum, no music.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p12"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p13"></a>
+
 ### 13. Continuous Travel Shot (Lisbon street market)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [each::labs — HappyWan Prompts: 12 Copy-Ready Prompts](https://www.eachlabs.ai/blog/happywan-prompts) · each::labs (Eftal Yurtseven)
-- **Notes:** 40s one handheld take, 1080p.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 40s one handheld take, 1080p.
+
+<p align="center"><sub>Prompt by each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
 One continuous handheld shot, early morning, a narrow street market in Lisbon. 0-15s: the camera follows a cyclist carrying bread through the stalls. 15-30s: the cyclist turns into a tiled alley, the camera keeps a steady distance behind. 30-40s: the alley opens onto a viewpoint over the river, the cyclist stops, the camera drifts past them to the view. Sound: footsteps, a vendor calling, a bicycle bell at 14s, wind at the viewpoint.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p13"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p14"></a>
+
 ### 14. Quiet Tears After a Fight (acting)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [Flixly — HappyWan Prompt Examples, Tested](https://www.flixly.ai/blog/happywan-prompt-examples) · Flixly Team
-- **Notes:** 10s, 720p 9:16 with native sound (Flixly first-take test).
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 10s, 720p 9:16 with native sound (first-take test).
+
+<p align="center"><sub>Prompt by Flixly Team</sub></p>
 
 ```text
 In a living room at night, a woman argues with her boyfriend, just wanting to be understood. When he says, 「I think we're done,」 disappointment and helplessness sink in—her eyes stay on him for a beat before dropping slowly as she presses her lips together. She gives a quiet swallow, eyes welling up, then pauses before saying softly, 「Forget it.」 Keep the performance natural and restrained. No subtitles, no background music.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p14"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p15"></a>
+
 ### 15. Old Village at Dawn (21:9 drone)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [happywan.run — HappyWan Prompt Guide with 8 Examples](https://happywan.run/docs/prompt-guide) · happywan.run (third-party guide)
-- **Notes:** 10s, 21:9.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 10s, 21:9.
+
+<p align="center"><sub>Prompt by happywan.run (third-party guide)</sub></p>
 
 ```text
 Early morning in a traditional village. A drone shot glides low over layers of tiled rooftops, then slowly descends into a stone-walled alley. In the alley, a woman in a pale blue dress walks along the wall, then turns back and smiles. Light morning mist, soft light diffused by clouds, calm cinematic tone. Sound: morning birdsong, fabric brushing as she walks, a gentle string melody.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p15"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p16"></a>
+
 ### 16. Wedding Opening: Three Shots, First Meeting to Wedding Day
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only (optional couple photos)
-- **Source:** [happywan.run — HappyWan Prompt Guide with 8 Examples](https://happywan.run/docs/prompt-guide) · happywan.run (third-party guide)
-- **Notes:** 15s, 16:9.
+**Type:** Text-to-Video · **Inputs:** Text only (optional couple photos)
+
+**Notes:** 15s, 16:9.
+
+<p align="center"><sub>Prompt by happywan.run (third-party guide)</sub></p>
 
 ```text
 Shot 1: A bus stop on a rainy day. A woman with a bob haircut holds her yellow umbrella halfway over a man standing without one. Medium shot, calm blue tones.
@@ -537,16 +692,29 @@ Shot 3: Cut to the two of them in a wedding dress and tuxedo at a flower-decorat
 Sound: rain fading into a gentle piano melody, ending with guests applauding.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p16"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<br>
+
 ## Action, Creature & Physics
+
+<p align="center"><img src="assets/covers/cat2-action.jpg" alt="Action, Creature &amp; Physics" width="100%"></p>
+
+*Chases, disasters, monsters and physics-heavy set pieces.*
+
+<a id="p17"></a>
 
 ### 17. Frozen Fury: Yellow vs Green Ice-Lake Car Chase
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Made on:** Renoise
-- **Source:** [@NoOneIsHere2603 on X](https://x.com/NoOneIsHere2603/status/2130606211334824155) · 2026-12-09
-- **Engagement:** ♥ 45 · ↻ 0 · 🔖 7 · 👁 2.7K
-- **Notes:** 30s car chase; [Style] / timeline structure.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 30s car chase; [Style] / timeline structure.  
+**On X:** ♥ 45 · ↻ 0 · 🔖 7 · 👁 2.7K
+
+<p align="center"><img src="assets/gifs/p17.gif" width="480" alt="Frozen Fury: Yellow vs Green Ice-Lake Car Chase preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@NoOneIsHere2603</code> on X, 2026-12-09</sub></p>
 
 ```text
 FROZEN FURY — YELLOW VS GREEN
@@ -652,13 +820,21 @@ Powerful supercar engine roars, turbo acceleration, tyre friction on ice, sharp 
 Preserve the exact yellow and green car designs, body shapes, spoilers, wheels, paint colors and driver identities in every shot.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p17"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p18"></a>
+
 ### 18. Tokyo Bay Bridge Disaster (no references)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only (no image refs)
-- **Source:** [@aru_ai_sns on X](https://x.com/aru_ai_sns/status/2130312573279211728) · 2026-12-08
-- **Engagement:** ♥ 0 · ↻ 0 · 🔖 0 · 👁 120
-- **Notes:** 720p, 16:9, 20s, audio on, per the post. The post caption is Japanese; the prompt itself is English.
+**Type:** Text-to-Video · **Inputs:** Text only (no image refs)
+
+**Notes:** 720p, 16:9, 20s, audio on, per the post. The post caption is Japanese; the prompt itself is English.  
+**On X:** ♥ 0 · ↻ 0 · 🔖 0 · 👁 120
+
+<p align="center"><img src="assets/gifs/p18.gif" width="432" alt="Tokyo Bay Bridge Disaster (no references) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@aru_ai_sns</code> on X, 2026-12-08</sub></p>
 
 ```text
 Gritty 35mm documentary and IMAX live-action disaster film footage shot during a violent nocturnal rainstorm on a towering Tokyo Bay suspension bridge choked with stalled traffic, cinematic 24fps motion, heavy rain droplets and glowing embers striking the camera lens, wet asphalt reflections of red brake lights and lightning flashes, crushing real-world physical mass and inertia. STRICTLY ZERO readable road signs, ZERO license plate text, ZERO logos, ZERO billboards, ZERO subtitles, ZERO watermark, ZERO spoken dialogue. The exact same colossal 120-meter black volcanic basalt sea kaiju with three jagged swept-back head horns, glowing amber eyes, massive barnacle-crusted shoulders, smoldering molten-amber chest fissures, and thick black smoke still trailing from its wounded left shoulder (NO neon cyan glow).
@@ -672,14 +848,21 @@ Gritty 35mm documentary and IMAX live-action disaster film footage shot during a
 [15s-20s] SHOT 4 — APOCALYPTIC VOLCANIC BREATH SHOCKWAVE FINALE: Hard cut to tight low-angle handheld shot framed down the wrecked car-strewn suspension bridge straight at the towering three-horned black basalt kaiju silhouetted by lightning. The titan unleashes an apocalyptic thunderous roar and blasts a blinding torrent of searing molten-orange volcanic fire and acoustic shockwave across the bay—shattering every remaining car windshield and streetlamp along the bridge in a chain-reaction of glittering glass and fireballs, knocking the camera violently backward through rain spray, embers, and blinding orange flash! Audio: earth-shattering monstrous sub-bass roar, cataclysmic volcanic firestorm blast, shattering chorus of car glass cutting sharply into storm rain and ringing silence.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p18"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p19"></a>
+
 ### 19. Giant Robot vs Sea Monster in a Burning Container Port (18 shots)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Made on:** Higgsfield
-- **Source:** [@MadMax_Series on X](https://x.com/MadMax_Series/status/2130714457743511837) · 2026-12-09
-- **Engagement (main post):** ♥ 24 · ↻ 1 · 🔖 7 · 👁 613
-- **Notes:** 45s, 18 hard cuts, 2.39:1. Prompt is in the author's reply (the main post says 'Text to video, prompt in the comment'). Parent post: https://x.com/MadMax_Series/status/2130714453465579583
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 45s, 18 hard cuts, 2.39:1.  
+**On X:** ♥ 24 · ↻ 1 · 🔖 7 · 👁 613
+
+<p align="center"><img src="assets/gifs/p19.gif" width="480" alt="Giant Robot vs Sea Monster in a Burning Container Port (18 shots) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@MadMax_Series</code> on X, 2026-12-09</sub></p>
 
 ```text
 [OVERALL]
@@ -726,13 +909,21 @@ Photorealistic live-action blockbuster, smoke and haze, wet reflective surfaces,
 No subtitles. No on-screen text. No slow motion. No daylight. No energy beams. No cartoon or anime look. No extra robots or creatures.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p19"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p20"></a>
+
 ### 20. First-Person Santa Sleigh Flight (one continuous shot)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [@spiritform on X](https://x.com/spiritform/status/2130195705931374896) · 2026-12-08
-- **Engagement:** ♥ 2 · ↻ 0 · 🔖 0 · 👁 110
-- **Notes:** Raw prompt generated by a Comfy Agent (per the post); the author says they should have edited part of it.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** Raw agent-generated prompt (per the author); the author says part of it should have been edited.  
+**On X:** ♥ 2 · ↻ 0 · 🔖 0 · 👁 110
+
+<p align="center"><img src="assets/gifs/p20.gif" width="270" alt="First-Person Santa Sleigh Flight (one continuous shot) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@spiritform</code> on X, 2026-12-08</sub></p>
 
 ```text
 Photorealistic cinematic first-person POV from the driver's seat of Santa's wooden sleigh at dusk, one continuous unbroken flying shot, handheld-steady camera at eye level. In the foreground bottom of frame: red leather-gloved hands holding the leather reins, the polished gold-trimmed sleigh front rail and curved runners. Ahead, a team of eight reindeer in leather harness with brass bells gallop through the air, antlers silhouetted, breath steaming, hooves kicking, harness straps swaying, a faint soft glow of lantern light on the lead reindeer.
@@ -744,17 +935,23 @@ Shot progression, continuous:
 [End] The reindeer gently slow and land softly on the snow-covered pitched rooftop of a farmhouse beside a brick chimney, the sleigh runners settling into deep fresh snow with a soft puff of powder, the camera settling to a gentle stop, bells jingling softly, the final frames hold still with the glowing barn and snowy fields ahead.
 
 Realistic lighting, natural motion blur, volumetric snow in the air, filmic color grade, fine film grain, shallow atmospheric haze, photoreal fur and leather textures. Audio: whooshing wind, jingling sleigh bells, galloping hoofbeats in air, soft landing thump on snow. No text, no logos, no cartoon or animation style, no extra cuts, no distorted reindeer anatomy.
-
-#ComfyUI #HappyWan
 ```
+
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p20"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p21"></a>
 
 ### 21. Stormy NYC Sci-Fi Monster Action (45s, rapid hard cuts)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only (author's tip: HappyWan matches better with quality reference images)
-- **Source:** [@EccentrismArt on X](https://x.com/EccentrismArt/status/2130414893790859720) · 2026-12-08
-- **Engagement:** ♥ 1 · ↻ 0 · 🔖 0 · 👁 116
-- **Notes:** 45s, photoreal, rain, aggressive editing.
+**Type:** Text-to-Video · **Inputs:** Text only (author's tip: HappyWan matches better with quality reference images)
+
+**Notes:** 45s, photoreal, rain, aggressive editing.  
+**On X:** ♥ 1 · ↻ 0 · 🔖 0 · 👁 116
+
+<p align="center"><img src="assets/gifs/p21.gif" width="384" alt="Stormy NYC Sci-Fi Monster Action (45s, rapid hard cuts) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@EccentrismArt</code> on X, 2026-12-08</sub></p>
 
 ```text
 Cinematic 45-second big-budget sci-fi action sequence, photoreal with flawless visual effects, fast aggressive editing with rapid hard cuts. Stormy night in New York City, heavy rain. Gritty, desaturated grade with crushed blacks, wet reflective streets, sodium-orange streetlights, cold white searchlights cutting through rain and smoke. Shot handheld by a camera operator caught in the chaos: shaky, reactive framing, fast reframes, rain and grime on the lens, motion blur, focus that hunts, real lens flares. Helicopter shots have rotor vibration and banking drift. Feels like real footage, not CGI.
@@ -777,71 +974,119 @@ THE GENERAL: older general in his 60s, gray stubble, lined face, combat helmet w
 00:28-00:30: Hard cut to: Helicopter shot between the towers. The monster lands a massive punch to her face, tearing loose copper plates and exposing the rusted iron skeleton underneath.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p21"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p22"></a>
+
 ### 22. The Polite Monster
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [fal.ai — What is HappyWan?](https://fal.ai/learn/devs/happywan) · fal (official model guide)
-- **Notes:** One-line prompt; fal says HappyWan builds the city, crowd, rain and the apology on its own. Platform: fal text-to-video endpoint.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** One-line prompt; the guide says HappyWan builds the city, crowd, rain and the apology on its own.
+
+<p align="center"><sub>Prompt by fal (official model guide)</sub></p>
 
 ```text
 A disaster-movie-style comedy where a polite hundred-metre monster in a tiny necktie, carrying a shipping-container briefcase, tiptoes through a rainy city at rush hour saying 'sorry, excuse me' because he is late for work.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p22"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p23"></a>
+
 ### 23. The Fruit Bites Back (farmers' market horror-comedy)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [Runway — HappyWan prompt pack](https://runway.com/prompts/happywan-prompt-pack) · Runway (official HappyWan prompt pack)
-- **Notes:** Duration: 10s. Numbered shot list + SOUND line. Platform: Runway.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** Duration: 10s. Numbered shot list + SOUND line.
+
+<p align="center"><sub>Prompt by Runway (official HappyWan prompt pack)</sub></p>
 
 ```text
 Photorealistic live action. Warm afternoon sun, rich natural color. Shot on an ARRI ALEXA 65 with a wide-angle lens, frantic handheld, Dutch angles, hard cuts. A busy outdoor farmers' market, striped awnings, crates piled with peaches, oranges and watermelons. 1. Handheld: a shopper in her fifties in a green cardigan smiles and reaches for a peach. 2. Tight: her fingers close on it. 3. Tight: the peach splits open into a mouth of human teeth and a pink tongue, snapping at her. 4. Dutch: she jumps back as every fruit on the stall opens a mouth, chattering. 5. Low on the ground: watermelons roll off the stall, grinning with jagged teeth, and give chase. 6. Running with the crowd: legs and shopping bags rush past the lens, a melon bouncing after them. 7. Low: the stallholder in a straw hat and apron swings a broom at a pack of snapping strawberries. Cut. SOUND: NO MUSIC. Market chatter, a juicy rip, teeth snapping, a rising chorus of chattering fruit, watermelons thudding on concrete, screams, a broom whacking.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p23"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p24"></a>
+
 ### 24. Spider Babies of Midtown
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [Runway — HappyWan prompt pack](https://runway.com/prompts/happywan-prompt-pack) · Runway (official HappyWan prompt pack)
-- **Notes:** Duration: 31s · two clips back to back. Numbered shot list + SOUND line. Platform: Runway.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** Duration: 31s · two clips back to back. Numbered shot list + SOUND line.
+
+<p align="center"><sub>Prompt by Runway (official HappyWan prompt pack)</sub></p>
 
 ```text
 Photorealistic live action. Shot on an ARRI ALEXA 65 with a wide-angle lens, handheld, low angles, Dutch angles, hard cuts. Midtown Manhattan on a grey, overcast morning, yellow cabs, steam from the manholes, glass towers. 1. Low on the asphalt: a cab rolls past the lens. High above, something crawls down a glass tower. 2. Looking up: a giant spider with the head of a smiling baby creeps down the glass, eight black legs tapping. 3. Handheld on a man in a tan trench coat on his phone. He looks up and stops talking. 4. Wide on the crosswalk: pedestrians and a cyclist scatter. 5. Low under a parked car: hairy legs step past, then a huge baby face peers in and giggles. 6. Through a cab windshield: an old driver in a flat cap stares at a baby face filling the glass. 7. Handheld: a fire engine screeches in; firefighters load a giant pink dummy onto the ladder. 8. Tight: the dummy pops into the baby's mouth. It sucks happily and goes quiet. 9. Wide from a rooftop: dozens more spider babies cling to the skyline. Cut. SOUND: NO MUSIC. Traffic, horns, a phone call cut off, legs clicking on glass, baby giggles, screams, a siren, a rubbery pop, contented sucking.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p24"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p25"></a>
+
 ### 25. Merfolk vs. the Crab Army (underwater)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [Runway — HappyWan prompt pack](https://runway.com/prompts/happywan-prompt-pack) · Runway (official HappyWan prompt pack)
-- **Notes:** . Numbered shot list + SOUND line. Platform: Runway.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** Numbered shot list + SOUND line.
+
+<p align="center"><sub>Prompt by Runway (official HappyWan prompt pack)</sub></p>
 
 ```text
 LOOK: Sunbeams through clear blue-green water, rich saturated color. Red crab shells, teal and green tails, golden sand. Shot on an ARRI ALEXA 65 in an underwater housing, ultra-wide, handheld, Dutch angles, hard cuts. A kelp forest on a sandy seabed, shafts of light from the surface. 1. Low on the sand: giant red crabs the size of cars march out of the kelp, sand billowing. 2. Tight: a claw snaps open toward the lens. 3. Dutch: merfolk warriors dive down from the light, teal tails flicking, bone spears raised. 4. Handheld: a merman drives his spear at a crab's shell. 5. Low: a claw clamps the spear shaft. 6. Wide: the battle swirls across the seabed, merfolk circling the crabs like a school of fish. 7. Looking up: a band of merfolk lift a thrashing crab up toward the bright surface. Cut. SOUND: NO MUSIC. Underwater rushing, muffled war cries, claws clacking, shells cracking, bubbles bursting, spears thudding on armour.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p25"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p26"></a>
+
 ### 26. Duel at a Sunset Lake
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [Flixly — HappyWan Prompt Examples, Tested](https://www.flixly.ai/blog/happywan-prompt-examples) · Flixly Team
-- **Notes:** 12s, 720p 9:16 (Flixly first-take test). A fight written as beats.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 12s, 720p 9:16 (first-take test). A fight written as beats.
+
+<p align="center"><sub>Prompt by Flixly Team</sub></p>
 
 ```text
 A young man in white and a swordswoman in brown meet for a duel by a sunset lake. On the left, golden reeds and a gravel shore; on the right, shallow water and the low sun, with white fluff floating in the breeze. Each holds a long straight sword in one hand. They trade slashes and parries along the bank, kicking up spray as the fight moves into the shallows. In the end, he gets the better of her. She falls to her knees by the water, and he turns and walks into the reeds. Cinematic live action, warm backlight. {ringing steel, splashing water, wind through the reeds} No subtitles, no background music.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p26"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<br>
+
 ## Character, Dance & Music Video
+
+<p align="center"><img src="assets/covers/cat3-dance.jpg" alt="Character, Dance &amp; Music Video" width="100%"></p>
+
+*Dance, performance and music video with consistent performers.*
+
+<a id="p27"></a>
 
 ### 27. Hip-Hop x R&B Music Video: 20 Shots, 2 Performers, 4 Looks
 
-- **Type:** Reference-to-Video
-- **Inputs:** Character sheets as image references (<<<image_1>>>, <<<image_2>>>, … one per performer per look), made with Nano Banana 3
-- **Made on:** Higgsfield
-- **Source:** [@ivanka_humeniuk on X](https://x.com/ivanka_humeniuk/status/2130472597162746229) · 2026-12-09
-- **Engagement:** ♥ 141 · ↻ 7 · 🔖 118 · 👁 4.8K
-- **Notes:** 44s music video; 2 performers x 2 looks, consistent across outfits and locations.
+**Type:** Reference-to-Video · **Inputs:** Character sheets as image references (<<<image_1>>>, <<<image_2>>>, … one per performer per look), made with Nano Banana 3
+
+**Notes:** 44s music video; 2 performers x 2 looks, consistent across outfits and locations.  
+**On X:** ♥ 141 · ↻ 7 · 🔖 118 · 👁 4.8K
+
+<p align="center"><img src="assets/gifs/p27.gif" width="480" alt="Hip-Hop x R&amp;B Music Video: 20 Shots, 2 Performers, 4 Looks preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@ivanka_humeniuk</code> on X, 2026-12-09</sub></p>
 
 ```text
 A 44-second high-budget hip-hop and R&B music video with two performers, a rapper and a singer, cut hard on the beat of its song: exactly twenty shots joined by nineteen hard cuts. Six of the shots are long continuous takes. Everything plays at real speed. The rapper and the singer are the only two people in the whole video; every place is otherwise empty.
@@ -880,13 +1125,21 @@ Camera: always moving, precise and energetic: low wide angles from the ground, d
 Sound: the song <<<audio_1>>> plays whole and unchanged from the first frame to the last; it is the only sound. The female voice of the song belongs to the singer and the male voice to the rapper. From 0 to 2 s the singer sings. From 2 to 16 s the rapper raps; the faint female echoes after his first two lines are backing vocals that nobody on screen sings. From 16 to 36 s the singer sings alone. At 36 s the rapper raps one short line and the singer answers; at 39 s he raps one more short line and she answers; she sings the last line and he doubles it quietly. Whoever is on screen while their own voice is heard moves their lips exactly with it; while the other voice is heard, their lips stay closed.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p27"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p28"></a>
+
 ### 28. Gritty Gym One-Take Dance (photo as character)
 
-- **Type:** Reference-to-Video
-- **Inputs:** <photo> as Character
-- **Source:** [@tarumainfo on X](https://x.com/tarumainfo/status/2130170631257993414) · 2026-12-08
-- **Engagement:** ♥ 10 · ↻ 1 · 🔖 6 · 👁 1K
-- **Notes:** 720p, single continuous push-pull camera dance performance.
+**Type:** Reference-to-Video · **Inputs:** <photo> as Character
+
+**Notes:** 720p, single continuous push-pull camera dance performance.  
+**On X:** ♥ 10 · ↻ 1 · 🔖 6 · 👁 1K
+
+<p align="center"><img src="assets/gifs/p28.gif" width="384" alt="Gritty Gym One-Take Dance (photo as character) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@tarumainfo</code> on X, 2026-12-08</sub></p>
 
 ```text
 Generate a high-intensity, continuous one-take (oner) dance performance featuring multiple dancers in a gritty, industrial gym. The cinematography utilizes a "push-pull" kinetic camera. Each person has quick showoff dance with their unique dance style. 
@@ -900,16 +1153,29 @@ Make sure each dancer has a unique wardrobe that differs from the image referenc
 Avoid duplicated cast members and glitchy movements. Ensure match-on-action transitions and steady eyeline alignment across opposing character setups.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p28"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<br>
+
 ## Reference & Remake (character sheets, product, motion, audio)
+
+<p align="center"><img src="assets/covers/cat4-reference.jpg" alt="Reference &amp; Remake (character sheets, product, motion, audio)" width="100%"></p>
+
+*Character sheets, product shots, motion and audio references.*
+
+<a id="p29"></a>
 
 ### 29. The Quiet Girl vs the Bully (K-drama school cafeteria)
 
-- **Type:** Reference-to-Video
-- **Inputs:** Character reference images (face/hair/figure come from references)
-- **Made on:** Pollo AI
-- **Source:** [@manibuildsAI on X](https://x.com/manibuildsAI/status/2130167114325713021) · 2026-12-08
-- **Engagement:** ♥ 45 · ↻ 5 · 🔖 7 · 👁 1.7K
-- **Notes:** Multi-character cast with fixed outfits per shot.
+**Type:** Reference-to-Video · **Inputs:** Character reference images (face/hair/figure come from references)
+
+**Notes:** Multi-character cast with fixed outfits per shot.  
+**On X:** ♥ 45 · ↻ 5 · 🔖 7 · 👁 1.7K
+
+<p align="center"><img src="assets/gifs/p29.gif" width="432" alt="The Quiet Girl vs the Bully (K-drama school cafeteria) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@manibuildsAI</code> on X, 2026-12-08</sub></p>
 
 ```text
 [Style]
@@ -935,13 +1201,21 @@ Lighting: warm, bright midday sunlight through the windows with soft natural con
 • 42–45s: Ha-eun snaps her fingers again. The whole cafeteria unfreezes at once and noise and motion return. Then everyone stops and stares at Ji-a, kneeling alone in the aisle with the cloth. Ha-eun picks up her full tray from the table and walks away down the aisle. Cut to black.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p29"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p30"></a>
+
 ### 30. Frost Warden Knight (character sheet + opening frame)
 
-- **Type:** Reference-to-Video
-- **Inputs:** Image 1 = character sheet, Image 2 = opening frame
-- **Source:** [@blackbear_room on X](https://x.com/blackbear_room/status/2130164383393407137) · 2026-12-08
-- **Engagement:** ♥ 0 · ↻ 0 · 🔖 0 · 👁 74
-- **Notes:** 30s, 16:9. Prompt ends with explicit audio rules (no music).
+**Type:** Reference-to-Video · **Inputs:** Image 1 = character sheet, Image 2 = opening frame
+
+**Notes:** 30s, 16:9. Prompt ends with explicit audio rules (no music).  
+**On X:** ♥ 0 · ↻ 0 · 🔖 0 · 👁 74
+
+<p align="center"><img src="assets/gifs/p30.gif" width="384" alt="Frost Warden Knight (character sheet + opening frame) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@blackbear_room</code> on X, 2026-12-08</sub></p>
 
 ```text
 Image 1 is the character sheet of the Frost Warden. Image 2 is the opening frame. Keep the knight's face, short dark hair, armor, ash grey cape, white fur collar and longsword exactly as in Image 1 in every shot. He wears no helmet. Keep the setting, light and color of Image 2.
@@ -967,14 +1241,21 @@ Shot 8 [25-30s]: Wide low angle from behind and to the side of the knight. He ri
 Sound: sound effects only. Deep rumbling roar of collapsing ice, sharp cracking, howling wind, the metallic ring of the blade, steaming breath. Just before the sword hits the ice the sound drops to only wind for a beat, then a heavy impact and a ringing frost burst. A rising crackle as the glacier freezes, and a massive crystalline shatter at the end. No dialogue. No background music. No humming, no choir, no musical tones.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p30"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p31"></a>
+
 ### 31. The Overdue Library Book (magical rom-com, 2 character refs)
 
-- **Type:** Reference-to-Video
-- **Inputs:** Visitor + Librarian reference images
-- **Made on:** Higgsfield (Nano Banana 3 images)
-- **Source:** [@Kiber_Alla on X](https://x.com/Kiber_Alla/status/2130719469492199867) · 2026-12-09
-- **Engagement (main post):** ♥ 3 · ↻ 1 · 🔖 0 · 👁 117
-- **Notes:** 30s, 16:9, 1.5-2.5s shots with hard cuts. Prompt is in the author's reply. Parent post: https://x.com/Kiber_Alla/status/2130719466166292669
+**Type:** Reference-to-Video · **Inputs:** Visitor + Librarian reference images
+
+**Notes:** 30s, 16:9, 1.5-2.5s shots with hard cuts.  
+**On X:** ♥ 3 · ↻ 1 · 🔖 0 · 👁 117
+
+<p align="center"><img src="assets/gifs/p31.gif" width="480" alt="The Overdue Library Book (magical rom-com, 2 character refs) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@Kiber_Alla</code> on X, 2026-12-09</sub></p>
 
 ```text
 30 seconds, 16:9, a cinematic magical romantic comedy, hard cuts, shots of 1.5 to 2.5 seconds. A nervous young woman returns a book to a magical old library and tries to talk to the handsome librarian. The book turns out to be three hundred years overdue.
@@ -1021,13 +1302,21 @@ ALWAYS TRUE
 Only the speaking character moves the lips; during the INNER VOICE her lips stay closed. The computer screen, the book stamp and the form are never readable. The echoes appear only in shot 10 and only behind her. No eyes light up. No subtitles, no text. No wide shots of faces, no top-down shots, no frozen first or last frame.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p31"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p32"></a>
+
 ### 32. Perfume Reel Ad: Character Sheet + Product Shot
 
-- **Type:** Reference-to-Video
-- **Inputs:** Reference 1 = character sheet (face/outfit only), reference 2 = perfume bottle
-- **Source:** [@dantedelao89 on X](https://x.com/dantedelao89/status/2130719892391563426) · 2026-12-09
-- **Engagement:** ♥ 0 · ↻ 0 · 🔖 0 · 👁 8
-- **Notes:** 480p, 9:16, 10s, with audio. Contains one quoted line in Spanish; the rest is English.
+**Type:** Reference-to-Video · **Inputs:** Reference 1 = character sheet (face/outfit only), reference 2 = perfume bottle
+
+**Notes:** 480p, 9:16, 10s, with audio. Contains one quoted line in Spanish; the rest is English.  
+**On X:** ♥ 0 · ↻ 0 · 🔖 0 · 👁 8
+
+<p align="center"><img src="assets/gifs/p32.gif" width="236" alt="Perfume Reel Ad: Character Sheet + Product Shot preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@dantedelao89</code> on X, 2026-12-09</sub></p>
 
 ```text
 Vertical social media ad (like an Instagram Reel). The woman from reference image 1 (character sheet: use it ONLY to keep her face, hair, skin tone and outfit identical; never show the sheet or a grid in the video) is the influencer. She stands in a bright, modern minimalist room with soft natural window light, holding the perfume bottle from reference image 2 (brand NOCTYRA, keep the bottle, gold cap and label exactly as in the reference) in her hand at chest height. Smartphone-style handheld framing, medium shot, slight push-in. She looks into the camera, smiles and says in neutral Spanish: "Descubre Noctyra: un aroma suave, elegante y que dura todo el día." Then she lifts the bottle next to her face, gives one gentle spritz in the air, and smiles. Natural lip-synced speech, soft ambient room tone, light upbeat background music. Realistic, polished commercial look, consistent face and bottle throughout.
@@ -1035,49 +1324,82 @@ Vertical social media ad (like an Instagram Reel). The woman from reference imag
 
 *Translation of the one Spanish line in the prompt ("Descubre Noctyra: un aroma suave, elegante y que dura todo el día."): "Discover Noctyra: a soft, elegant scent that lasts all day."*
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p32"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p33"></a>
+
 ### 33. Character + Location + Wardrobe (3 image refs)
 
-- **Type:** Reference-to-Video
-- **Inputs:** Image 1 = character, Image 2 = location, Image 3 = coat
-- **Source:** [each::labs — HappyWan Prompts: 12 Copy-Ready Prompts](https://www.eachlabs.ai/blog/happywan-prompts) · each::labs (Eftal Yurtseven)
-- **Notes:** 15s. Each reference gets a number and one job.
+**Type:** Reference-to-Video · **Inputs:** Image 1 = character, Image 2 = location, Image 3 = coat
+
+**Notes:** 15s. Each reference gets a number and one job.
+
+<p align="center"><sub>Prompt by each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
 The woman in Image 1 walks through the bookshop in Image 2, wearing the coat from Image 3. Medium tracking shot, she runs a finger along the spines and pulls out a red book at 10s. Keep her face and the coat identical to the references. Sound: quiet store ambience, pages turning.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p33"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p34"></a>
+
 ### 34. Borrow the Motion, Keep the Look (dance transfer)
 
-- **Type:** Reference-to-Video (motion transfer)
-- **Inputs:** Image 1 = robot, Video 1 = dance motion, Image 2 = rooftop, Audio 1 = beat
-- **Source:** [each::labs — HappyWan Prompts: 12 Copy-Ready Prompts](https://www.eachlabs.ai/blog/happywan-prompts) · each::labs (Eftal Yurtseven)
-- **Notes:** 12s. Video + audio references.
+**Type:** Reference-to-Video (motion transfer) · **Inputs:** Image 1 = robot, Video 1 = dance motion, Image 2 = rooftop, Audio 1 = beat
+
+**Notes:** 12s. Video + audio references.
+
+<p align="center"><sub>Prompt by each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
 The robot from Image 1 performs the dance from Video 1, same timing and moves. Setting: the rooftop in Image 2 at sunset. Camera: static wide shot. Sound: use the beat from Audio 1.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p34"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p35"></a>
+
 ### 35. A Voice for the Mascot (plush fox)
 
-- **Type:** Reference-to-Video (image + audio)
-- **Inputs:** Image 1 = plush fox, Audio 1 = voice
-- **Source:** [each::labs — HappyWan Prompts: 12 Copy-Ready Prompts](https://www.eachlabs.ai/blog/happywan-prompts) · each::labs (Eftal Yurtseven)
-- **Notes:** 20s.
+**Type:** Reference-to-Video (image + audio) · **Inputs:** Image 1 = plush fox, Audio 1 = voice
+
+**Notes:** 20s.
+
+<p align="center"><sub>Prompt by each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
 The plush fox from Image 1 sits on a desk and talks to camera in the voice from Audio 1. It says: "Three things you didn't know about our app. One, it works offline." Close-up, slight handheld sway, the fox's ears twitch on each pause. Background: soft blurred office.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p35"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<br>
+
 ## UGC, Ads & Product
+
+<p align="center"><img src="assets/covers/cat5-ugc.jpg" alt="UGC, Ads &amp; Product" width="100%"></p>
+
+*Influencer-style clips, mascot ads and clean product shots.*
+
+<a id="p36"></a>
 
 ### 36. 45s Talking AI Influencer in a Car (5 shots)
 
-- **Type:** Reference-to-Video
-- **Inputs:** {image1} = character, {product_image} = product, {script} = your script
-- **Made on:** Arcads
-- **Source:** [@Voxyz_ai on X](https://x.com/Voxyz_ai/status/2130328297552912795) · 2026-12-08
-- **Engagement:** ♥ 112 · ↻ 8 · 🔖 46 · 👁 9K
-- **Notes:** 45s vertical 9:16, five shots, lip-synced script. Template with placeholders.
+**Type:** Reference-to-Video · **Inputs:** {image1} = character, {product_image} = product, {script} = your script
+
+**Notes:** 45s vertical 9:16, five shots, lip-synced script. Template with placeholders.  
+**On X:** ♥ 112 · ↻ 8 · 🔖 46 · 👁 9K
+
+<p align="center"><sub>Prompt by <code>@Voxyz_ai</code> on X, 2026-12-08</sub></p>
 
 ```text
 "Create a hyper-realistic 45-second vertical iPhone video in five shots, featuring the man from {image1}.
@@ -1136,14 +1458,21 @@ Prioritize natural expressiveness, spontaneous gestures, realistic facial moveme
 thank me later.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p36"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p37"></a>
+
 ### 37. AI Gym Beaver Mascot Ad (vertical)
 
-- **Type:** Reference-to-Video
-- **Inputs:** {image1} = mascot character
-- **Made on:** Picsart
-- **Source:** [@hammertime_one on X](https://x.com/hammertime_one/status/2130690502819275061) · 2026-12-09
-- **Engagement:** ♥ 20 · ↻ 0 · 🔖 3 · 👁 560
-- **Notes:** 10s 9:16 UGC-style fitness video; author says the clip cost $0.50 to make.
+**Type:** Reference-to-Video · **Inputs:** {image1} = mascot character
+
+**Notes:** 10s 9:16 UGC-style fitness video; author says the clip cost $0.50 to make.  
+**On X:** ♥ 20 · ↻ 0 · 🔖 3 · 👁 560
+
+<p align="center"><img src="assets/gifs/p37.gif" width="202" alt="AI Gym Beaver Mascot Ad (vertical) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@hammertime_one</code> on X, 2026-12-09</sub></p>
 
 ```text
 Create a hyper-realistic 10-second vertical 9:16 fitness video featuring the anthropomorphic beaver mascot from {image1}.
@@ -1176,26 +1505,41 @@ Duration: exactly 10 seconds. Aspect ratio: 9:16. Frame rate: 30 FPS.
 Style: hyper-realistic, raw smartphone footage, authentic viral social media content.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p37"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p38"></a>
+
 ### 38. NORTHLINE Cold Brew TV Commercial (40s)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [@marcusyul on X](https://x.com/marcusyul/status/2130029681596665943) · 2026-12-07
-- **Engagement:** ♥ 12 · ↻ 3 · 🔖 1 · 👁 25K
-- **Notes:** HappyWan Prime, 16:9, 720p, 40s. Includes a continuous no-cut hand/object interaction shot.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** HappyWan Prime, 16:9, 720p, 40s. Includes a continuous no-cut hand/object interaction shot.  
+**On X:** ♥ 12 · ↻ 3 · 🔖 1 · 👁 25K
+
+<p align="center"><img src="assets/gifs/p38.gif" width="432" alt="NORTHLINE Cold Brew TV Commercial (40s) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@marcusyul</code> on X, 2026-12-07</sub></p>
 
 ```text
 A 40-second cinematic TV commercial for a fictional cold brew coffee brand called "NORTHLINE". Story: a tired night-shift nurse finishes her shift at dawn. Shot 1: wide establishing shot of a city hospital at blue hour, rain-soaked street, neon reflections. Shot 2: medium shot, she walks out of the sliding doors, exhausted, rubbing her eyes, her ID badge stays clipped to her scrubs the whole time. Shot 3: close-up of her hand taking a matte black can with bold white text "NORTHLINE" out of the fridge of a small corner shop. Shot 4: one continuous close-up with no cut: she pulls the tab, the can opening clicks open facing her, and she brings that same opening straight to her lips and takes the first sip; the opening she drinks from is exactly where the tab was pulled; the first sunrise light hits her eyes. Shot 5: smooth tracking shot as she walks home along the river holding the open can, the city waking up, she smiles. Shot 6: product hero shot of the can on a wet stone ledge with the skyline behind, clean on-screen text "NORTHLINE. Made for the after-shift." Physically realistic hand and object interactions, consistent props between shots, warm cinematic color grade, 35mm film texture, shallow depth of field, ambient city sounds, soft piano score that builds to the final shot.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p38"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p39"></a>
+
 ### 39. Vertical Fashion Video, 30s (elevator doors)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Made on:** Wivy
-- **Source:** [@SerJArt7trp on X](https://x.com/SerJArt7trp/status/2130732432253173985) · 2026-12-09
-- **Engagement:** ♥ 0 · ↻ 0 · 🔖 0 · 👁 12
-- **Notes:** 30s, 9:16, 24fps.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 30s, 9:16, 24fps.  
+**On X:** ♥ 0 · ↻ 0 · 🔖 0 · 👁 12
+
+<p align="center"><img src="assets/gifs/p39.gif" width="270" alt="Vertical Fashion Video, 30s (elevator doors) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@SerJArt7trp</code> on X, 2026-12-09</sub></p>
 
 ```text
 Create a realistic 30-second fashion video in vertical 9:16 format at 24 fps. Cinematic fashion photography: natural skin texture, detailed fabrics, fluid movement, and soft lighting.
@@ -1226,59 +1570,101 @@ Important:
 No visible clothing transformations while the doors are open. No changes to the woman’s face or body shape. No additional people, text, or logos. The doors must never intersect her body. She begins stepping out only after the doors have fully opened.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p39"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p40"></a>
+
 ### 40. Product Hero Film (matte black coffee grinder)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [each::labs — HappyWan Prompts: 12 Copy-Ready Prompts](https://www.eachlabs.ai/blog/happywan-prompts) · each::labs (Eftal Yurtseven)
-- **Notes:** 20s, 1080p, timed beats + sound line.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 20s, 1080p, timed beats + sound line.
+
+<p align="center"><sub>Prompt by each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
 Premium product film, dark studio, soft top light. A matte black ceramic coffee grinder on a slate plinth. 0-6s: slow push in from a wide shot, steam drifts across the frame. 6-14s: close-up, a hand turns the dial, beans drop into the hopper in slow motion. 14-20s: pull back to a locked-off wide, the grinder centered, light sweeps once across the surface. Sound: low ambient hum, the crunch of beans, one soft chime at 18s. No text on screen.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p40"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p41"></a>
+
 ### 41. Packshot to Lifestyle (pour shot)
 
-- **Type:** Image-to-Video
-- **Inputs:** 1 product photo as first frame
-- **Source:** [each::labs — HappyWan Prompts: 12 Copy-Ready Prompts](https://www.eachlabs.ai/blog/happywan-prompts) · each::labs (Eftal Yurtseven)
-- **Notes:** 15s. Describes motion only, not the picture.
+**Type:** Image-to-Video · **Inputs:** 1 product photo as first frame
+
+**Notes:** 15s. Describes motion only, not the picture.
+
+<p align="center"><sub>Prompt by each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
 Start on the product exactly as shown. 0-5s: hold still, then the background dissolves into a sunny balcony. 5-15s: a hand enters frame, lifts the bottle and pours into a glass, slow push in on the pour. Sound: birds, the pour, ice clinking.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p41"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p42"></a>
+
 ### 42. Product Page Video (sneaker, 1:1)
 
-- **Type:** Reference-to-Video
-- **Inputs:** 1 product photo as @image1
-- **Source:** [happywan.run — HappyWan Prompt Guide with 8 Examples](https://happywan.run/docs/prompt-guide) · happywan.run (third-party guide)
-- **Notes:** 8s, 1:1.
+**Type:** Reference-to-Video · **Inputs:** 1 product photo as @image1
+
+**Notes:** 8s, 1:1.
+
+<p align="center"><sub>Prompt by happywan.run (third-party guide)</sub></p>
 
 ```text
 Keep the shape, color, and proportions of the sneaker in @image1 exactly. A white running shoe sits on a light gray round pedestal. An orbit shot circles halfway around it, showing the mesh texture and the side of the sole. Then a hand pulls the laces and ties them into a bow. Bright, even soft light, clean white background. Sound: laces sliding, light electronic background music.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p42"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p43"></a>
+
 ### 43. Skincare Product Shot (serum dropper, 3:4)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [happywan.run — HappyWan Prompt Guide with 8 Examples](https://happywan.run/docs/prompt-guide) · happywan.run (third-party guide)
-- **Notes:** 6s, 3:4. Source notes logos/names may not render accurately.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 6s, 3:4. Source notes logos/names may not render accurately.
+
+<p align="center"><sub>Prompt by happywan.run (third-party guide)</sub></p>
 
 ```text
 A clear glass dropper bottle of serum stands in shallow water in front of a soft pink background. A single clear drop falls from the dropper tip, sending round ripples across the water as rose petals float nearby. Extreme close-up, slow motion, rim light from behind making the bottle's outline sparkle. Clean, fresh tones. Sound: a clear water drop, minimal electronic background music.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p43"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<br>
+
 ## Anime & Stylized
+
+<p align="center"><img src="assets/covers/cat6-anime.jpg" alt="Anime &amp; Stylized" width="100%"></p>
+
+*Anime, ink, yarn, felt and hand-drawn looks.*
+
+<a id="p44"></a>
 
 ### 44. AAA Fantasy Game Cinematic Trailer
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [@itsPixieVerse on X](https://x.com/itsPixieVerse/status/2130328645663429077) · 2026-12-08
-- **Engagement:** ♥ 5 · ↻ 0 · 🔖 4 · 👁 336
-- **Notes:** Pre-rendered CG game-trailer look, dialogue in English.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** Pre-rendered CG game-trailer look, dialogue in English.  
+**On X:** ♥ 5 · ↻ 0 · 🔖 4 · 👁 336
+
+<p align="center"><img src="assets/gifs/p44.gif" width="480" alt="AAA Fantasy Game Cinematic Trailer preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@itsPixieVerse</code> on X, 2026-12-08</sub></p>
 
 ```text
 AAA game cinematic trailer, pre-rendered CG like a high-budget fantasy game launch trailer: stylized semi-realistic characters with idealized faces, large luminous eyes, porcelain skin with subsurface glow, individually simulated hair strands, real fabric with weave and wear; massive particle and energy effects, volumetric god rays, haze and floating dust, low golden-hour backlight with sun flare, deep contrast, bloom, subtle chromatic aberration and film grain, anamorphic lens, shallow depth of field, fast handheld and drone camera work with real motion blur. NOT live-action, NOT a collectible figurine or statue, NOT a toy, NOT 2D anime, NOT a gameplay screenshot, NO HUD, no plastic skin.
@@ -1327,14 +1713,21 @@ SHOTS
 AUDIO: a crackling campfire, desert night crickets, the storyteller's warm voice, a whoosh of sparks / a roaring dune eruption, beating wings, a rising sandstorm, camels groaning, caravan bells / her call / music starts as she turns back: driving frame drums, oud and a soaring string section / a sharp wind slash and a metallic clang off bronze / a ground-shaking pursuit, smashing stone arches / a toppling spire / a howling sandstorm, a board splintering, a body tumbling / a rushing sand avalanche, her strained breath / a deep distant caravan horn, once / her whisper / a colossal roaring whirlwind and the full orchestra / the horn twice / a rush of wind, fluttering silk, a massive stone door grinding shut behind her / a deep rumble fading into the dunes / back to the crackling fire and crickets / the little girl's voice / a soft, warm final note on the oud. Dialogue in English.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p44"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p45"></a>
+
 ### 45. LAST PETAL: Sumi-e Ink Anime Action Short
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Made on:** Higgsfield
-- **Source:** [@gridzzle on X](https://x.com/gridzzle/status/2130249772720115840) · 2026-12-08
-- **Engagement:** ♥ 2 · ↻ 0 · 🔖 0 · 👁 96
-- **Notes:** Black, white and one deep red; single-prompt generation.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** Black, white and one deep red; single-prompt generation.  
+**On X:** ♥ 2 · ↻ 0 · 🔖 0 · 👁 96
+
+<p align="center"><img src="assets/gifs/p45.gif" width="480" alt="LAST PETAL: Sumi-e Ink Anime Action Short preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@gridzzle</code> on X, 2026-12-08</sub></p>
 
 ```text
 A Japanese hand-drawn anime action short with a sumi-e ink-painting style: rough black brush strokes, splashes of ink, white paper texture, and a single colour, deep red, used only for the camellia flower and the scarf. Animated on twos at 12 drawings per second with impact frames, speed lines and held poses.
@@ -1364,13 +1757,21 @@ SOUND: silence and wind, a single shakuhachi note, then sharp sword sounds and i
 ALWAYS TRUE: black, white, and one deep red only. One swordswoman. No subtitles, no text, no logos, no watermark.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p45"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p46"></a>
+
 ### 46. Hot-Blooded Anime Duel Above Floating Ruins (45s)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2130720516109643827) · 2026-12-09
-- **Engagement:** ♥ 2 · ↻ 0 · 🔖 0 · 👁 184
-- **Notes:** 45s, timestamped 3-second beats.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 45s, timestamped 3-second beats.  
+**On X:** ♥ 2 · ↻ 0 · 🔖 0 · 👁 184
+
+<p align="center"><img src="assets/gifs/p46.gif" width="432" alt="Hot-Blooded Anime Duel Above Floating Ruins (45s) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@Goodmanprotocol</code> on X, 2026-12-09</sub></p>
 
 ```text
 Create a 45-second, high-budget original hot-blooded anime action short film featuring two legendary warriors fighting their ultimate duel above ancient floating ruins during a violent thunderstorm.
@@ -1408,13 +1809,20 @@ STRICT REQUIREMENTS: Completely original characters, weapons, costumes, abilitie
 OBJECTIVE: Deliver an emotionally intense, visually spectacular anime duel that feels like a theatrical blockbuster condensed into 45 seconds, with an unforgettable opening and an explosive climax.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p46"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p47"></a>
+
 ### 47. Three Styles in 15 Seconds: 2D Cel, Yarn Stop-Motion, 35mm Live-Action
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [@insmind_com on X](https://x.com/insmind_com/status/2130269202850414607) · 2026-12-08
-- **Engagement:** ♥ 2 · ↻ 0 · 🔖 0 · 👁 88
-- **Notes:** 1080p 16:9. Author submitted the same prompts to HappyWan and Seedance 2.5.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 1080p 16:9. Author submitted the same prompts to HappyWan and Seedance 2.5.  
+**On X:** ♥ 2 · ↻ 0 · 🔖 0 · 👁 88
+
+<p align="center"><sub>Prompt by <code>@insmind_com</code> on X, 2026-12-08</sub></p>
 
 ```text
 Scene 1 (00:00-00:05 | 2D Cel Anime):
@@ -1427,13 +1835,21 @@ Scene 3 (00:10-00:15 | 35mm Live-Action Cinema):
 Photorealistic live-action 35mm anamorphic cinema at blue-hour dusk on a rain-slicked cobblestone harbor pier with warm amber lighthouse beams cutting through sea fog. A handheld medium-wide tracking shot follows a young fisherman in a dark olive oilskin jacket stepping off a wooden gangplank, dropping his canvas sea bag into a puddle splash, and kneeling on the wet stones as an excited golden-brown border collie sprints out of the mist and leaps straight into his arms. Raindrops splashing off shoulders, wet fur texture, genuine joyful relief, harbor rain ambience, splashing footsteps, and warm cello notes.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p47"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p48"></a>
+
 ### 48. Duel in the Drowned Theatre (15 shots of non-stop spell combat)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [@CHAseUnre on X](https://x.com/CHAseUnre/status/2130643599507460373) · 2026-12-09
-- **Engagement:** ♥ 15 · ↻ 0 · 🔖 5 · 👁 875
-- **Notes:** Rule-based prompt: hard cuts at exact timestamps up to 42s.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** Rule-based prompt: hard cuts at exact timestamps up to 42s.  
+**On X:** ♥ 15 · ↻ 0 · 🔖 5 · 👁 875
+
+<p align="center"><img src="assets/gifs/p48.gif" width="480" alt="Duel in the Drowned Theatre (15 shots of non-stop spell combat) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@CHAseUnre</code> on X, 2026-12-09</sub></p>
 
 ```text
 TITLE — DUEL IN THE DROWNED THEATRE, V5
@@ -1477,45 +1893,82 @@ SOUND: echoing hall inside, open air in the courtyard; no silent gaps. No music,
 EXCLUDE: on-screen text, logos, school robes, crests, pointed hats, wooden wands, a third person, slow motion, CG look, night, neon, rain, sunset, golden hour, blood or gore, sexualised framing. Damage persists.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p48"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p49"></a>
+
 ### 49. Wool-Felt Fox (style first)
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [Flixly — HappyWan Prompt Examples, Tested](https://www.flixly.ai/blog/happywan-prompt-examples) · Flixly Team
-- **Notes:** 8s, 720p 9:16 (Flixly first-take test).
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 8s, 720p 9:16 (first-take test).
+
+<p align="center"><sub>Prompt by Flixly Team</sub></p>
 
 ```text
 Choppy low-frame-rate motion, wool felt texture, stylized character design. A small felt fox in a knitted red scarf hops across a snowy felt meadow, stops, and catches a falling snowflake on its nose, then sneezes. Felt pine trees and a tiny felt cabin with a glowing window behind it. Visible wool fibers, soft fuzzy edges, miniature set lighting. {soft muffled hops, a tiny sneeze} No subtitles.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p49"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p50"></a>
+
 ### 50. Hand-drawn Short: The Girl and the Orange Cat
 
-- **Type:** Text-to-Video
-- **Inputs:** Text only
-- **Source:** [Flixly — HappyWan Prompt Examples, Tested](https://www.flixly.ai/blog/happywan-prompt-examples) · Flixly Team
-- **Notes:** 12s, 720p 9:16 (Flixly first-take test). One-sentence overview technique.
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 12s, 720p 9:16 (first-take test). One-sentence overview technique.
+
+<p align="center"><sub>Prompt by Flixly Team</sub></p>
 
 ```text
 A heartwarming hand-drawn animated short film in which a girl helps a drenched little orange cat in a rain-soaked alley at dusk and eventually stays with it under an eave until the rain stops. Soft watercolor backgrounds, warm lamplight reflected in puddles. {steady rain, dripping eaves, a small meow} Gentle piano music. No subtitles.
 ```
 
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p50"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="tips"></a>
+
 ## Tips from the sources
 
-- Structure that keeps long clips on script: one line for format/look, then who is in it and what must not change, then timed beats, then a sound line (each::labs, fal, Runway).
-- Past ~15 seconds the timing *is* the prompt; without time markers, beats bunch up at the start (each::labs).
-- Name each reference by number and give it one job ("Image 1 is the character, Image 2 is the location") (each::labs, fal, X creators).
-- Write "no subtitles / no music / hard cuts only" explicitly when you mean it; the X creators' best-performing prompts all end with negative controls.
+- Structure that keeps long clips on script: one line for format and look, then who is in it and what must not change, then timed beats, then a sound line.
+- Past about 15 seconds the timing is the prompt; without time markers, beats bunch up at the start.
+- Name each reference by number and give it one job ("Image 1 is the character, Image 2 is the location").
+- Write "no subtitles / no music / hard cuts only" explicitly when you mean it; the best-performing creator prompts here all end with negative controls.
+
+<a id="credits"></a>
 
 ## Credits
 
-All prompts belong to their original authors. They are reproduced here, unmodified, with a link back to the source for reference and learning. If you are an author and want an entry credited differently or removed, open an issue.
+All prompts and preview videos belong to their original creators and are shared for reference and learning. If you are a creator and want credit changed or an entry removed, open an issue.
 
-**Official / guide sources:** fal (https://fal.ai/learn/devs/happywan), Runway (https://runway.com/prompts/happywan-prompt-pack), each::labs / Eftal Yurtseven (https://www.eachlabs.ai/blog/happywan-prompts), Flixly Team (https://www.flixly.ai/blog/happywan-prompt-examples), happywan.run (https://happywan.run/docs/prompt-guide).
+**Guides and sources:** fal (official model guide), Runway (official HappyWan prompt pack), each::labs (Eftal Yurtseven), Flixly Team, happywan.run (third-party guide)
 
-**X creators:** @doctorwasif, @NoOneIsHere2603, @machina9000, @Kiber_Alla, @khangnguyen_ai, @Ottermind_ai, @aru_ai_sns, @MadMax_Series, @spiritform, @EccentrismArt, @ivanka_humeniuk, @tarumainfo, @manibuildsAI, @blackbear_room, @dantedelao89, @Voxyz_ai, @hammertime_one, @marcusyul, @SerJArt7trp, @itsPixieVerse, @gridzzle, @Goodmanprotocol, @insmind_com, @CHAseUnre.
+**X creators:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`
 
-Machine-readable index: [sources.csv](sources.csv).
+**Machine-readable index:** [sources.csv](sources.csv)
+
+<a id="contributing"></a>
 
 ## Contributing
 
-Add a prompt via pull request: paste it verbatim in a code block, link the original post/page, credit the author, and say which inputs (text / image / video / audio references) it needs. Skip NSFW and low-effort one-liners.
+Contributions are welcome. Prompts and videos you made with HappyWan on [Cuty AI](https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=footer) are especially welcome.
+
+- Open a pull request or an issue and paste the prompt **verbatim** in a code block.
+- Say which inputs it needs (text / image / video / audio references).
+- Credit the author. If it is your own work, attach the finished clip (mp4 or GIF).
+- Skip NSFW and low-effort one-liners.
+
+If you are the original creator and want your credit changed or an entry removed, open an issue and we will take care of it.
+
+<div align="center">
+
+<a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=footer"><img src="https://img.shields.io/badge/Run_these_prompts_on_Cuty_AI_%E2%86%92-7C3AED?style=for-the-badge" alt="Run these prompts on Cuty AI" height="52"></a>
+
+</div>
