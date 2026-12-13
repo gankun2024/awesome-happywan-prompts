@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.jpg" alt="Awesome HappyWan Prompts" width="100%">
+<a href="https://github.com/gankun2024/awesome-happywan-prompts/releases/tag/v1.0"><img src="assets/hero-reel.gif" alt="Awesome HappyWan Prompts highlight reel" width="100%"></a>
 
 <p><b>▶ <a href="https://github.com/gankun2024/awesome-happywan-prompts/releases/tag/v1.0">观看精彩片段合集</a></b></p>
 
