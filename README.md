@@ -6,7 +6,7 @@
 
 <h1>Awesome HappyWan Prompts</h1>
 
-<p><b>54 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
+<p><b>55 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
 
 <p><a href="https://github.com/gankun2024/awesome-happywan-prompts"><img src="https://img.shields.io/github/stars/gankun2024/awesome-happywan-prompts?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub stars"></a></p>
 
@@ -33,7 +33,7 @@
 
 ## About
 
-A curated collection of **54 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
+A curated collection of **55 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
 
 Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you want to try it.
 
@@ -58,7 +58,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 <table>
 <tr>
 <td align="center" width="33%"><a href="#cat1"><img src="assets/covers/thumbs/cat1-cinematic.jpg" width="400" alt="Cinematic &amp; Multi-shot Storytelling"></a><br><a href="#cat1"><b>Cinematic &amp; Multi-shot Storytelling (19)</b></a></td>
-<td align="center" width="33%"><a href="#cat2"><img src="assets/covers/thumbs/cat2-action.jpg" width="400" alt="Action, Creature &amp; Physics"></a><br><a href="#cat2"><b>Action, Creature &amp; Physics (11)</b></a></td>
+<td align="center" width="33%"><a href="#cat2"><img src="assets/covers/thumbs/cat2-action.jpg" width="400" alt="Action, Creature &amp; Physics"></a><br><a href="#cat2"><b>Action, Creature &amp; Physics (12)</b></a></td>
 <td align="center" width="33%"><a href="#cat3"><img src="assets/covers/thumbs/cat3-dance.jpg" width="400" alt="Character, Dance &amp; Music Video"></a><br><a href="#cat3"><b>Character, Dance &amp; Music Video (2)</b></a></td>
 </tr>
 <tr>
@@ -69,7 +69,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 </table>
 
 <details>
-<summary>All 54 prompts</summary>
+<summary>All 55 prompts</summary>
 
 **Cinematic & Multi-shot Storytelling** (19)
 
@@ -93,7 +93,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 - [52. Military Thriller and Family Drama (45s, one prompt)](#p52)
 - [53. NYC Holiday Bistro Rom-Com: Hiding from a Blind Date (45s)](#p53)
 
-**Action, Creature & Physics** (11)
+**Action, Creature & Physics** (12)
 
 - [17. Frozen Fury: Yellow vs Green Ice-Lake Car Chase](#p17)
 - [18. Tokyo Bay Bridge Disaster (no references)](#p18)
@@ -106,6 +106,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 - [25. Merfolk vs. the Crab Army (underwater)](#p25)
 - [26. Duel at a Sunset Lake](#p26)
 - [54. One-Take Chase Through a Neon Tokyo Street, Following a Honeybee](#p54)
+- [55. Electric Alien vs Robot Drones on a Ringworld (15s)](#p55)
 
 **Character, Dance & Music Video** (2)
 
@@ -151,7 +152,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 
 <br>
 
-## All 54 at a glance
+## All 55 at a glance
 
 Tap any thumbnail to jump to its prompt, or use the small link under it to try that prompt on Cuty AI.
 
@@ -189,7 +190,7 @@ Tap any thumbnail to jump to its prompt, or use the small link under it to try t
 </tr>
 </table>
 
-### Action, Creature & Physics (11)
+### Action, Creature & Physics (12)
 
 <table>
 <tr>
@@ -208,6 +209,7 @@ Tap any thumbnail to jump to its prompt, or use the small link under it to try t
 <td align="center" width="25%"><a href="#p25"><img src="assets/thumbs/p25.jpg" width="220" alt="Merfolk vs. the Crab Army (underwater)"></a><br><a href="#p25"><sub><b>#25 Merfolk vs. the Crab Army (underwater)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p25">Try on Cuty AI</a></sub></td>
 <td align="center" width="25%"><a href="#p26"><img src="assets/thumbs/p26.jpg" width="220" alt="Duel at a Sunset Lake"></a><br><a href="#p26"><sub><b>#26 Duel at a Sunset Lake</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p26">Try on Cuty AI</a></sub></td>
 <td align="center" width="25%"><a href="#p54"><img src="assets/thumbs/p54.jpg" width="220" alt="One-Take Chase Through a Neon Tokyo Street, Following a Honeybee"></a><br><a href="#p54"><sub><b>#54 One-Take Chase Through a Neon Tokyo Street, Following a Honeybee</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p54">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p55"><img src="assets/thumbs/p55.jpg" width="220" alt="Electric Alien vs Robot Drones on a Ringworld (15s)"></a><br><a href="#p55"><sub><b>#55 Electric Alien vs Robot Drones on a Ringworld (15s)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p55">Try on Cuty AI</a></sub></td>
 </tr>
 </table>
 
@@ -1918,6 +1920,34 @@ NEGATIVE PROMPT: No cuts, distorted insect anatomy, oversized cartoon eyes, dupl
 </details>
 
 <p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p54"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p55"></a>
+
+### 55. Electric Alien vs Robot Drones on a Ringworld (15s)
+
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 15s, 16:9, three 5-second beats. The author labelled the clip HappyWan Prime.  
+**On X:** ♥ 55 · ↻ 1 · 🔖 20 · 👁 2.9K
+
+<p align="center"><img src="assets/gifs/p55.gif" width="360" alt="Electric Alien vs Robot Drones on a Ringworld (15s) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@Goodmanprotocol</code> on X, 2026-12-11</sub></p>
+
+```text
+Create a 15-second cinematic sci-fi action sequence featuring an original, small, bright-yellow alien creature with glowing electric markings on a futuristic ringworld.
+
+0–5s: The creature discovers an approaching group of futuristic robotic drones. Blue electrical energy begins glowing around its body.
+
+5–10s: It releases spectacular waves of electricity, creating glowing energy arcs that disable the surrounding drones.
+
+10–15s: A brilliant electrical pulse expands across the battlefield, illuminating the futuristic landscape. End with the creature standing heroically as glowing sparks fade.
+
+STYLE: Premium sci-fi animation, cinematic camera movements, spectacular energy effects, dramatic lighting, fluid motion, detailed environments, immersive sound design. Original character design, no existing franchise references, no logos.
+```
+
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p55"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
 
 ---
 
