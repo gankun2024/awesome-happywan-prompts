@@ -1,0 +1,70 @@
+name: Submit a prompt
+description: Suggest a HappyWan prompt (yours or a creator's) to add to the list.
+title: "[Prompt]: "
+body:
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt
+      description: Paste the prompt exactly as written, in a code block.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Short title
+      description: A few words describing the video.
+      placeholder: e.g. One-take dance in a gym
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Cinematic & Multi-shot Storytelling
+        - Action, Creature & Physics
+        - Character, Dance & Music Video
+        - Reference & Remake (character sheets, product, motion, audio)
+        - UGC, Ads & Product
+        - Anime & Stylized
+        - Not sure
+  - type: checkboxes
+    id: inputs
+    attributes:
+      label: Inputs it needs
+      options:
+        - label: Text only
+        - label: Image references
+        - label: Video references
+        - label: Audio references
+  - type: input
+    id: author
+    attributes:
+      label: Author credit
+      description: The creator's handle as plain text (e.g. @handle), or "me" if it is your own work.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Original post link (optional)
+      description: Where the prompt was first shared, so we can verify it.
+  - type: textarea
+    id: clip
+    attributes:
+      label: Finished clip (optional)
+      description: Drag and drop the mp4 or GIF here, especially if it is your own work.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Settings or notes (optional)
+      description: Duration, aspect ratio, resolution or anything else worth knowing.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: This is not NSFW or a low-effort one-liner.
+          required: true
+        - label: I am the author, or I have credited the original author.
+          required: true

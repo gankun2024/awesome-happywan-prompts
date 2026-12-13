@@ -12,7 +12,7 @@
 
 <p><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=hero"><img src="https://img.shields.io/badge/Run_these_prompts_on_Cuty_AI_%E2%86%92-7C3AED?style=for-the-badge" alt="Run these prompts on Cuty AI" height="52"></a></p>
 
-<p><b>English</b> | <a href="README.zh-CN.md">简体中文</a></p>
+<p><b>English</b> | <a href="README.zh-CN.md">简体中文</a> | <a href="README.zh-TW.md">繁體中文</a></p>
 
 </div>
 
@@ -2407,12 +2407,12 @@ All prompts and preview videos belong to their original creators and are shared 
 
 Contributions are welcome. Prompts and videos you made with HappyWan on [Cuty AI](https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=footer) are especially welcome.
 
-- Open a pull request or an issue and paste the prompt **verbatim** in a code block.
+- Open a pull request, or use the [Submit a prompt](https://github.com/gankun2024/awesome-happywan-prompts/issues/new?template=submit-prompt.yml) issue form, and paste the prompt **verbatim** in a code block.
 - Say which inputs it needs (text / image / video / audio references).
 - Credit the author. If it is your own work, attach the finished clip (mp4 or GIF).
 - Skip NSFW and low-effort one-liners.
 
-If you are the original creator and want your credit changed or an entry removed, open an issue and we will take care of it.
+If you are the original creator and want your credit changed or an entry removed, use the [Correction or removal](https://github.com/gankun2024/awesome-happywan-prompts/issues/new?template=correction-or-removal.yml) issue form and we will take care of it. See also [MEDIA-RIGHTS.md](MEDIA-RIGHTS.md).
 
 **License and rights:** the repository code and layout are under the [MIT License](LICENSE). The collected prompts and clips belong to their original creators; see [MEDIA-RIGHTS.md](MEDIA-RIGHTS.md).
 

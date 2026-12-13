@@ -12,7 +12,7 @@
 
 <p><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=hero&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%BF%90%E8%A1%8C%E8%BF%99%E4%BA%9B%E6%8F%90%E7%A4%BA%E8%AF%8D_%E2%86%92-7C3AED?style=for-the-badge" alt="在 Cuty AI 上运行这些提示词" height="52"></a></p>
 
-<p><a href="README.md">English</a> | <b>简体中文</b></p>
+<p><a href="README.md">English</a> | <b>简体中文</b> | <a href="README.zh-TW.md">繁體中文</a></p>
 
 </div>
 
@@ -2407,12 +2407,12 @@ A heartwarming hand-drawn animated short film in which a girl helps a drenched l
 
 欢迎投稿！特别欢迎你在 [Cuty AI](https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=footer&utm_term=zh-CN) 上用 HappyWan 跑出的提示词和视频作品。
 
-- 提交 Pull Request 或 issue，把提示词**原样**贴进代码块。
+- 提交 Pull Request，或使用 [提交提示词](https://github.com/gankun2024/awesome-happywan-prompts/issues/new?template=submit-prompt.yml) issue 表单，把提示词**原样**贴进代码块。
 - 说明它需要哪些输入（文本 / 图片 / 视频 / 音频参考）。
 - 注明作者署名；如果是你自己的作品，附上成片（mp4 或 GIF）。
 - 请不要提交 NSFW 内容和敷衍的一句话提示词。
 
-如果你是内容的原作者，想调整署名或下架，请提交 issue，我们会尽快处理。
+如果你是内容的原作者，想调整署名或下架，请使用 [更正或下架](https://github.com/gankun2024/awesome-happywan-prompts/issues/new?template=correction-or-removal.yml) issue 表单，我们会尽快处理。另见 [MEDIA-RIGHTS.md](MEDIA-RIGHTS.md)。
 
 **许可与版权：** 本仓库的代码与排版采用 [MIT 许可证](LICENSE)。收录的提示词和视频片段归原作者所有，详见 [MEDIA-RIGHTS.md](MEDIA-RIGHTS.md)。
 

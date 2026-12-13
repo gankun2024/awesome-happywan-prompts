@@ -1,0 +1,30 @@
+name: Correction or removal
+description: Fix a credit, report a wrong prompt, or ask for an entry to be removed.
+title: "[Correction]: "
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: What do you need?
+      options:
+        - Change the credit on an entry
+        - Fix a prompt or detail that is wrong
+        - Remove an entry (I am the original creator)
+        - Broken preview or link
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+      description: The entry number and title, e.g. "#12 Kitchen Dialogue at Night".
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Tell us what should change. If you want a credit change or removal, please include the creator handle and a link to the original post so we can verify.
+    validations:
+      required: true
