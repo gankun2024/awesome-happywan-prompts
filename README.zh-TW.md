@@ -3271,6 +3271,8 @@ EXCLUDE: on-screen text, logos, school robes, crests, pointed hats, wooden wands
 
 **備註：** 8 秒，720p 9:16（首次生成測試）。
 
+<p align="center"><img src="assets/previews/p49.jpg" width="400" alt="羊毛氈小狐狸（風格優先）"></p>
+<p align="center"><sub>示意圖：依本條提示詞的場景生成，並非 HappyWan 的實際輸出。</sub></p>
 <p align="center"><sub>提示詞來自 Flixly Team</sub></p>
 
 ```text
@@ -3289,6 +3291,8 @@ Choppy low-frame-rate motion, wool felt texture, stylized character design. A sm
 
 **備註：** 12 秒，720p 9:16（首次生成測試）。一句話概述技巧。
 
+<p align="center"><img src="assets/previews/p50.jpg" width="400" alt="手繪短片：女孩與橘貓"></p>
+<p align="center"><sub>示意圖：依本條提示詞的場景生成，並非 HappyWan 的實際輸出。</sub></p>
 <p align="center"><sub>提示詞來自 Flixly Team</sub></p>
 
 ```text

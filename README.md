@@ -3271,6 +3271,8 @@ EXCLUDE: on-screen text, logos, school robes, crests, pointed hats, wooden wands
 
 **Notes:** 8s, 720p 9:16 (first-take test).
 
+<p align="center"><img src="assets/previews/p49.jpg" width="400" alt="Wool-Felt Fox (style first)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by Flixly Team</sub></p>
 
 ```text
@@ -3289,6 +3291,8 @@ Choppy low-frame-rate motion, wool felt texture, stylized character design. A sm
 
 **Notes:** 12s, 720p 9:16 (first-take test). One-sentence overview technique.
 
+<p align="center"><img src="assets/previews/p50.jpg" width="400" alt="Hand-drawn Short: The Girl and the Orange Cat"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by Flixly Team</sub></p>
 
 ```text
