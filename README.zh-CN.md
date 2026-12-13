@@ -6,7 +6,7 @@
 
 <h1>Awesome HappyWan Prompts</h1>
 
-<p><b>53 条可直接复制的 HappyWan 提示词：文生视频、参考生视频、多镜头叙事。</b></p>
+<p><b>54 条可直接复制的 HappyWan 提示词：文生视频、参考生视频、多镜头叙事。</b></p>
 
 <p><a href="https://github.com/gankun2024/awesome-happywan-prompts"><img src="https://img.shields.io/github/stars/gankun2024/awesome-happywan-prompts?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub stars"></a></p>
 
@@ -33,7 +33,7 @@
 
 ## 简介
 
-这是一份精选的 **HappyWan 提示词合集**，共 53 条，覆盖 **AI 视频提示词**的主要玩法：**文生视频（text-to-video）**、**参考生视频（reference-to-video）**、图生视频和**多镜头（multi-shot）**叙事。提示词来自创作者的帖子和提示词指南，收集于 HappyWan 上线后的头几天（2026-12-05 至 12-12），每条都对照原文核对并署名。很多条目附有创作者视频的循环预览。
+这是一份精选的 **HappyWan 提示词合集**，共 54 条，覆盖 **AI 视频提示词**的主要玩法：**文生视频（text-to-video）**、**参考生视频（reference-to-video）**、图生视频和**多镜头（multi-shot）**叙事。提示词来自创作者的帖子和提示词指南，收集于 HappyWan 上线后的头几天（2026-12-05 至 12-12），每条都对照原文核对并署名。很多条目附有创作者视频的循环预览。
 
 觉得有用的话，点个 Star 收藏，需要时随时回来复制。想直接动手，就用下面的按钮在 Cuty AI 上跑。
 
@@ -58,7 +58,7 @@
 <table>
 <tr>
 <td align="center" width="33%"><a href="#cat1"><img src="assets/covers/thumbs/cat1-cinematic.jpg" width="400" alt="电影感与多镜头叙事"></a><br><a href="#cat1"><b>电影感与多镜头叙事 (19)</b></a></td>
-<td align="center" width="33%"><a href="#cat2"><img src="assets/covers/thumbs/cat2-action.jpg" width="400" alt="动作、生物与物理"></a><br><a href="#cat2"><b>动作、生物与物理 (10)</b></a></td>
+<td align="center" width="33%"><a href="#cat2"><img src="assets/covers/thumbs/cat2-action.jpg" width="400" alt="动作、生物与物理"></a><br><a href="#cat2"><b>动作、生物与物理 (11)</b></a></td>
 <td align="center" width="33%"><a href="#cat3"><img src="assets/covers/thumbs/cat3-dance.jpg" width="400" alt="角色、舞蹈与音乐 MV"></a><br><a href="#cat3"><b>角色、舞蹈与音乐 MV (2)</b></a></td>
 </tr>
 <tr>
@@ -69,7 +69,7 @@
 </table>
 
 <details>
-<summary>全部 53 条提示词</summary>
+<summary>全部 54 条提示词</summary>
 
 **电影感与多镜头叙事** (19)
 
@@ -93,7 +93,7 @@
 - [52. 军事惊悚与家庭情感剧（45 秒，一条提示词）](#p52)
 - [53. 纽约圣诞小酒馆爱情喜剧：躲相亲（45 秒）](#p53)
 
-**动作、生物与物理** (10)
+**动作、生物与物理** (11)
 
 - [17. 冰封狂飙：黄车对绿车冰湖追逐](#p17)
 - [18. 东京湾大桥灾难（无参考图）](#p18)
@@ -105,6 +105,7 @@
 - [24. 中城蜘蛛宝宝](#p24)
 - [25. 人鱼大战蟹军（水下）](#p25)
 - [26. 日落湖畔对决](#p26)
+- [54. 东京霓虹街头一镜到底：跟拍一只蜜蜂](#p54)
 
 **角色、舞蹈与音乐 MV** (2)
 
@@ -150,7 +151,7 @@
 
 <br>
 
-## 53 条一览
+## 54 条一览
 
 点击缩略图跳转到对应提示词，也可以点下方小链接直接在 Cuty AI 上试这条提示词。
 
@@ -188,7 +189,7 @@
 </tr>
 </table>
 
-### 动作、生物与物理 (10)
+### 动作、生物与物理 (11)
 
 <table>
 <tr>
@@ -206,6 +207,7 @@
 <tr>
 <td align="center" width="25%"><a href="#p25"><img src="assets/thumbs/p25.jpg" width="220" alt="人鱼大战蟹军（水下）"></a><br><a href="#p25"><sub><b>#25 人鱼大战蟹军（水下）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p25&utm_term=zh-CN">在 Cuty AI 上试</a></sub></td>
 <td align="center" width="25%"><a href="#p26"><img src="assets/thumbs/p26.jpg" width="220" alt="日落湖畔对决"></a><br><a href="#p26"><sub><b>#26 日落湖畔对决</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p26&utm_term=zh-CN">在 Cuty AI 上试</a></sub></td>
+<td align="center" width="25%"><a href="#p54"><img src="assets/thumbs/p54.jpg" width="220" alt="东京霓虹街头一镜到底：跟拍一只蜜蜂"></a><br><a href="#p54"><sub><b>#54 东京霓虹街头一镜到底：跟拍一只蜜蜂</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p54&utm_term=zh-CN">在 Cuty AI 上试</a></sub></td>
 </tr>
 </table>
 
@@ -1857,6 +1859,68 @@ A young man in white and a swordswoman in brown meet for a duel by a sunset lake
 
 ---
 
+<a id="p54"></a>
+
+### 54. 东京霓虹街头一镜到底：跟拍一只蜜蜂
+
+**类型：** 文生视频 · **输入：** 仅文本
+
+**备注：** 30 秒，16:9。一镜到底，分成六个 5 秒动作段，结尾带一行负面提示词。  
+**X 数据：** ♥ 51 · ↻ 6 · 🔖 9 · 👁 7.1K
+
+<p align="center"><img src="assets/gifs/p54.gif" width="360" alt="东京霓虹街头一镜到底：跟拍一只蜜蜂"></p>
+<p align="center"><sub>视频与提示词来自 X 上的 <code>@AIwithSynthia</code>，2026-12-12</sub></p>
+
+```text
+Create a photorealistic cinematic one-take chase through a crowded neon-lit Tokyo shopping street at night. A tiny golden honeybee with realistic transparent wings, fuzzy yellow-and-black stripes, and delicate antennae flies through the busy street.
+
+The camera follows just 40 cm behind the bee in one continuous uninterrupted shot, capturing its rapid movements and incredible journey through the city.
+
+ACTION:
+
+\- 0–5s: The bee suddenly flies past a colorful flower display, buzzing between surprised pedestrians and glowing neon shopfronts.
+
+\- 5–10s: It enters a busy street-food stall, narrowly weaving between hanging lanterns, steam rising from cooking pots, and trays of food before escaping through a small opening.
+...
+```
+
+<details>
+<summary>展开完整提示词（326 词）</summary>
+
+```text
+Create a photorealistic cinematic one-take chase through a crowded neon-lit Tokyo shopping street at night. A tiny golden honeybee with realistic transparent wings, fuzzy yellow-and-black stripes, and delicate antennae flies through the busy street.
+
+The camera follows just 40 cm behind the bee in one continuous uninterrupted shot, capturing its rapid movements and incredible journey through the city.
+
+ACTION:
+
+\- 0–5s: The bee suddenly flies past a colorful flower display, buzzing between surprised pedestrians and glowing neon shopfronts.
+
+\- 5–10s: It enters a busy street-food stall, narrowly weaving between hanging lanterns, steam rising from cooking pots, and trays of food before escaping through a small opening.
+
+\- 10–15s: The bee flies underneath a moving delivery bicycle, passing between its spinning wheels without touching anything.
+
+\- 15–20s: It enters a brightly illuminated arcade, weaving between racing machines, jumping lights, and surprised players before flying out through the opposite entrance.
+
+\- 20–25s: The bee crosses a crowded pedestrian street, narrowly avoiding umbrellas, shopping bags, and people walking in different directions.
+
+\- 25–30s: It spots a giant colorful flower decoration outside a shopping mall, accelerates toward it, and lands perfectly in its center. The bee collects a tiny drop of nectar, then takes off toward the camera as nearby pedestrians smile in amazement.
+
+CAMERA: One continuous tracking shot, always approximately 40 cm behind the bee. Extremely smooth dynamic tracking, realistic acceleration, tiny banking turns, natural motion blur, shallow depth of field, no cuts or teleportation.
+
+VISUALS: Ultra-realistic golden honeybee, detailed fuzzy body, delicate transparent wings with rapid natural movement, realistic reflections, colorful Tokyo neon signs, wet pavement, detailed pedestrians, cinematic lighting, authentic nighttime street atmosphere.
+
+AUDIO: Realistic bee buzzing that changes pitch with acceleration, city traffic, bicycle bells, food-stall sounds, arcade ambience, footsteps, surprised pedestrian reactions, and subtle wing vibrations. No added music.
+
+NEGATIVE PROMPT: No cuts, distorted insect anatomy, oversized cartoon eyes, duplicated bees, disappearing objects, unnatural flight physics, character morphing, cartoon visuals, animation, subtitles, logos, or watermarks.
+```
+
+</details>
+
+<p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p54&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
+
+---
+
 <br>
 
 <a id="cat3"></a>
@@ -2931,7 +2995,7 @@ A heartwarming hand-drawn animated short film in which a girl helps a drenched l
 
 **指南与来源:** fal (official model guide), Runway (official HappyWan prompt pack), each::labs (Eftal Yurtseven), Flixly Team, happywan.run (third-party guide)
 
-**X 创作者:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`
+**X 创作者:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`
 
 **机器可读索引:** [sources.csv](sources.csv)
 
