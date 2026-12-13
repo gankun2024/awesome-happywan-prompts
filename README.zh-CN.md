@@ -2412,6 +2412,8 @@ A heartwarming hand-drawn animated short film in which a girl helps a drenched l
 
 如果你是内容的原作者，想调整署名或下架，请提交 issue，我们会尽快处理。
 
+**许可与版权：** 本仓库的代码与排版采用 [MIT 许可证](LICENSE)。收录的提示词和视频片段归原作者所有，详见 [MEDIA-RIGHTS.md](MEDIA-RIGHTS.md)。
+
 <div align="center">
 
 <a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=footer&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%BF%90%E8%A1%8C%E8%BF%99%E4%BA%9B%E6%8F%90%E7%A4%BA%E8%AF%8D_%E2%86%92-7C3AED?style=for-the-badge" alt="在 Cuty AI 上运行这些提示词" height="52"></a>

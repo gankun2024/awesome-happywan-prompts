@@ -2412,6 +2412,8 @@ Contributions are welcome. Prompts and videos you made with HappyWan on [Cuty AI
 
 If you are the original creator and want your credit changed or an entry removed, open an issue and we will take care of it.
 
+**License and rights:** the repository code and layout are under the [MIT License](LICENSE). The collected prompts and clips belong to their original creators; see [MEDIA-RIGHTS.md](MEDIA-RIGHTS.md).
+
 <div align="center">
 
 <a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=footer"><img src="https://img.shields.io/badge/Run_these_prompts_on_Cuty_AI_%E2%86%92-7C3AED?style=for-the-badge" alt="Run these prompts on Cuty AI" height="52"></a>
