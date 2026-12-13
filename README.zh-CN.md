@@ -2,6 +2,8 @@
 
 <img src="assets/hero.jpg" alt="Awesome HappyWan Prompts" width="100%">
 
+<p><b>▶ <a href="https://github.com/gankun2024/awesome-happywan-prompts/releases/tag/v1.0">观看精彩片段合集</a></b></p>
+
 <h1>Awesome HappyWan Prompts</h1>
 
 <p><b>50 条可直接复制的 HappyWan 提示词：文生视频、参考生视频、多镜头叙事。</b></p>

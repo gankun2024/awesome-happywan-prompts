@@ -2,6 +2,8 @@
 
 <img src="assets/hero.jpg" alt="Awesome HappyWan Prompts" width="100%">
 
+<p><b>▶ <a href="https://github.com/gankun2024/awesome-happywan-prompts/releases/tag/v1.0">Watch the highlight reel</a></b></p>
+
 <h1>Awesome HappyWan Prompts</h1>
 
 <p><b>50 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
