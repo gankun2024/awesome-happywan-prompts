@@ -6,7 +6,7 @@
 
 <h1>Awesome HappyWan Prompts</h1>
 
-<p><b>58 条可直接复制的 HappyWan 提示词：文生视频、参考生视频、多镜头叙事。</b></p>
+<p><b>59 条可直接复制的 HappyWan 提示词：文生视频、参考生视频、多镜头叙事。</b></p>
 
 <p><a href="https://github.com/gankun2024/awesome-happywan-prompts"><img src="https://img.shields.io/github/stars/gankun2024/awesome-happywan-prompts?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub stars"></a></p>
 
@@ -33,7 +33,7 @@
 
 ## 简介
 
-这是一份精选的 **HappyWan 提示词合集**，共 58 条，覆盖 **AI 视频提示词**的主要玩法：**文生视频（text-to-video）**、**参考生视频（reference-to-video）**、图生视频和**多镜头（multi-shot）**叙事。提示词来自创作者的帖子和提示词指南，收集于 HappyWan 上线后的头几天（2026-12-05 至 12-12），每条都对照原文核对并署名。很多条目附有创作者视频的循环预览。
+这是一份精选的 **HappyWan 提示词合集**，共 59 条，覆盖 **AI 视频提示词**的主要玩法：**文生视频（text-to-video）**、**参考生视频（reference-to-video）**、图生视频和**多镜头（multi-shot）**叙事。提示词来自创作者的帖子和提示词指南，收集于 HappyWan 上线后的头几天（2026-12-05 至 12-12），每条都对照原文核对并署名。很多条目附有创作者视频的循环预览。
 
 觉得有用的话，点个 Star 收藏，需要时随时回来复制。想直接动手，就用下面的按钮在 Cuty AI 上跑。
 
@@ -64,12 +64,12 @@
 <tr>
 <td align="center" width="33%"><a href="#cat4"><img src="assets/covers/thumbs/cat4-reference.jpg" width="400" alt="参考与复刻（角色设定图、产品、动作、音频）"></a><br><a href="#cat4"><b>参考与复刻（角色设定图、产品、动作、音频） (8)</b></a></td>
 <td align="center" width="33%"><a href="#cat5"><img src="assets/covers/thumbs/cat5-ugc.jpg" width="400" alt="UGC、广告与产品"></a><br><a href="#cat5"><b>UGC、广告与产品 (10)</b></a></td>
-<td align="center" width="33%"><a href="#cat6"><img src="assets/covers/thumbs/cat6-anime.jpg" width="400" alt="动漫与风格化"></a><br><a href="#cat6"><b>动漫与风格化 (7)</b></a></td>
+<td align="center" width="33%"><a href="#cat6"><img src="assets/covers/thumbs/cat6-anime.jpg" width="400" alt="动漫与风格化"></a><br><a href="#cat6"><b>动漫与风格化 (8)</b></a></td>
 </tr>
 </table>
 
 <details>
-<summary>全部 58 条提示词</summary>
+<summary>全部 59 条提示词</summary>
 
 **电影感与多镜头叙事** (19)
 
@@ -137,7 +137,7 @@
 - [57. 海滩 UGC：防晒棒讲解（15 秒，竖屏）](#p57)
 - [58. 圣诞面包店广告（45 秒，5 个镜头）](#p58)
 
-**动漫与风格化** (7)
+**动漫与风格化** (8)
 
 - [44. 3A 级奇幻游戏 CG 预告片](#p44)
 - [45. LAST PETAL：水墨动漫动作短片](#p45)
@@ -146,6 +146,7 @@
 - [48. 沉没剧院中的对决（15 个镜头不停歇的法术战斗）](#p48)
 - [49. 羊毛毡小狐狸（风格优先）](#p49)
 - [50. 手绘短片：女孩与橘猫](#p50)
+- [59. 攒下每一枚硬币：1950 年代手绘动画长片风格（45 秒）](#p59)
 
 - [写提示词的小技巧](#tips)
 - [致谢](#credits)
@@ -155,7 +156,7 @@
 
 <br>
 
-## 58 条一览
+## 59 条一览
 
 点击缩略图跳转到对应提示词，也可以点下方小链接直接在 Cuty AI 上试这条提示词。
 
@@ -263,7 +264,7 @@
 </tr>
 </table>
 
-### 动漫与风格化 (7)
+### 动漫与风格化 (8)
 
 <table>
 <tr>
@@ -276,6 +277,7 @@
 <td align="center" width="25%"><a href="#p48"><img src="assets/thumbs/p48.jpg" width="220" alt="沉没剧院中的对决（15 个镜头不停歇的法术战斗）"></a><br><a href="#p48"><sub><b>#48 沉没剧院中的对决（15 个镜头不停歇的法术战斗）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p48&utm_term=zh-CN">在 Cuty AI 上试</a></sub></td>
 <td align="center" width="25%"><a href="#p49"><img src="assets/thumbs/p49.jpg" width="220" alt="羊毛毡小狐狸（风格优先）"></a><br><a href="#p49"><sub><b>#49 羊毛毡小狐狸（风格优先）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p49&utm_term=zh-CN">在 Cuty AI 上试</a></sub></td>
 <td align="center" width="25%"><a href="#p50"><img src="assets/thumbs/p50.jpg" width="220" alt="手绘短片：女孩与橘猫"></a><br><a href="#p50"><sub><b>#50 手绘短片：女孩与橘猫</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p50&utm_term=zh-CN">在 Cuty AI 上试</a></sub></td>
+<td align="center" width="25%"><a href="#p59"><img src="assets/thumbs/p59.jpg" width="220" alt="攒下每一枚硬币：1950 年代手绘动画长片风格（45 秒）"></a><br><a href="#p59"><sub><b>#59 攒下每一枚硬币：1950 年代手绘动画长片风格（45 秒）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p59&utm_term=zh-CN">在 Cuty AI 上试</a></sub></td>
 </tr>
 </table>
 
@@ -3247,6 +3249,72 @@ A heartwarming hand-drawn animated short film in which a girl helps a drenched l
 
 ---
 
+<a id="p59"></a>
+
+### 59. 攒下每一枚硬币：1950 年代手绘动画长片风格（45 秒）
+
+**类型：** 参考生视频 · **输入：** 图片参考：角色（女孩、鞋匠、爷爷）、道具和背景
+
+**备注：** 45 秒，16:9。九个带时间点的镜头，有传令官旁白，无音乐。作者的帖子在 X 的 10,000 字符上限处结束，停在限制清单中间。  
+**X 数据：** ♥ 162 · ↻ 5 · 🔖 3 · 👁 6.6K
+
+<p align="center"><img src="assets/gifs/p59.gif" width="360" alt="攒下每一枚硬币：1950 年代手绘动画长片风格（45 秒）"></p>
+<p align="center"><sub>视频与提示词来自 X 上的 <code>@Diplomeme</code>，2026-12-11</sub></p>
+
+```text
+STRICT RULE: Absolutely no music, only diegetic sounds and the herald's voice-over.
+Classical hand-drawn 2D ink-and-paint feature animation of the 1950s with hand-painted gouache backgrounds, rich warm Technicolor colour and the gently aged paint texture of the image references. The image references own the design: line, colour, faces, costumes, props and backgrounds stay as drawn and on-model at every angle and size, speech and extreme close-ups included, lines steady. Animate on twos, fast actions and camera moves on ones; poses travel on arcs and ease in and out of holds. Acting: a clear pose per change of intention, eyes leading head turns, feeling in brows, lids and mouth; wind-ups only before deliberate actions, blows and shocks land unprepared; holds on story beats. Hair and cloth settle a beat after the body. Camera: pans slide the artwork, truck-ins and truck-outs scale the whole picture evenly. Effects are drawn shapes with crisp edges. Faces, figures and set share one lit and one crisp shadow tone per colour, each figure casting a crisp shadow shape on the ground; people and set lit only by this place's named sources: afternoon sun through the shop window on the first visit, diffuse daylight through rain on the second, a warm shop lamp at closing time, and morning sun through the shopfront and the grandfather's window the next day. The polished red leather is the strongest colour; it catches one clean painted highlight, never a sparkle effect.
+...
+```
+
+<details>
+<summary>展开完整提示词（1,748 词）</summary>
+
+```text
+STRICT RULE: Absolutely no music, only diegetic sounds and the herald's voice-over.
+Classical hand-drawn 2D ink-and-paint feature animation of the 1950s with hand-painted gouache backgrounds, rich warm Technicolor colour and the gently aged paint texture of the image references. The image references own the design: line, colour, faces, costumes, props and backgrounds stay as drawn and on-model at every angle and size, speech and extreme close-ups included, lines steady. Animate on twos, fast actions and camera moves on ones; poses travel on arcs and ease in and out of holds. Acting: a clear pose per change of intention, eyes leading head turns, feeling in brows, lids and mouth; wind-ups only before deliberate actions, blows and shocks land unprepared; holds on story beats. Hair and cloth settle a beat after the body. Camera: pans slide the artwork, truck-ins and truck-outs scale the whole picture evenly. Effects are drawn shapes with crisp edges. Faces, figures and set share one lit and one crisp shadow tone per colour, each figure casting a crisp shadow shape on the ground; people and set lit only by this place's named sources: afternoon sun through the shop window on the first visit, diffuse daylight through rain on the second, a warm shop lamp at closing time, and morning sun through the shopfront and the grandfather's window the next day. The polished red leather is the strongest colour; it catches one clean painted highlight, never a sparkle effect.
+Image reference 1 (character The Girl): the Girl, about ten, dark bob, mustard coat and battered lace-up boots; face, hair, body and clothes 100% as in the reference.
+Image reference 2 (character The Cobbler): the white-haired Cobbler in his green apron; face, hair, body and clothes 100% as in the reference.
+Image reference 3 (character The Grandfather): the Grandfather in grey trousers, seated in a manual wheelchair with swing-away footrests; face, hair, body, clothes and chair 100% as in the reference.
+Continuity: the Girl keeps her own boots on throughout; dry on the first visit, muddy from the second visit onward. One pair of adult red leather lace-up dance shoes with low stacked heels; never resize them to fit the Girl. The red shoes stay clean until one tiny fleck of mud lands on a toe in S9. Four copper coins throughout; the price tag shows five chalk coin symbols, then four. No written words.
+In frame only: the Girl, the Cobbler and, from S7, the Grandfather. The place: a narrow cobbled street, the cobbler's shop on one side and the grandfather's home opposite. In the shop: a wooden window shelf, a black chalk price tag, a work counter with brown wrapping paper and string, a low fitting stool. Outside: a strip of bare earth under the shop window where boots leave prints. At home: a bare wooden floor and a faded photograph of the Grandfather dancing. Do not show his home, his photograph or his chair before the parcel reaches his door. Eyelines never at the camera.
+Opening: the Cobbler lowering the pair of red shoes onto the window shelf; the Girl outside on her toes, following the red heels with her eyes, her fist closed around four coins.
+The Herald, never seen, speaks 8 times as a voice-over, one line straight after another like a live sports commentator, between 2.925s and 42.525s and never again; silent before 2.925s and from 42.525s to the end; no one on screen says his words.
+The Girl, the Cobbler and the Grandfather never speak in this clip and never move their lips to the herald's words: only breaths and a small shared chuckle.
+The Girl is out to learn one dance step and bring the red shoes home; let the audience mistake her longing to dance with their owner for longing to wear them herself.
+The Cobbler is out to close up shop; once he recognises a dance step in the mud, he decides what to do about the price without making a show of it.
+The Grandfather is out to see whether his granddaughter can follow his lead; he enjoys catching her just short of a step.
+Pace: quick and precise at the window, unhurried at the reveal; every shot opens in motion. Give the pause between the second toe tap and the heel knock its full value. The Herald follows the visible action, never guesses the recipient, and never counts out the step.
+S1 0-2.7s · full, wide establishing through the shop window, shelf height, slow truck-in · a red heel strikes wood as the Cobbler sets down the pair. Beyond the glass the Girl rises on tiptoe; her eyes travel from red leather to the five chalk coin symbols. He bends to straighten the laces and misses her.
+S2 2.7-7.65s · medium_close, from the window toward the Girl, slightly high, static · she opens her fist. Four copper coins; she slides each under its matching chalk symbol on the other side of the glass. Her thumb reaches the fifth symbol with nothing left to slide. She pockets the coins and tries two toe taps, a pause and a heel knock; the heel lands crooked; the herald's voice-over, a man's voice of about 50, runs 2.925s-7.425s.
+S3 7.65-12.6s · medium, low on the same boots, locked camera · match cut on the crooked heel to the same window the next afternoon, rain dripping from the sill. She still has four coins. This time her heel comes down square. Her grin is reflected low in the glass as she bends to inspect the prints; she skips away, leaving two toe marks and one deep heel mark in the mud; the herald's voice-over, a man's voice of about 50, runs 7.875s-12.375s.
+S4 12.6-17.55s · close, from above the doorstep, pan with the broom · at closing time the Cobbler sweeps up to the prints and stops an inch short. He places his own toe in the first mark, follows the second, then settles his heel in the third. Match cut from his dusty thumb on the broom handle to his thumb erasing the fifth chalk coin; hold on the remaining four; the herald's voice-over, a man's voice of about 50, runs 12.825s-17.1s.
+S5 17.55-22.5s · medium, across the counter, eye level, static · next morning four coins drop into his palm. He draws up the fitting stool. She pushes it gently back with her muddy boot and folds brown paper over the shoes instead. His eyebrows lift. He holds one finger on the parcel knot while she pulls it tight; the herald's voice-over, a man's voice of about 50, runs 17.775s-22.275s.
+S6 22.5-27.9s · medium, tracking beside the parcel, child eye level · the parcel bobs under her arm as she skips across the cobbles. The camera stays close until she reaches the opposite doorstep. Here she tucks it behind her back, quiets her boots and nudges the door open. The Cobbler remains at his shop; the herald's voice-over, a man's voice of about 50, runs 22.725s-27.45s.
+S7 27.9-33.3s · medium_close, at seated eye level, static · the Grandfather turns his wheelchair toward the sound. Over his shoulder the faded photograph shows him balancing on one heel. She sets the parcel on his lap. He unfolds the paper, runs his thumb along the stacked heel, then looks down at her battered boots. She is already kneeling, loosening the red laces; the herald's voice-over, a man's voice of about 50, runs 28.125s-32.625s.
+S8 33.3-38.025s · medium, side two-shot, floor visible · with his chair stationary and brakes set, she swings the footrests aside. Cut on the final lace pulling taut: both red shoes are on his feet, soles on wood. He raises one eyebrow and gives her two toe taps, a pause, one heel knock. She answers in muddy boots. He keeps his eyes on her feet; the herald's voice-over, a man's voice of about 50, runs 33.975s-37.8s.
+S9 38.025-45s · medium_wide, at seated eye level, cut low for the last hold · he taps twice again but holds the pause. Her heel starts down; she catches herself an inch above the floor. His nod releases both heels together. Cut low: a fleck of mud on his red toe. In the final voice-free hold her hand reaches to wipe it; he taps that toe away from her fingers, inviting an answer. Her boot draws alongside. Cut to black on their shared heel knock at exactly 45s; the herald's voice-over, a man's voice of about 50, runs 38.475s-42.525s.
+All speech is in English. Only the words inside double quotation marks are ever spoken aloud; every voice direction and every other word of this text stays silent.
+S2 (2.925-7.425s) Herald voice-over to the listeners (a man's voice of about 50, a warm theatrical baritone, an old-time newsreel announcer), heard over the picture, no one on screen says it, quietly expectant: "Four in her hand. Five in the window."
+S3 (7.875-12.375s) Herald voice-over to the listeners (a man's voice of about 50), heard over the picture, no one on screen says it, pleased: "There! She’s got that heel down today."
+S4 (12.825-17.1s) Herald voice-over to the listeners (a man's voice of about 50), heard over the picture, no one on screen says it, under his breath: "Well, he can spare a little chalk."
+S5 (17.775-22.275s) Herald voice-over to the listeners (a man's voice of about 50), heard over the picture, no one on screen says it, surprised: "No fitting? She wants them wrapped!"
+S6 (22.725-27.45s) Herald voice-over to the listeners (a man's voice of about 50), heard over the picture, no one on screen says it, curious: "Across the street. Quiet on the doorstep now."
+S7 (28.125-32.625s) Herald voice-over to the listeners (a man's voice of about 50), heard over the picture, no one on screen says it, warm, with recognition: "Look at his thumb. He knows that heel."
+S8 (33.975-37.8s) Herald voice-over to the listeners (a man's voice of about 50), heard over the picture, no one on screen says it, attentive: "His turn first. Now watch her boots."
+S9 (38.475-42.525s) Herald voice-over to the listeners (a man's voice of about 50), heard over the picture, no one on screen says it, amused, then soft: "Oh, he made her wait for that one."
+No speech in S1.
+Restrictions:
+- No music of any kind: no score, no soundtrack, no background music, no melody, no drone, no pad, no sting, no swell.
+- No added sound effects: no whoosh, no boom, no impact hit
+```
+
+</details>
+
+<p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p59&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
+
+---
+
 <a id="tips"></a>
 
 ## 写提示词的小技巧
@@ -3264,7 +3332,7 @@ A heartwarming hand-drawn animated short film in which a girl helps a drenched l
 
 **指南与来源:** fal (official model guide), Runway (official HappyWan prompt pack), each::labs (Eftal Yurtseven), Flixly Team, happywan.run (third-party guide)
 
-**X 创作者:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`, `@aimikoda`, `@VibloAI`, `@iam_chonchol`
+**X 创作者:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`, `@aimikoda`, `@VibloAI`, `@iam_chonchol`, `@Diplomeme`
 
 **机器可读索引:** [sources.csv](sources.csv)
 

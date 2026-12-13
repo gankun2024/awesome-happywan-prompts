@@ -6,7 +6,7 @@
 
 <h1>Awesome HappyWan Prompts</h1>
 
-<p><b>58 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
+<p><b>59 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
 
 <p><a href="https://github.com/gankun2024/awesome-happywan-prompts"><img src="https://img.shields.io/github/stars/gankun2024/awesome-happywan-prompts?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub stars"></a></p>
 
@@ -33,7 +33,7 @@
 
 ## About
 
-A curated collection of **58 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
+A curated collection of **59 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
 
 Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you want to try it.
 
@@ -64,12 +64,12 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 <tr>
 <td align="center" width="33%"><a href="#cat4"><img src="assets/covers/thumbs/cat4-reference.jpg" width="400" alt="Reference &amp; Remake (character sheets, product, motion, audio)"></a><br><a href="#cat4"><b>Reference &amp; Remake (character sheets, product, motion, audio) (8)</b></a></td>
 <td align="center" width="33%"><a href="#cat5"><img src="assets/covers/thumbs/cat5-ugc.jpg" width="400" alt="UGC, Ads &amp; Product"></a><br><a href="#cat5"><b>UGC, Ads &amp; Product (10)</b></a></td>
-<td align="center" width="33%"><a href="#cat6"><img src="assets/covers/thumbs/cat6-anime.jpg" width="400" alt="Anime &amp; Stylized"></a><br><a href="#cat6"><b>Anime &amp; Stylized (7)</b></a></td>
+<td align="center" width="33%"><a href="#cat6"><img src="assets/covers/thumbs/cat6-anime.jpg" width="400" alt="Anime &amp; Stylized"></a><br><a href="#cat6"><b>Anime &amp; Stylized (8)</b></a></td>
 </tr>
 </table>
 
 <details>
-<summary>All 58 prompts</summary>
+<summary>All 59 prompts</summary>
 
 **Cinematic & Multi-shot Storytelling** (19)
 
@@ -137,7 +137,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 - [57. Beach UGC: Sunscreen Stick Explainer (15s, vertical)](#p57)
 - [58. Christmas Bakery Commercial (45s, 5 shots)](#p58)
 
-**Anime & Stylized** (7)
+**Anime & Stylized** (8)
 
 - [44. AAA Fantasy Game Cinematic Trailer](#p44)
 - [45. LAST PETAL: Sumi-e Ink Anime Action Short](#p45)
@@ -146,6 +146,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 - [48. Duel in the Drowned Theatre (15 shots of non-stop spell combat)](#p48)
 - [49. Wool-Felt Fox (style first)](#p49)
 - [50. Hand-drawn Short: The Girl and the Orange Cat](#p50)
+- [59. Saved Every Coin: 1950s Hand-Drawn Feature Animation (45s)](#p59)
 
 - [Tips from the sources](#tips)
 - [Credits](#credits)
@@ -155,7 +156,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 
 <br>
 
-## All 58 at a glance
+## All 59 at a glance
 
 Tap any thumbnail to jump to its prompt, or use the small link under it to try that prompt on Cuty AI.
 
@@ -263,7 +264,7 @@ Tap any thumbnail to jump to its prompt, or use the small link under it to try t
 </tr>
 </table>
 
-### Anime & Stylized (7)
+### Anime & Stylized (8)
 
 <table>
 <tr>
@@ -276,6 +277,7 @@ Tap any thumbnail to jump to its prompt, or use the small link under it to try t
 <td align="center" width="25%"><a href="#p48"><img src="assets/thumbs/p48.jpg" width="220" alt="Duel in the Drowned Theatre (15 shots of non-stop spell combat)"></a><br><a href="#p48"><sub><b>#48 Duel in the Drowned Theatre (15 shots of non-stop spell combat)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p48">Try on Cuty AI</a></sub></td>
 <td align="center" width="25%"><a href="#p49"><img src="assets/thumbs/p49.jpg" width="220" alt="Wool-Felt Fox (style first)"></a><br><a href="#p49"><sub><b>#49 Wool-Felt Fox (style first)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p49">Try on Cuty AI</a></sub></td>
 <td align="center" width="25%"><a href="#p50"><img src="assets/thumbs/p50.jpg" width="220" alt="Hand-drawn Short: The Girl and the Orange Cat"></a><br><a href="#p50"><sub><b>#50 Hand-drawn Short: The Girl and the Orange Cat</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p50">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p59"><img src="assets/thumbs/p59.jpg" width="220" alt="Saved Every Coin: 1950s Hand-Drawn Feature Animation (45s)"></a><br><a href="#p59"><sub><b>#59 Saved Every Coin: 1950s Hand-Drawn Feature Animation (45s)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p59">Try on Cuty AI</a></sub></td>
 </tr>
 </table>
 
@@ -3247,6 +3249,72 @@ A heartwarming hand-drawn animated short film in which a girl helps a drenched l
 
 ---
 
+<a id="p59"></a>
+
+### 59. Saved Every Coin: 1950s Hand-Drawn Feature Animation (45s)
+
+**Type:** Reference-to-Video · **Inputs:** Image references: characters (The Girl, The Cobbler, The Grandfather), props and backgrounds
+
+**Notes:** 45s, 16:9. Nine timed shots, a herald's voice-over and no music. The author's post ends at X's 10,000-character limit, partway through the restrictions list.  
+**On X:** ♥ 162 · ↻ 5 · 🔖 3 · 👁 6.6K
+
+<p align="center"><img src="assets/gifs/p59.gif" width="360" alt="Saved Every Coin: 1950s Hand-Drawn Feature Animation (45s) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@Diplomeme</code> on X, 2026-12-11</sub></p>
+
+```text
+STRICT RULE: Absolutely no music, only diegetic sounds and the herald's voice-over.
+Classical hand-drawn 2D ink-and-paint feature animation of the 1950s with hand-painted gouache backgrounds, rich warm Technicolor colour and the gently aged paint texture of the image references. The image references own the design: line, colour, faces, costumes, props and backgrounds stay as drawn and on-model at every angle and size, speech and extreme close-ups included, lines steady. Animate on twos, fast actions and camera moves on ones; poses travel on arcs and ease in and out of holds. Acting: a clear pose per change of intention, eyes leading head turns, feeling in brows, lids and mouth; wind-ups only before deliberate actions, blows and shocks land unprepared; holds on story beats. Hair and cloth settle a beat after the body. Camera: pans slide the artwork, truck-ins and truck-outs scale the whole picture evenly. Effects are drawn shapes with crisp edges. Faces, figures and set share one lit and one crisp shadow tone per colour, each figure casting a crisp shadow shape on the ground; people and set lit only by this place's named sources: afternoon sun through the shop window on the first visit, diffuse daylight through rain on the second, a warm shop lamp at closing time, and morning sun through the shopfront and the grandfather's window the next day. The polished red leather is the strongest colour; it catches one clean painted highlight, never a sparkle effect.
+...
+```
+
+<details>
+<summary>Show full prompt (1,748 words)</summary>
+
+```text
+STRICT RULE: Absolutely no music, only diegetic sounds and the herald's voice-over.
+Classical hand-drawn 2D ink-and-paint feature animation of the 1950s with hand-painted gouache backgrounds, rich warm Technicolor colour and the gently aged paint texture of the image references. The image references own the design: line, colour, faces, costumes, props and backgrounds stay as drawn and on-model at every angle and size, speech and extreme close-ups included, lines steady. Animate on twos, fast actions and camera moves on ones; poses travel on arcs and ease in and out of holds. Acting: a clear pose per change of intention, eyes leading head turns, feeling in brows, lids and mouth; wind-ups only before deliberate actions, blows and shocks land unprepared; holds on story beats. Hair and cloth settle a beat after the body. Camera: pans slide the artwork, truck-ins and truck-outs scale the whole picture evenly. Effects are drawn shapes with crisp edges. Faces, figures and set share one lit and one crisp shadow tone per colour, each figure casting a crisp shadow shape on the ground; people and set lit only by this place's named sources: afternoon sun through the shop window on the first visit, diffuse daylight through rain on the second, a warm shop lamp at closing time, and morning sun through the shopfront and the grandfather's window the next day. The polished red leather is the strongest colour; it catches one clean painted highlight, never a sparkle effect.
+Image reference 1 (character The Girl): the Girl, about ten, dark bob, mustard coat and battered lace-up boots; face, hair, body and clothes 100% as in the reference.
+Image reference 2 (character The Cobbler): the white-haired Cobbler in his green apron; face, hair, body and clothes 100% as in the reference.
+Image reference 3 (character The Grandfather): the Grandfather in grey trousers, seated in a manual wheelchair with swing-away footrests; face, hair, body, clothes and chair 100% as in the reference.
+Continuity: the Girl keeps her own boots on throughout; dry on the first visit, muddy from the second visit onward. One pair of adult red leather lace-up dance shoes with low stacked heels; never resize them to fit the Girl. The red shoes stay clean until one tiny fleck of mud lands on a toe in S9. Four copper coins throughout; the price tag shows five chalk coin symbols, then four. No written words.
+In frame only: the Girl, the Cobbler and, from S7, the Grandfather. The place: a narrow cobbled street, the cobbler's shop on one side and the grandfather's home opposite. In the shop: a wooden window shelf, a black chalk price tag, a work counter with brown wrapping paper and string, a low fitting stool. Outside: a strip of bare earth under the shop window where boots leave prints. At home: a bare wooden floor and a faded photograph of the Grandfather dancing. Do not show his home, his photograph or his chair before the parcel reaches his door. Eyelines never at the camera.
+Opening: the Cobbler lowering the pair of red shoes onto the window shelf; the Girl outside on her toes, following the red heels with her eyes, her fist closed around four coins.
+The Herald, never seen, speaks 8 times as a voice-over, one line straight after another like a live sports commentator, between 2.925s and 42.525s and never again; silent before 2.925s and from 42.525s to the end; no one on screen says his words.
+The Girl, the Cobbler and the Grandfather never speak in this clip and never move their lips to the herald's words: only breaths and a small shared chuckle.
+The Girl is out to learn one dance step and bring the red shoes home; let the audience mistake her longing to dance with their owner for longing to wear them herself.
+The Cobbler is out to close up shop; once he recognises a dance step in the mud, he decides what to do about the price without making a show of it.
+The Grandfather is out to see whether his granddaughter can follow his lead; he enjoys catching her just short of a step.
+Pace: quick and precise at the window, unhurried at the reveal; every shot opens in motion. Give the pause between the second toe tap and the heel knock its full value. The Herald follows the visible action, never guesses the recipient, and never counts out the step.
+S1 0-2.7s · full, wide establishing through the shop window, shelf height, slow truck-in · a red heel strikes wood as the Cobbler sets down the pair. Beyond the glass the Girl rises on tiptoe; her eyes travel from red leather to the five chalk coin symbols. He bends to straighten the laces and misses her.
+S2 2.7-7.65s · medium_close, from the window toward the Girl, slightly high, static · she opens her fist. Four copper coins; she slides each under its matching chalk symbol on the other side of the glass. Her thumb reaches the fifth symbol with nothing left to slide. She pockets the coins and tries two toe taps, a pause and a heel knock; the heel lands crooked; the herald's voice-over, a man's voice of about 50, runs 2.925s-7.425s.
+S3 7.65-12.6s · medium, low on the same boots, locked camera · match cut on the crooked heel to the same window the next afternoon, rain dripping from the sill. She still has four coins. This time her heel comes down square. Her grin is reflected low in the glass as she bends to inspect the prints; she skips away, leaving two toe marks and one deep heel mark in the mud; the herald's voice-over, a man's voice of about 50, runs 7.875s-12.375s.
+S4 12.6-17.55s · close, from above the doorstep, pan with the broom · at closing time the Cobbler sweeps up to the prints and stops an inch short. He places his own toe in the first mark, follows the second, then settles his heel in the third. Match cut from his dusty thumb on the broom handle to his thumb erasing the fifth chalk coin; hold on the remaining four; the herald's voice-over, a man's voice of about 50, runs 12.825s-17.1s.
+S5 17.55-22.5s · medium, across the counter, eye level, static · next morning four coins drop into his palm. He draws up the fitting stool. She pushes it gently back with her muddy boot and folds brown paper over the shoes instead. His eyebrows lift. He holds one finger on the parcel knot while she pulls it tight; the herald's voice-over, a man's voice of about 50, runs 17.775s-22.275s.
+S6 22.5-27.9s · medium, tracking beside the parcel, child eye level · the parcel bobs under her arm as she skips across the cobbles. The camera stays close until she reaches the opposite doorstep. Here she tucks it behind her back, quiets her boots and nudges the door open. The Cobbler remains at his shop; the herald's voice-over, a man's voice of about 50, runs 22.725s-27.45s.
+S7 27.9-33.3s · medium_close, at seated eye level, static · the Grandfather turns his wheelchair toward the sound. Over his shoulder the faded photograph shows him balancing on one heel. She sets the parcel on his lap. He unfolds the paper, runs his thumb along the stacked heel, then looks down at her battered boots. She is already kneeling, loosening the red laces; the herald's voice-over, a man's voice of about 50, runs 28.125s-32.625s.
+S8 33.3-38.025s · medium, side two-shot, floor visible · with his chair stationary and brakes set, she swings the footrests aside. Cut on the final lace pulling taut: both red shoes are on his feet, soles on wood. He raises one eyebrow and gives her two toe taps, a pause, one heel knock. She answers in muddy boots. He keeps his eyes on her feet; the herald's voice-over, a man's voice of about 50, runs 33.975s-37.8s.
+S9 38.025-45s · medium_wide, at seated eye level, cut low for the last hold · he taps twice again but holds the pause. Her heel starts down; she catches herself an inch above the floor. His nod releases both heels together. Cut low: a fleck of mud on his red toe. In the final voice-free hold her hand reaches to wipe it; he taps that toe away from her fingers, inviting an answer. Her boot draws alongside. Cut to black on their shared heel knock at exactly 45s; the herald's voice-over, a man's voice of about 50, runs 38.475s-42.525s.
+All speech is in English. Only the words inside double quotation marks are ever spoken aloud; every voice direction and every other word of this text stays silent.
+S2 (2.925-7.425s) Herald voice-over to the listeners (a man's voice of about 50, a warm theatrical baritone, an old-time newsreel announcer), heard over the picture, no one on screen says it, quietly expectant: "Four in her hand. Five in the window."
+S3 (7.875-12.375s) Herald voice-over to the listeners (a man's voice of about 50), heard over the picture, no one on screen says it, pleased: "There! She’s got that heel down today."
+S4 (12.825-17.1s) Herald voice-over to the listeners (a man's voice of about 50), heard over the picture, no one on screen says it, under his breath: "Well, he can spare a little chalk."
+S5 (17.775-22.275s) Herald voice-over to the listeners (a man's voice of about 50), heard over the picture, no one on screen says it, surprised: "No fitting? She wants them wrapped!"
+S6 (22.725-27.45s) Herald voice-over to the listeners (a man's voice of about 50), heard over the picture, no one on screen says it, curious: "Across the street. Quiet on the doorstep now."
+S7 (28.125-32.625s) Herald voice-over to the listeners (a man's voice of about 50), heard over the picture, no one on screen says it, warm, with recognition: "Look at his thumb. He knows that heel."
+S8 (33.975-37.8s) Herald voice-over to the listeners (a man's voice of about 50), heard over the picture, no one on screen says it, attentive: "His turn first. Now watch her boots."
+S9 (38.475-42.525s) Herald voice-over to the listeners (a man's voice of about 50), heard over the picture, no one on screen says it, amused, then soft: "Oh, he made her wait for that one."
+No speech in S1.
+Restrictions:
+- No music of any kind: no score, no soundtrack, no background music, no melody, no drone, no pad, no sting, no swell.
+- No added sound effects: no whoosh, no boom, no impact hit
+```
+
+</details>
+
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p59"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
 <a id="tips"></a>
 
 ## Tips from the sources
@@ -3264,7 +3332,7 @@ All prompts and preview videos belong to their original creators and are shared 
 
 **Guides and sources:** fal (official model guide), Runway (official HappyWan prompt pack), each::labs (Eftal Yurtseven), Flixly Team, happywan.run (third-party guide)
 
-**X creators:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`, `@aimikoda`, `@VibloAI`, `@iam_chonchol`
+**X creators:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`, `@aimikoda`, `@VibloAI`, `@iam_chonchol`, `@Diplomeme`
 
 **Machine-readable index:** [sources.csv](sources.csv)
 
