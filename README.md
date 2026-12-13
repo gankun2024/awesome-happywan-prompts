@@ -147,6 +147,118 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 
 <br>
 
+## All 50 at a glance
+
+Tap any thumbnail to jump to its prompt, or use the small link under it to try that prompt on Cuty AI.
+
+### Cinematic & Multi-shot Storytelling (16)
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="#p01"><img src="assets/thumbs/p01.jpg" width="220" alt="Post-Apocalyptic Gate Standoff (9 shots, 30s)"></a><br><a href="#p01"><sub><b>#1 Post-Apocalyptic Gate Standoff (9 shots, 30s)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p01">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p02"><img src="assets/thumbs/p02.jpg" width="220" alt="The Fox Cub and the Polar Bear (timeline story)"></a><br><a href="#p02"><sub><b>#2 The Fox Cub and the Polar Bear (timeline story)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p02">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p03"><img src="assets/thumbs/p03.jpg" width="220" alt="Dark Comedy in One Take (30s, character + location sheets)"></a><br><a href="#p03"><sub><b>#3 Dark Comedy in One Take (30s, character + location sheets)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p03">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p04"><img src="assets/thumbs/p04.jpg" width="220" alt="One Continuous FPV Drone Shot: Eagle and the Antique Key"></a><br><a href="#p04"><sub><b>#4 One Continuous FPV Drone Shot: Eagle and the Antique Key</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p04">Try on Cuty AI</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p05"><img src="assets/thumbs/p05.jpg" width="220" alt="Intimate Psychological Drama: Mark and Elena (30s, native dialogue)"></a><br><a href="#p05"><sub><b>#5 Intimate Psychological Drama: Mark and Elena (30s, native dialogue)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p05">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p06"><img src="assets/thumbs/p06.jpg" width="220" alt="24-Shot Vertical Short Film with Costume-Sheet and Location References"></a><br><a href="#p06"><sub><b>#6 24-Shot Vertical Short Film with Costume-Sheet and Location References</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p06">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p07"><img src="assets/thumbs/p07.jpg" width="220" alt="The Eagle Huntress (45s nature documentary)"></a><br><a href="#p07"><sub><b>#7 The Eagle Huntress (45s nature documentary)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p07">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p08"><img src="assets/thumbs/p08.jpg" width="220" alt="The Birthday Sighting (1989 VHS home video)"></a><br><a href="#p08"><sub><b>#8 The Birthday Sighting (1989 VHS home video)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p08">Try on Cuty AI</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p09"><img src="assets/thumbs/p09.jpg" width="220" alt="Lantern Market on the Turtles (fantasy)"></a><br><a href="#p09"><sub><b>#9 Lantern Market on the Turtles (fantasy)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p09">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p10"><img src="assets/thumbs/p10.jpg" width="220" alt="Manta Riders of the Sky Islands"></a><br><a href="#p10"><sub><b>#10 Manta Riders of the Sky Islands</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p10">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p11"><img src="assets/thumbs/p11.jpg" width="220" alt="The Koi Dragon at Dawn"></a><br><a href="#p11"><sub><b>#11 The Koi Dragon at Dawn</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p11">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p12"><img src="assets/thumbs/p12.jpg" width="220" alt="Kitchen Dialogue at Night"></a><br><a href="#p12"><sub><b>#12 Kitchen Dialogue at Night</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p12">Try on Cuty AI</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p13"><img src="assets/thumbs/p13.jpg" width="220" alt="Continuous Travel Shot (Lisbon street market)"></a><br><a href="#p13"><sub><b>#13 Continuous Travel Shot (Lisbon street market)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p13">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p14"><img src="assets/thumbs/p14.jpg" width="220" alt="Quiet Tears After a Fight (acting)"></a><br><a href="#p14"><sub><b>#14 Quiet Tears After a Fight (acting)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p14">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p15"><img src="assets/thumbs/p15.jpg" width="220" alt="Old Village at Dawn (21:9 drone)"></a><br><a href="#p15"><sub><b>#15 Old Village at Dawn (21:9 drone)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p15">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p16"><img src="assets/thumbs/p16.jpg" width="220" alt="Wedding Opening: Three Shots, First Meeting to Wedding Day"></a><br><a href="#p16"><sub><b>#16 Wedding Opening: Three Shots, First Meeting to Wedding Day</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p16">Try on Cuty AI</a></sub></td>
+</tr>
+</table>
+
+### Action, Creature & Physics (10)
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="#p17"><img src="assets/thumbs/p17.jpg" width="220" alt="Frozen Fury: Yellow vs Green Ice-Lake Car Chase"></a><br><a href="#p17"><sub><b>#17 Frozen Fury: Yellow vs Green Ice-Lake Car Chase</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p17">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p18"><img src="assets/thumbs/p18.jpg" width="220" alt="Tokyo Bay Bridge Disaster (no references)"></a><br><a href="#p18"><sub><b>#18 Tokyo Bay Bridge Disaster (no references)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p18">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p19"><img src="assets/thumbs/p19.jpg" width="220" alt="Giant Robot vs Sea Monster in a Burning Container Port (18 shots)"></a><br><a href="#p19"><sub><b>#19 Giant Robot vs Sea Monster in a Burning Container Port (18 shots)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p19">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p20"><img src="assets/thumbs/p20.jpg" width="220" alt="First-Person Santa Sleigh Flight (one continuous shot)"></a><br><a href="#p20"><sub><b>#20 First-Person Santa Sleigh Flight (one continuous shot)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p20">Try on Cuty AI</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p21"><img src="assets/thumbs/p21.jpg" width="220" alt="Stormy NYC Sci-Fi Monster Action (45s, rapid hard cuts)"></a><br><a href="#p21"><sub><b>#21 Stormy NYC Sci-Fi Monster Action (45s, rapid hard cuts)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p21">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p22"><img src="assets/thumbs/p22.jpg" width="220" alt="The Polite Monster"></a><br><a href="#p22"><sub><b>#22 The Polite Monster</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p22">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p23"><img src="assets/thumbs/p23.jpg" width="220" alt="The Fruit Bites Back (farmers&#x27; market horror-comedy)"></a><br><a href="#p23"><sub><b>#23 The Fruit Bites Back (farmers&#x27; market horror-comedy)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p23">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p24"><img src="assets/thumbs/p24.jpg" width="220" alt="Spider Babies of Midtown"></a><br><a href="#p24"><sub><b>#24 Spider Babies of Midtown</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p24">Try on Cuty AI</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p25"><img src="assets/thumbs/p25.jpg" width="220" alt="Merfolk vs. the Crab Army (underwater)"></a><br><a href="#p25"><sub><b>#25 Merfolk vs. the Crab Army (underwater)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p25">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p26"><img src="assets/thumbs/p26.jpg" width="220" alt="Duel at a Sunset Lake"></a><br><a href="#p26"><sub><b>#26 Duel at a Sunset Lake</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p26">Try on Cuty AI</a></sub></td>
+</tr>
+</table>
+
+### Character, Dance & Music Video (2)
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="#p27"><img src="assets/thumbs/p27.jpg" width="220" alt="Hip-Hop x R&amp;B Music Video: 20 Shots, 2 Performers, 4 Looks"></a><br><a href="#p27"><sub><b>#27 Hip-Hop x R&amp;B Music Video: 20 Shots, 2 Performers, 4 Looks</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p27">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p28"><img src="assets/thumbs/p28.jpg" width="220" alt="Gritty Gym One-Take Dance (photo as character)"></a><br><a href="#p28"><sub><b>#28 Gritty Gym One-Take Dance (photo as character)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p28">Try on Cuty AI</a></sub></td>
+</tr>
+</table>
+
+### Reference & Remake (character sheets, product, motion, audio) (7)
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="#p29"><img src="assets/thumbs/p29.jpg" width="220" alt="The Quiet Girl vs the Bully (K-drama school cafeteria)"></a><br><a href="#p29"><sub><b>#29 The Quiet Girl vs the Bully (K-drama school cafeteria)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p29">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p30"><img src="assets/thumbs/p30.jpg" width="220" alt="Frost Warden Knight (character sheet + opening frame)"></a><br><a href="#p30"><sub><b>#30 Frost Warden Knight (character sheet + opening frame)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p30">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p31"><img src="assets/thumbs/p31.jpg" width="220" alt="The Overdue Library Book (magical rom-com, 2 character refs)"></a><br><a href="#p31"><sub><b>#31 The Overdue Library Book (magical rom-com, 2 character refs)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p31">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p32"><img src="assets/thumbs/p32.jpg" width="220" alt="Perfume Reel Ad: Character Sheet + Product Shot"></a><br><a href="#p32"><sub><b>#32 Perfume Reel Ad: Character Sheet + Product Shot</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p32">Try on Cuty AI</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p33"><img src="assets/thumbs/p33.jpg" width="220" alt="Character + Location + Wardrobe (3 image refs)"></a><br><a href="#p33"><sub><b>#33 Character + Location + Wardrobe (3 image refs)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p33">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p34"><img src="assets/thumbs/p34.jpg" width="220" alt="Borrow the Motion, Keep the Look (dance transfer)"></a><br><a href="#p34"><sub><b>#34 Borrow the Motion, Keep the Look (dance transfer)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p34">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p35"><img src="assets/thumbs/p35.jpg" width="220" alt="A Voice for the Mascot (plush fox)"></a><br><a href="#p35"><sub><b>#35 A Voice for the Mascot (plush fox)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p35">Try on Cuty AI</a></sub></td>
+</tr>
+</table>
+
+### UGC, Ads & Product (8)
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="#p36"><img src="assets/thumbs/p36.jpg" width="220" alt="45s Talking AI Influencer in a Car (5 shots)"></a><br><a href="#p36"><sub><b>#36 45s Talking AI Influencer in a Car (5 shots)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p36">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p37"><img src="assets/thumbs/p37.jpg" width="220" alt="AI Gym Beaver Mascot Ad (vertical)"></a><br><a href="#p37"><sub><b>#37 AI Gym Beaver Mascot Ad (vertical)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p37">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p38"><img src="assets/thumbs/p38.jpg" width="220" alt="NORTHLINE Cold Brew TV Commercial (40s)"></a><br><a href="#p38"><sub><b>#38 NORTHLINE Cold Brew TV Commercial (40s)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p38">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p39"><img src="assets/thumbs/p39.jpg" width="220" alt="Vertical Fashion Video, 30s (elevator doors)"></a><br><a href="#p39"><sub><b>#39 Vertical Fashion Video, 30s (elevator doors)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p39">Try on Cuty AI</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p40"><img src="assets/thumbs/p40.jpg" width="220" alt="Product Hero Film (matte black coffee grinder)"></a><br><a href="#p40"><sub><b>#40 Product Hero Film (matte black coffee grinder)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p40">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p41"><img src="assets/thumbs/p41.jpg" width="220" alt="Packshot to Lifestyle (pour shot)"></a><br><a href="#p41"><sub><b>#41 Packshot to Lifestyle (pour shot)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p41">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p42"><img src="assets/thumbs/p42.jpg" width="220" alt="Product Page Video (sneaker, 1:1)"></a><br><a href="#p42"><sub><b>#42 Product Page Video (sneaker, 1:1)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p42">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p43"><img src="assets/thumbs/p43.jpg" width="220" alt="Skincare Product Shot (serum dropper, 3:4)"></a><br><a href="#p43"><sub><b>#43 Skincare Product Shot (serum dropper, 3:4)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p43">Try on Cuty AI</a></sub></td>
+</tr>
+</table>
+
+### Anime & Stylized (7)
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="#p44"><img src="assets/thumbs/p44.jpg" width="220" alt="AAA Fantasy Game Cinematic Trailer"></a><br><a href="#p44"><sub><b>#44 AAA Fantasy Game Cinematic Trailer</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p44">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p45"><img src="assets/thumbs/p45.jpg" width="220" alt="LAST PETAL: Sumi-e Ink Anime Action Short"></a><br><a href="#p45"><sub><b>#45 LAST PETAL: Sumi-e Ink Anime Action Short</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p45">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p46"><img src="assets/thumbs/p46.jpg" width="220" alt="Hot-Blooded Anime Duel Above Floating Ruins (45s)"></a><br><a href="#p46"><sub><b>#46 Hot-Blooded Anime Duel Above Floating Ruins (45s)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p46">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p47"><img src="assets/thumbs/p47.jpg" width="220" alt="Three Styles in 15 Seconds: 2D Cel, Yarn Stop-Motion, 35mm Live-Action"></a><br><a href="#p47"><sub><b>#47 Three Styles in 15 Seconds: 2D Cel, Yarn Stop-Motion, 35mm Live-Action</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p47">Try on Cuty AI</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p48"><img src="assets/thumbs/p48.jpg" width="220" alt="Duel in the Drowned Theatre (15 shots of non-stop spell combat)"></a><br><a href="#p48"><sub><b>#48 Duel in the Drowned Theatre (15 shots of non-stop spell combat)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p48">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p49"><img src="assets/thumbs/p49.jpg" width="220" alt="Wool-Felt Fox (style first)"></a><br><a href="#p49"><sub><b>#49 Wool-Felt Fox (style first)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p49">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p50"><img src="assets/thumbs/p50.jpg" width="220" alt="Hand-drawn Short: The Girl and the Orange Cat"></a><br><a href="#p50"><sub><b>#50 Hand-drawn Short: The Girl and the Orange Cat</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p50">Try on Cuty AI</a></sub></td>
+</tr>
+</table>
+
 <a id="cat1"></a>
 
 ## Cinematic & Multi-shot Storytelling

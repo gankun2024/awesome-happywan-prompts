@@ -147,6 +147,118 @@
 
 <br>
 
+## 50 條一覽
+
+點擊縮圖跳轉到對應提示詞，也可以點下方小連結直接在 Cuty AI 上試這條提示詞。
+
+### 電影感與多鏡頭敘事 (16)
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="#p01"><img src="assets/thumbs/p01.jpg" width="220" alt="末日營地大門對峙（9 個鏡頭，30 秒）"></a><br><a href="#p01"><sub><b>#1 末日營地大門對峙（9 個鏡頭，30 秒）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p01&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p02"><img src="assets/thumbs/p02.jpg" width="220" alt="小狐狸與北極熊（時間軸故事）"></a><br><a href="#p02"><sub><b>#2 小狐狸與北極熊（時間軸故事）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p02&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p03"><img src="assets/thumbs/p03.jpg" width="220" alt="一鏡到底的黑色喜劇（30 秒，角色 + 場景設定圖）"></a><br><a href="#p03"><sub><b>#3 一鏡到底的黑色喜劇（30 秒，角色 + 場景設定圖）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p03&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p04"><img src="assets/thumbs/p04.jpg" width="220" alt="一鏡到底 FPV 無人機：老鷹與古董鑰匙"></a><br><a href="#p04"><sub><b>#4 一鏡到底 FPV 無人機：老鷹與古董鑰匙</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p04&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p05"><img src="assets/thumbs/p05.jpg" width="220" alt="細膩心理劇：馬克與埃琳娜（30 秒，原生對白）"></a><br><a href="#p05"><sub><b>#5 細膩心理劇：馬克與埃琳娜（30 秒，原生對白）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p05&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p06"><img src="assets/thumbs/p06.jpg" width="220" alt="24 鏡頭豎屏短片（服裝設定圖 + 場景參考）"></a><br><a href="#p06"><sub><b>#6 24 鏡頭豎屏短片（服裝設定圖 + 場景參考）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p06&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p07"><img src="assets/thumbs/p07.jpg" width="220" alt="獵鷹少女（45 秒自然紀錄片）"></a><br><a href="#p07"><sub><b>#7 獵鷹少女（45 秒自然紀錄片）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p07&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p08"><img src="assets/thumbs/p08.jpg" width="220" alt="生日目擊事件（1989 年 VHS 家庭錄影）"></a><br><a href="#p08"><sub><b>#8 生日目擊事件（1989 年 VHS 家庭錄影）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p08&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p09"><img src="assets/thumbs/p09.jpg" width="220" alt="龜背上的燈籠集市（奇幻）"></a><br><a href="#p09"><sub><b>#9 龜背上的燈籠集市（奇幻）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p09&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p10"><img src="assets/thumbs/p10.jpg" width="220" alt="天空群島的蝠鱝騎士"></a><br><a href="#p10"><sub><b>#10 天空群島的蝠鱝騎士</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p10&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p11"><img src="assets/thumbs/p11.jpg" width="220" alt="黎明的錦鯉龍"></a><br><a href="#p11"><sub><b>#11 黎明的錦鯉龍</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p11&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p12"><img src="assets/thumbs/p12.jpg" width="220" alt="深夜廚房對話"></a><br><a href="#p12"><sub><b>#12 深夜廚房對話</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p12&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p13"><img src="assets/thumbs/p13.jpg" width="220" alt="一鏡到底旅行鏡頭（里斯本街市）"></a><br><a href="#p13"><sub><b>#13 一鏡到底旅行鏡頭（里斯本街市）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p13&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p14"><img src="assets/thumbs/p14.jpg" width="220" alt="爭吵之後的無聲落淚（表演）"></a><br><a href="#p14"><sub><b>#14 爭吵之後的無聲落淚（表演）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p14&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p15"><img src="assets/thumbs/p15.jpg" width="220" alt="黎明古村（21:9 航拍）"></a><br><a href="#p15"><sub><b>#15 黎明古村（21:9 航拍）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p15&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p16"><img src="assets/thumbs/p16.jpg" width="220" alt="婚禮開場：三個鏡頭，從初遇到婚禮當天"></a><br><a href="#p16"><sub><b>#16 婚禮開場：三個鏡頭，從初遇到婚禮當天</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p16&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+</tr>
+</table>
+
+### 動作、生物與物理 (10)
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="#p17"><img src="assets/thumbs/p17.jpg" width="220" alt="冰封狂飆：黃車對綠車冰湖追逐"></a><br><a href="#p17"><sub><b>#17 冰封狂飆：黃車對綠車冰湖追逐</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p17&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p18"><img src="assets/thumbs/p18.jpg" width="220" alt="東京灣大橋災難（無參考圖）"></a><br><a href="#p18"><sub><b>#18 東京灣大橋災難（無參考圖）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p18&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p19"><img src="assets/thumbs/p19.jpg" width="220" alt="燃燒集裝箱港口：巨型機器人大戰海怪（18 個鏡頭）"></a><br><a href="#p19"><sub><b>#19 燃燒集裝箱港口：巨型機器人大戰海怪（18 個鏡頭）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p19&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p20"><img src="assets/thumbs/p20.jpg" width="220" alt="第一人稱聖誕雪橇飛行（一鏡到底）"></a><br><a href="#p20"><sub><b>#20 第一人稱聖誕雪橇飛行（一鏡到底）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p20&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p21"><img src="assets/thumbs/p21.jpg" width="220" alt="暴雨紐約科幻怪獸動作（45 秒，快速硬切）"></a><br><a href="#p21"><sub><b>#21 暴雨紐約科幻怪獸動作（45 秒，快速硬切）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p21&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p22"><img src="assets/thumbs/p22.jpg" width="220" alt="有禮貌的怪物"></a><br><a href="#p22"><sub><b>#22 有禮貌的怪物</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p22&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p23"><img src="assets/thumbs/p23.jpg" width="220" alt="水果反咬一口（農夫市集恐怖喜劇）"></a><br><a href="#p23"><sub><b>#23 水果反咬一口（農夫市集恐怖喜劇）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p23&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p24"><img src="assets/thumbs/p24.jpg" width="220" alt="中城蜘蛛寶寶"></a><br><a href="#p24"><sub><b>#24 中城蜘蛛寶寶</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p24&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p25"><img src="assets/thumbs/p25.jpg" width="220" alt="人魚大戰蟹軍（水下）"></a><br><a href="#p25"><sub><b>#25 人魚大戰蟹軍（水下）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p25&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p26"><img src="assets/thumbs/p26.jpg" width="220" alt="日落湖畔對決"></a><br><a href="#p26"><sub><b>#26 日落湖畔對決</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p26&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+</tr>
+</table>
+
+### 角色、舞蹈與音樂 MV (2)
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="#p27"><img src="assets/thumbs/p27.jpg" width="220" alt="Hip-Hop x R&amp;B 音樂 MV：20 個鏡頭、2 位表演者、4 套造型"></a><br><a href="#p27"><sub><b>#27 Hip-Hop x R&amp;B 音樂 MV：20 個鏡頭、2 位表演者、4 套造型</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p27&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p28"><img src="assets/thumbs/p28.jpg" width="220" alt="粗糲健身房一鏡到底舞蹈（照片作為角色）"></a><br><a href="#p28"><sub><b>#28 粗糲健身房一鏡到底舞蹈（照片作為角色）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p28&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+</tr>
+</table>
+
+### 參考與復刻（角色設定圖、產品、動作、音訊） (7)
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="#p29"><img src="assets/thumbs/p29.jpg" width="220" alt="安靜女孩 vs 霸凌者（韓劇學校食堂）"></a><br><a href="#p29"><sub><b>#29 安靜女孩 vs 霸凌者（韓劇學校食堂）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p29&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p30"><img src="assets/thumbs/p30.jpg" width="220" alt="霜之守衛騎士（角色設定圖 + 開場畫面）"></a><br><a href="#p30"><sub><b>#30 霜之守衛騎士（角色設定圖 + 開場畫面）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p30&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p31"><img src="assets/thumbs/p31.jpg" width="220" alt="逾期的圖書館之書（魔法愛情喜劇，2 個角色參考）"></a><br><a href="#p31"><sub><b>#31 逾期的圖書館之書（魔法愛情喜劇，2 個角色參考）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p31&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p32"><img src="assets/thumbs/p32.jpg" width="220" alt="香水短影片廣告：角色設定圖 + 產品圖"></a><br><a href="#p32"><sub><b>#32 香水短影片廣告：角色設定圖 + 產品圖</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p32&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p33"><img src="assets/thumbs/p33.jpg" width="220" alt="角色 + 場景 + 服裝（3 張圖片參考）"></a><br><a href="#p33"><sub><b>#33 角色 + 場景 + 服裝（3 張圖片參考）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p33&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p34"><img src="assets/thumbs/p34.jpg" width="220" alt="借動作不借外觀（舞蹈遷移）"></a><br><a href="#p34"><sub><b>#34 借動作不借外觀（舞蹈遷移）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p34&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p35"><img src="assets/thumbs/p35.jpg" width="220" alt="給吉祥物配聲音（毛絨狐狸）"></a><br><a href="#p35"><sub><b>#35 給吉祥物配聲音（毛絨狐狸）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p35&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+</tr>
+</table>
+
+### UGC、廣告與產品 (8)
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="#p36"><img src="assets/thumbs/p36.jpg" width="220" alt="車內 45 秒 AI 網紅口播（5 個鏡頭）"></a><br><a href="#p36"><sub><b>#36 車內 45 秒 AI 網紅口播（5 個鏡頭）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p36&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p37"><img src="assets/thumbs/p37.jpg" width="220" alt="健身房河狸吉祥物廣告（豎屏）"></a><br><a href="#p37"><sub><b>#37 健身房河狸吉祥物廣告（豎屏）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p37&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p38"><img src="assets/thumbs/p38.jpg" width="220" alt="NORTHLINE 冷萃咖啡電視廣告（40 秒）"></a><br><a href="#p38"><sub><b>#38 NORTHLINE 冷萃咖啡電視廣告（40 秒）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p38&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p39"><img src="assets/thumbs/p39.jpg" width="220" alt="豎屏時尚影片，30 秒（電梯門）"></a><br><a href="#p39"><sub><b>#39 豎屏時尚影片，30 秒（電梯門）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p39&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p40"><img src="assets/thumbs/p40.jpg" width="220" alt="產品主視覺短片（啞光黑咖啡磨豆機）"></a><br><a href="#p40"><sub><b>#40 產品主視覺短片（啞光黑咖啡磨豆機）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p40&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p41"><img src="assets/thumbs/p41.jpg" width="220" alt="從產品靜物到生活場景（倒入鏡頭）"></a><br><a href="#p41"><sub><b>#41 從產品靜物到生活場景（倒入鏡頭）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p41&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p42"><img src="assets/thumbs/p42.jpg" width="220" alt="產品頁影片（運動鞋，1:1）"></a><br><a href="#p42"><sub><b>#42 產品頁影片（運動鞋，1:1）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p42&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p43"><img src="assets/thumbs/p43.jpg" width="220" alt="護膚產品鏡頭（精華滴管，3:4）"></a><br><a href="#p43"><sub><b>#43 護膚產品鏡頭（精華滴管，3:4）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p43&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+</tr>
+</table>
+
+### 動漫與風格化 (7)
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="#p44"><img src="assets/thumbs/p44.jpg" width="220" alt="3A 級奇幻遊戲 CG 預告片"></a><br><a href="#p44"><sub><b>#44 3A 級奇幻遊戲 CG 預告片</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p44&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p45"><img src="assets/thumbs/p45.jpg" width="220" alt="LAST PETAL：水墨動漫動作短片"></a><br><a href="#p45"><sub><b>#45 LAST PETAL：水墨動漫動作短片</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p45&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p46"><img src="assets/thumbs/p46.jpg" width="220" alt="熱血動漫對決：懸浮廢墟之上（45 秒）"></a><br><a href="#p46"><sub><b>#46 熱血動漫對決：懸浮廢墟之上（45 秒）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p46&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p47"><img src="assets/thumbs/p47.jpg" width="220" alt="15 秒三種風格：2D 賽璐璐、毛線定格、35mm 實拍"></a><br><a href="#p47"><sub><b>#47 15 秒三種風格：2D 賽璐璐、毛線定格、35mm 實拍</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p47&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p48"><img src="assets/thumbs/p48.jpg" width="220" alt="沉沒劇院中的對決（15 個鏡頭不停歇的法術戰鬥）"></a><br><a href="#p48"><sub><b>#48 沉沒劇院中的對決（15 個鏡頭不停歇的法術戰鬥）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p48&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p49"><img src="assets/thumbs/p49.jpg" width="220" alt="羊毛氈小狐狸（風格優先）"></a><br><a href="#p49"><sub><b>#49 羊毛氈小狐狸（風格優先）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p49&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p50"><img src="assets/thumbs/p50.jpg" width="220" alt="手繪短片：女孩與橘貓"></a><br><a href="#p50"><sub><b>#50 手繪短片：女孩與橘貓</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p50&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+</tr>
+</table>
+
 <a id="cat1"></a>
 
 ## 電影感與多鏡頭敘事
