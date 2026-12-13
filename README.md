@@ -753,6 +753,8 @@ No on-screen text, subtitles, captions, watermarks or logos. No faces from any s
 
 **Notes:** 45s, timed beats, characters named once.
 
+<p align="center"><img src="assets/previews/p07.jpg" width="400" alt="The Eagle Huntress (45s nature documentary)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by fal (official model guide)</sub></p>
 
 ```text
@@ -800,6 +802,8 @@ Use hard cuts only between shots, no morphing or dissolves. Keep every character
 
 **Notes:** 45s, 4:3 camcorder look with one line of dialogue.
 
+<p align="center"><img src="assets/previews/p08.jpg" width="400" alt="The Birthday Sighting (1989 VHS home video)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by fal (official model guide)</sub></p>
 
 ```text
@@ -850,6 +854,8 @@ Use hard cuts only between shots, no morphing or dissolves. Keep every character
 
 **Notes:** 45s, one recurring character across six shots.
 
+<p align="center"><img src="assets/previews/p09.jpg" width="400" alt="Lantern Market on the Turtles (fantasy)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by fal (official model guide)</sub></p>
 
 ```text
@@ -897,6 +903,8 @@ Use hard cuts only between shots, no morphing or dissolves. Keep every character
 
 **Notes:** Duration: 15s. Numbered shot list + SOUND line.
 
+<p align="center"><img src="assets/previews/p10.jpg" width="400" alt="Manta Riders of the Sky Islands"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by Runway (official HappyWan prompt pack)</sub></p>
 
 ```text
@@ -915,6 +923,8 @@ LOOK: Bright midday sun, deep blue sky, vivid saturated color, crisp and clean. 
 
 **Notes:** Numbered shot list + SOUND line.
 
+<p align="center"><img src="assets/previews/p11.jpg" width="400" alt="The Koi Dragon at Dawn"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by Runway (official HappyWan prompt pack)</sub></p>
 
 ```text
@@ -933,6 +943,8 @@ LOOK: Soft morning sun, light mist on the water, rich natural color. Pink cherry
 
 **Notes:** 30s, 1080p, two-person dialogue with quoted lines.
 
+<p align="center"><img src="assets/previews/p12.jpg" width="400" alt="Kitchen Dialogue at Night"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
@@ -951,6 +963,8 @@ Naturalistic drama, warm practical light, a small kitchen at night. Maya, early 
 
 **Notes:** 40s one handheld take, 1080p.
 
+<p align="center"><img src="assets/previews/p13.jpg" width="400" alt="Continuous Travel Shot (Lisbon street market)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
@@ -969,6 +983,8 @@ One continuous handheld shot, early morning, a narrow street market in Lisbon. 0
 
 **Notes:** 10s, 720p 9:16 with native sound (first-take test).
 
+<p align="center"><img src="assets/previews/p14.jpg" width="400" alt="Quiet Tears After a Fight (acting)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by Flixly Team</sub></p>
 
 ```text
@@ -987,6 +1003,8 @@ In a living room at night, a woman argues with her boyfriend, just wanting to be
 
 **Notes:** 10s, 21:9.
 
+<p align="center"><img src="assets/previews/p15.jpg" width="400" alt="Old Village at Dawn (21:9 drone)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by happywan.run (third-party guide)</sub></p>
 
 ```text
@@ -1005,6 +1023,8 @@ Early morning in a traditional village. A drone shot glides low over layers of t
 
 **Notes:** 15s, 16:9.
 
+<p align="center"><img src="assets/previews/p16.jpg" width="400" alt="Wedding Opening: Three Shots, First Meeting to Wedding Day"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by happywan.run (third-party guide)</sub></p>
 
 ```text

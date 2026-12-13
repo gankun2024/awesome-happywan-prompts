@@ -753,6 +753,8 @@ No on-screen text, subtitles, captions, watermarks or logos. No faces from any s
 
 **備註：** 45 秒，按時間節拍寫，角色只命名一次。
 
+<p align="center"><img src="assets/previews/p07.jpg" width="400" alt="獵鷹少女（45 秒自然紀錄片）"></p>
+<p align="center"><sub>示意圖：依本條提示詞的場景生成，並非 HappyWan 的實際輸出。</sub></p>
 <p align="center"><sub>提示詞來自 fal (official model guide)</sub></p>
 
 ```text
@@ -800,6 +802,8 @@ Use hard cuts only between shots, no morphing or dissolves. Keep every character
 
 **備註：** 45 秒，4:3 攝像機質感，一句對白。
 
+<p align="center"><img src="assets/previews/p08.jpg" width="400" alt="生日目擊事件（1989 年 VHS 家庭錄影）"></p>
+<p align="center"><sub>示意圖：依本條提示詞的場景生成，並非 HappyWan 的實際輸出。</sub></p>
 <p align="center"><sub>提示詞來自 fal (official model guide)</sub></p>
 
 ```text
@@ -850,6 +854,8 @@ Use hard cuts only between shots, no morphing or dissolves. Keep every character
 
 **備註：** 45 秒，同一角色貫穿六個鏡頭。
 
+<p align="center"><img src="assets/previews/p09.jpg" width="400" alt="龜背上的燈籠集市（奇幻）"></p>
+<p align="center"><sub>示意圖：依本條提示詞的場景生成，並非 HappyWan 的實際輸出。</sub></p>
 <p align="center"><sub>提示詞來自 fal (official model guide)</sub></p>
 
 ```text
@@ -897,6 +903,8 @@ Use hard cuts only between shots, no morphing or dissolves. Keep every character
 
 **備註：** 15 秒。編號鏡頭列表 + 聲音行。
 
+<p align="center"><img src="assets/previews/p10.jpg" width="400" alt="天空群島的蝠鱝騎士"></p>
+<p align="center"><sub>示意圖：依本條提示詞的場景生成，並非 HappyWan 的實際輸出。</sub></p>
 <p align="center"><sub>提示詞來自 Runway (official HappyWan prompt pack)</sub></p>
 
 ```text
@@ -915,6 +923,8 @@ LOOK: Bright midday sun, deep blue sky, vivid saturated color, crisp and clean. 
 
 **備註：** 編號鏡頭列表 + 聲音行。
 
+<p align="center"><img src="assets/previews/p11.jpg" width="400" alt="黎明的錦鯉龍"></p>
+<p align="center"><sub>示意圖：依本條提示詞的場景生成，並非 HappyWan 的實際輸出。</sub></p>
 <p align="center"><sub>提示詞來自 Runway (official HappyWan prompt pack)</sub></p>
 
 ```text
@@ -933,6 +943,8 @@ LOOK: Soft morning sun, light mist on the water, rich natural color. Pink cherry
 
 **備註：** 30 秒，1080p，雙人對話，帶引號臺詞。
 
+<p align="center"><img src="assets/previews/p12.jpg" width="400" alt="深夜廚房對話"></p>
+<p align="center"><sub>示意圖：依本條提示詞的場景生成，並非 HappyWan 的實際輸出。</sub></p>
 <p align="center"><sub>提示詞來自 each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
@@ -951,6 +963,8 @@ Naturalistic drama, warm practical light, a small kitchen at night. Maya, early 
 
 **備註：** 40 秒手持一鏡到底，1080p。
 
+<p align="center"><img src="assets/previews/p13.jpg" width="400" alt="一鏡到底旅行鏡頭（里斯本街市）"></p>
+<p align="center"><sub>示意圖：依本條提示詞的場景生成，並非 HappyWan 的實際輸出。</sub></p>
 <p align="center"><sub>提示詞來自 each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
@@ -969,6 +983,8 @@ One continuous handheld shot, early morning, a narrow street market in Lisbon. 0
 
 **備註：** 10 秒，720p 9:16，原生聲音（首次生成測試）。
 
+<p align="center"><img src="assets/previews/p14.jpg" width="400" alt="爭吵之後的無聲落淚（表演）"></p>
+<p align="center"><sub>示意圖：依本條提示詞的場景生成，並非 HappyWan 的實際輸出。</sub></p>
 <p align="center"><sub>提示詞來自 Flixly Team</sub></p>
 
 ```text
@@ -987,6 +1003,8 @@ In a living room at night, a woman argues with her boyfriend, just wanting to be
 
 **備註：** 10 秒，21:9。
 
+<p align="center"><img src="assets/previews/p15.jpg" width="400" alt="黎明古村（21:9 航拍）"></p>
+<p align="center"><sub>示意圖：依本條提示詞的場景生成，並非 HappyWan 的實際輸出。</sub></p>
 <p align="center"><sub>提示詞來自 happywan.run (third-party guide)</sub></p>
 
 ```text
@@ -1005,6 +1023,8 @@ Early morning in a traditional village. A drone shot glides low over layers of t
 
 **備註：** 15 秒，16:9。
 
+<p align="center"><img src="assets/previews/p16.jpg" width="400" alt="婚禮開場：三個鏡頭，從初遇到婚禮當天"></p>
+<p align="center"><sub>示意圖：依本條提示詞的場景生成，並非 HappyWan 的實際輸出。</sub></p>
 <p align="center"><sub>提示詞來自 happywan.run (third-party guide)</sub></p>
 
 ```text
