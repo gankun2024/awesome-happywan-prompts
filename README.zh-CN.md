@@ -2714,6 +2714,8 @@ No visible clothing transformations while the doors are open. No changes to the 
 
 **备注：** 20 秒，1080p，时间节拍 + 声音行。
 
+<p align="center"><img src="assets/previews/p40.jpg" width="400" alt="产品主视觉短片（哑光黑咖啡磨豆机）"></p>
+<p align="center"><sub>示意图：根据本条提示词的场景生成，并非 HappyWan 的实际输出。</sub></p>
 <p align="center"><sub>提示词来自 each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
@@ -2732,6 +2734,8 @@ Premium product film, dark studio, soft top light. A matte black ceramic coffee 
 
 **备注：** 15 秒。只描述动作，不描述画面。
 
+<p align="center"><img src="assets/previews/p41.jpg" width="400" alt="从产品静物到生活场景（倒入镜头）"></p>
+<p align="center"><sub>示意图：根据本条提示词的场景生成，并非 HappyWan 的实际输出。</sub></p>
 <p align="center"><sub>提示词来自 each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
@@ -2750,6 +2754,8 @@ Start on the product exactly as shown. 0-5s: hold still, then the background dis
 
 **备注：** 8 秒，1:1。
 
+<p align="center"><img src="assets/previews/p42.jpg" width="400" alt="产品页视频（运动鞋，1:1）"></p>
+<p align="center"><sub>示意图：根据本条提示词的场景生成，并非 HappyWan 的实际输出。</sub></p>
 <p align="center"><sub>提示词来自 happywan.run (third-party guide)</sub></p>
 
 ```text
@@ -2768,6 +2774,8 @@ Keep the shape, color, and proportions of the sneaker in @image1 exactly. A whit
 
 **备注：** 6 秒，3:4。来源提醒：Logo 和名称可能无法准确渲染。
 
+<p align="center"><img src="assets/previews/p43.jpg" width="400" alt="护肤产品镜头（精华滴管，3:4）"></p>
+<p align="center"><sub>示意图：根据本条提示词的场景生成，并非 HappyWan 的实际输出。</sub></p>
 <p align="center"><sub>提示词来自 happywan.run (third-party guide)</sub></p>
 
 ```text

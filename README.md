@@ -2714,6 +2714,8 @@ No visible clothing transformations while the doors are open. No changes to the 
 
 **Notes:** 20s, 1080p, timed beats + sound line.
 
+<p align="center"><img src="assets/previews/p40.jpg" width="400" alt="Product Hero Film (matte black coffee grinder)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
@@ -2732,6 +2734,8 @@ Premium product film, dark studio, soft top light. A matte black ceramic coffee 
 
 **Notes:** 15s. Describes motion only, not the picture.
 
+<p align="center"><img src="assets/previews/p41.jpg" width="400" alt="Packshot to Lifestyle (pour shot)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
@@ -2750,6 +2754,8 @@ Start on the product exactly as shown. 0-5s: hold still, then the background dis
 
 **Notes:** 8s, 1:1.
 
+<p align="center"><img src="assets/previews/p42.jpg" width="400" alt="Product Page Video (sneaker, 1:1)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by happywan.run (third-party guide)</sub></p>
 
 ```text
@@ -2768,6 +2774,8 @@ Keep the shape, color, and proportions of the sneaker in @image1 exactly. A whit
 
 **Notes:** 6s, 3:4. Source notes logos/names may not render accurately.
 
+<p align="center"><img src="assets/previews/p43.jpg" width="400" alt="Skincare Product Shot (serum dropper, 3:4)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by happywan.run (third-party guide)</sub></p>
 
 ```text
