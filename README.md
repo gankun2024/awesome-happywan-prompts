@@ -6,7 +6,7 @@
 
 <h1>Awesome HappyWan Prompts</h1>
 
-<p><b>55 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
+<p><b>56 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
 
 <p><a href="https://github.com/gankun2024/awesome-happywan-prompts"><img src="https://img.shields.io/github/stars/gankun2024/awesome-happywan-prompts?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub stars"></a></p>
 
@@ -33,7 +33,7 @@
 
 ## About
 
-A curated collection of **55 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
+A curated collection of **56 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
 
 Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you want to try it.
 
@@ -62,14 +62,14 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 <td align="center" width="33%"><a href="#cat3"><img src="assets/covers/thumbs/cat3-dance.jpg" width="400" alt="Character, Dance &amp; Music Video"></a><br><a href="#cat3"><b>Character, Dance &amp; Music Video (2)</b></a></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="#cat4"><img src="assets/covers/thumbs/cat4-reference.jpg" width="400" alt="Reference &amp; Remake (character sheets, product, motion, audio)"></a><br><a href="#cat4"><b>Reference &amp; Remake (character sheets, product, motion, audio) (7)</b></a></td>
+<td align="center" width="33%"><a href="#cat4"><img src="assets/covers/thumbs/cat4-reference.jpg" width="400" alt="Reference &amp; Remake (character sheets, product, motion, audio)"></a><br><a href="#cat4"><b>Reference &amp; Remake (character sheets, product, motion, audio) (8)</b></a></td>
 <td align="center" width="33%"><a href="#cat5"><img src="assets/covers/thumbs/cat5-ugc.jpg" width="400" alt="UGC, Ads &amp; Product"></a><br><a href="#cat5"><b>UGC, Ads &amp; Product (8)</b></a></td>
 <td align="center" width="33%"><a href="#cat6"><img src="assets/covers/thumbs/cat6-anime.jpg" width="400" alt="Anime &amp; Stylized"></a><br><a href="#cat6"><b>Anime &amp; Stylized (7)</b></a></td>
 </tr>
 </table>
 
 <details>
-<summary>All 55 prompts</summary>
+<summary>All 56 prompts</summary>
 
 **Cinematic & Multi-shot Storytelling** (19)
 
@@ -113,7 +113,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 - [27. Hip-Hop x R&B Music Video: 20 Shots, 2 Performers, 4 Looks](#p27)
 - [28. Gritty Gym One-Take Dance (photo as character)](#p28)
 
-**Reference & Remake (character sheets, product, motion, audio)** (7)
+**Reference & Remake (character sheets, product, motion, audio)** (8)
 
 - [29. The Quiet Girl vs the Bully (K-drama school cafeteria)](#p29)
 - [30. Frost Warden Knight (character sheet + opening frame)](#p30)
@@ -122,6 +122,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 - [33. Character + Location + Wardrobe (3 image refs)](#p33)
 - [34. Borrow the Motion, Keep the Look (dance transfer)](#p34)
 - [35. A Voice for the Mascot (plush fox)](#p35)
+- [56. Explosive Armor Assembly Sequence (character reference)](#p56)
 
 **UGC, Ads & Product** (8)
 
@@ -152,7 +153,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 
 <br>
 
-## All 55 at a glance
+## All 56 at a glance
 
 Tap any thumbnail to jump to its prompt, or use the small link under it to try that prompt on Cuty AI.
 
@@ -222,7 +223,7 @@ Tap any thumbnail to jump to its prompt, or use the small link under it to try t
 </tr>
 </table>
 
-### Reference & Remake (character sheets, product, motion, audio) (7)
+### Reference & Remake (character sheets, product, motion, audio) (8)
 
 <table>
 <tr>
@@ -235,6 +236,7 @@ Tap any thumbnail to jump to its prompt, or use the small link under it to try t
 <td align="center" width="25%"><a href="#p33"><img src="assets/thumbs/p33.jpg" width="220" alt="Character + Location + Wardrobe (3 image refs)"></a><br><a href="#p33"><sub><b>#33 Character + Location + Wardrobe (3 image refs)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p33">Try on Cuty AI</a></sub></td>
 <td align="center" width="25%"><a href="#p34"><img src="assets/thumbs/p34.jpg" width="220" alt="Borrow the Motion, Keep the Look (dance transfer)"></a><br><a href="#p34"><sub><b>#34 Borrow the Motion, Keep the Look (dance transfer)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p34">Try on Cuty AI</a></sub></td>
 <td align="center" width="25%"><a href="#p35"><img src="assets/thumbs/p35.jpg" width="220" alt="A Voice for the Mascot (plush fox)"></a><br><a href="#p35"><sub><b>#35 A Voice for the Mascot (plush fox)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p35">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p56"><img src="assets/thumbs/p56.jpg" width="220" alt="Explosive Armor Assembly Sequence (character reference)"></a><br><a href="#p56"><sub><b>#56 Explosive Armor Assembly Sequence (character reference)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p56">Try on Cuty AI</a></sub></td>
 </tr>
 </table>
 
@@ -2324,6 +2326,84 @@ The plush fox from Image 1 sits on a desk and talks to camera in the voice from 
 
 ---
 
+<a id="p56"></a>
+
+### 56. Explosive Armor Assembly Sequence (character reference)
+
+**Type:** Reference-to-Video · **Inputs:** @[character ref] = your own character image (the author says it works best with armored characters)
+
+**Notes:** Sample clip: 20s, 16:9. Costume and armor pieces slam onto the character one by one in a minimal 3D space. Replace the @[character ref] placeholder with your own reference.  
+**On X:** ♥ 675 · ↻ 47 · 🔖 484 · 👁 22.5K
+
+<p align="center"><img src="assets/gifs/p56.gif" width="400" alt="Explosive Armor Assembly Sequence (character reference) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@aimikoda</code> on X, 2026-12-12</sub></p>
+
+```text
+Use @[character ref] as the exact and only reference for the character's identity and final appearance. Preserve the face, hairstyle, body proportions, costume, armor, accessories, materials, colors and overall visual style exactly.
+
+Create an explosive cinematic character assembly sequence in a seamless, minimal three-dimensional space.
+
+The character begins wearing only a simple, fitted, opaque base garment. All outer clothing, armor, footwear and accessories are initially absent.
+
+Costume and armor components enter from outside the frame at tremendous velocity, violently colliding with their corresponding body regions and instantly locking into their exact final positions. Every attachment must feel like a powerful physical collision, never a gentle placement or floating magical transformation.
+...
+```
+
+<details>
+<summary>Show full prompt (773 words)</summary>
+
+```text
+Use @[character ref] as the exact and only reference for the character's identity and final appearance. Preserve the face, hairstyle, body proportions, costume, armor, accessories, materials, colors and overall visual style exactly.
+
+Create an explosive cinematic character assembly sequence in a seamless, minimal three-dimensional space.
+
+The character begins wearing only a simple, fitted, opaque base garment. All outer clothing, armor, footwear and accessories are initially absent.
+
+Costume and armor components enter from outside the frame at tremendous velocity, violently colliding with their corresponding body regions and instantly locking into their exact final positions. Every attachment must feel like a powerful physical collision, never a gentle placement or floating magical transformation.
+
+Make IMPACT the central principle of the entire sequence.
+
+Every collision transfers visible kinetic energy into the character's body. A chest component slams into place and drives the torso backward. A shoulder plate strikes and violently rotates the upper body. A forearm component impacts and redirects the entire arm. Leg armor hits with enough force to disrupt the character's stance, forcing an immediate corrective step. Heavy components produce stronger full-body recoil.
+
+The character actively absorbs, redirects and exploits these forces. Each impact becomes the beginning of the next physical movement. Sudden recoils transform into aggressive body turns, explosive steps, sharp gestures, powerful stomps and dramatic changes in posture. The character appears exceptionally powerful, maintaining control despite the tremendous incoming momentum.
+
+Use sharp acceleration, abrupt physical stops, forceful directional changes, exaggerated follow-through and explosive recovery movements. Avoid soft, graceful or overly smooth choreography. Every movement must have weight, intention and aggression.
+
+The camera behaves as if physically affected by the same kinetic forces. Race alongside incoming armor components at extreme speed. Follow their trajectories directly into the collision. At the exact moment of contact, execute a violent impact jolt, abrupt camera roll, instantaneous perspective shift or explosive recoil.
+
+Immediately recover from each impact through aggressive reframing, high-speed counter-orbits, worm's-eye rises, overhead dives, crash zooms, rapid pullbacks and tight corkscrew trajectories. Camera impacts must be brief, directional and precisely synchronized with physical collisions, never continuous random shaking.
+
+Use extreme close-ups of components approaching the body at tremendous speed, followed by violent attachment and immediate full-body reveals that communicate the resulting force. Skim across armor surfaces, whip around rotating limbs and aggressively change elevation as the character absorbs incoming impacts.
+
+Every collision produces a distinct audiovisual impact signature: single-frame impact accents, directional shockwaves, compressed air bursts, material-appropriate sparks, sharp motion smears, secondary vibration, metallic resonance and deep percussive sound effects.
+
+Hard armor components slam together with thunderous mechanical impacts. Flexible costume sections strike, violently unfurl, wrap around the body and snap tight. Straps whip into position. Buckles close with explosive precision. Fabric and hair react to every sudden acceleration and collision.
+
+Progressively escalate from individual heavy impacts to rapid combinations of simultaneous attachments. Components arrive from opposing directions, striking different body regions in rapid succession. The character is driven through a continuous chain of forceful rotations, recoils, recoveries and powerful poses.
+
+Never allow the character to stand passively while components attach. The entire assembly must feel like a physical struggle against tremendous kinetic forces that the character gradually transforms into absolute control.
+
+Every attached component remains securely integrated into the final costume. Preserve exact design, placement, proportions and materials. Impacts never injure the character or damage the costume.
+
+Build toward a relentless final barrage. The remaining components converge at extreme velocity from multiple directions, producing a rapid chain of increasingly powerful collisions. The character absorbs the accumulated momentum through an explosive full-body rotation.
+
+The final major armor component strikes with the strongest impact of the entire sequence. The character forcefully plants their feet, releasing a massive directional shockwave as the camera violently recoils, dives toward ground level and accelerates into a dramatic low-angle counter-orbit.
+
+If the reference includes a weapon, it arrives at extreme velocity. The character catches it with a powerful physical recoil that transitions directly into the final pose.
+
+Finish with an overwhelming power pose. Strong grounded stance, commanding silhouette, intense expression and direct eye contact. The camera slams into its final hero composition with a sharp, decisive stop. Residual vibration, drifting particles and settling fabric communicate the tremendous energy of the completed transformation.
+
+One continuous, uninterrupted 45-second shot. Explosive physical choreography, aggressive impact-driven camera movement, extreme kinetic energy, heavy collision dynamics, precise audiovisual synchronization and relentless escalation.
+
+No cuts, no slow motion, no gentle attachments, no floating assembly, no passive mannequin behavior, no magical materialization, no teleportation, no continuous random camera shake, no costume damage, no injuries, no duplicated components, no broken anatomy, no redesign, no text, no logos and no background music.
+```
+
+</details>
+
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p56"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
 <br>
 
 <a id="cat5"></a>
@@ -3025,7 +3105,7 @@ All prompts and preview videos belong to their original creators and are shared 
 
 **Guides and sources:** fal (official model guide), Runway (official HappyWan prompt pack), each::labs (Eftal Yurtseven), Flixly Team, happywan.run (third-party guide)
 
-**X creators:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`
+**X creators:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`, `@aimikoda`
 
 **Machine-readable index:** [sources.csv](sources.csv)
 

@@ -6,7 +6,7 @@
 
 <h1>Awesome HappyWan Prompts</h1>
 
-<p><b>55 条可直接复制的 HappyWan 提示词：文生视频、参考生视频、多镜头叙事。</b></p>
+<p><b>56 条可直接复制的 HappyWan 提示词：文生视频、参考生视频、多镜头叙事。</b></p>
 
 <p><a href="https://github.com/gankun2024/awesome-happywan-prompts"><img src="https://img.shields.io/github/stars/gankun2024/awesome-happywan-prompts?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub stars"></a></p>
 
@@ -33,7 +33,7 @@
 
 ## 简介
 
-这是一份精选的 **HappyWan 提示词合集**，共 55 条，覆盖 **AI 视频提示词**的主要玩法：**文生视频（text-to-video）**、**参考生视频（reference-to-video）**、图生视频和**多镜头（multi-shot）**叙事。提示词来自创作者的帖子和提示词指南，收集于 HappyWan 上线后的头几天（2026-12-05 至 12-12），每条都对照原文核对并署名。很多条目附有创作者视频的循环预览。
+这是一份精选的 **HappyWan 提示词合集**，共 56 条，覆盖 **AI 视频提示词**的主要玩法：**文生视频（text-to-video）**、**参考生视频（reference-to-video）**、图生视频和**多镜头（multi-shot）**叙事。提示词来自创作者的帖子和提示词指南，收集于 HappyWan 上线后的头几天（2026-12-05 至 12-12），每条都对照原文核对并署名。很多条目附有创作者视频的循环预览。
 
 觉得有用的话，点个 Star 收藏，需要时随时回来复制。想直接动手，就用下面的按钮在 Cuty AI 上跑。
 
@@ -62,14 +62,14 @@
 <td align="center" width="33%"><a href="#cat3"><img src="assets/covers/thumbs/cat3-dance.jpg" width="400" alt="角色、舞蹈与音乐 MV"></a><br><a href="#cat3"><b>角色、舞蹈与音乐 MV (2)</b></a></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="#cat4"><img src="assets/covers/thumbs/cat4-reference.jpg" width="400" alt="参考与复刻（角色设定图、产品、动作、音频）"></a><br><a href="#cat4"><b>参考与复刻（角色设定图、产品、动作、音频） (7)</b></a></td>
+<td align="center" width="33%"><a href="#cat4"><img src="assets/covers/thumbs/cat4-reference.jpg" width="400" alt="参考与复刻（角色设定图、产品、动作、音频）"></a><br><a href="#cat4"><b>参考与复刻（角色设定图、产品、动作、音频） (8)</b></a></td>
 <td align="center" width="33%"><a href="#cat5"><img src="assets/covers/thumbs/cat5-ugc.jpg" width="400" alt="UGC、广告与产品"></a><br><a href="#cat5"><b>UGC、广告与产品 (8)</b></a></td>
 <td align="center" width="33%"><a href="#cat6"><img src="assets/covers/thumbs/cat6-anime.jpg" width="400" alt="动漫与风格化"></a><br><a href="#cat6"><b>动漫与风格化 (7)</b></a></td>
 </tr>
 </table>
 
 <details>
-<summary>全部 55 条提示词</summary>
+<summary>全部 56 条提示词</summary>
 
 **电影感与多镜头叙事** (19)
 
@@ -113,7 +113,7 @@
 - [27. Hip-Hop x R&B 音乐 MV：20 个镜头、2 位表演者、4 套造型](#p27)
 - [28. 粗粝健身房一镜到底舞蹈（照片作为角色）](#p28)
 
-**参考与复刻（角色设定图、产品、动作、音频）** (7)
+**参考与复刻（角色设定图、产品、动作、音频）** (8)
 
 - [29. 安静女孩 vs 霸凌者（韩剧学校食堂）](#p29)
 - [30. 霜之守卫骑士（角色设定图 + 开场画面）](#p30)
@@ -122,6 +122,7 @@
 - [33. 角色 + 场景 + 服装（3 张图片参考）](#p33)
 - [34. 借动作不借外观（舞蹈迁移）](#p34)
 - [35. 给吉祥物配声音（毛绒狐狸）](#p35)
+- [56. 爆裂的盔甲装配序列（角色参考图）](#p56)
 
 **UGC、广告与产品** (8)
 
@@ -152,7 +153,7 @@
 
 <br>
 
-## 55 条一览
+## 56 条一览
 
 点击缩略图跳转到对应提示词，也可以点下方小链接直接在 Cuty AI 上试这条提示词。
 
@@ -222,7 +223,7 @@
 </tr>
 </table>
 
-### 参考与复刻（角色设定图、产品、动作、音频） (7)
+### 参考与复刻（角色设定图、产品、动作、音频） (8)
 
 <table>
 <tr>
@@ -235,6 +236,7 @@
 <td align="center" width="25%"><a href="#p33"><img src="assets/thumbs/p33.jpg" width="220" alt="角色 + 场景 + 服装（3 张图片参考）"></a><br><a href="#p33"><sub><b>#33 角色 + 场景 + 服装（3 张图片参考）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p33&utm_term=zh-CN">在 Cuty AI 上试</a></sub></td>
 <td align="center" width="25%"><a href="#p34"><img src="assets/thumbs/p34.jpg" width="220" alt="借动作不借外观（舞蹈迁移）"></a><br><a href="#p34"><sub><b>#34 借动作不借外观（舞蹈迁移）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p34&utm_term=zh-CN">在 Cuty AI 上试</a></sub></td>
 <td align="center" width="25%"><a href="#p35"><img src="assets/thumbs/p35.jpg" width="220" alt="给吉祥物配声音（毛绒狐狸）"></a><br><a href="#p35"><sub><b>#35 给吉祥物配声音（毛绒狐狸）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p35&utm_term=zh-CN">在 Cuty AI 上试</a></sub></td>
+<td align="center" width="25%"><a href="#p56"><img src="assets/thumbs/p56.jpg" width="220" alt="爆裂的盔甲装配序列（角色参考图）"></a><br><a href="#p56"><sub><b>#56 爆裂的盔甲装配序列（角色参考图）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p56&utm_term=zh-CN">在 Cuty AI 上试</a></sub></td>
 </tr>
 </table>
 
@@ -2324,6 +2326,84 @@ The plush fox from Image 1 sits on a desk and talks to camera in the voice from 
 
 ---
 
+<a id="p56"></a>
+
+### 56. 爆裂的盔甲装配序列（角色参考图）
+
+**类型：** 参考生视频 · **输入：** @[character ref] = 你自己的角色图（作者说最适合穿盔甲的角色）
+
+**备注：** 示例片段：20 秒，16:9。服装和盔甲部件在极简 3D 空间里一件件砸到角色身上。把 @[character ref] 占位符换成你自己的参考图。  
+**X 数据：** ♥ 675 · ↻ 47 · 🔖 484 · 👁 22.5K
+
+<p align="center"><img src="assets/gifs/p56.gif" width="400" alt="爆裂的盔甲装配序列（角色参考图）"></p>
+<p align="center"><sub>视频与提示词来自 X 上的 <code>@aimikoda</code>，2026-12-12</sub></p>
+
+```text
+Use @[character ref] as the exact and only reference for the character's identity and final appearance. Preserve the face, hairstyle, body proportions, costume, armor, accessories, materials, colors and overall visual style exactly.
+
+Create an explosive cinematic character assembly sequence in a seamless, minimal three-dimensional space.
+
+The character begins wearing only a simple, fitted, opaque base garment. All outer clothing, armor, footwear and accessories are initially absent.
+
+Costume and armor components enter from outside the frame at tremendous velocity, violently colliding with their corresponding body regions and instantly locking into their exact final positions. Every attachment must feel like a powerful physical collision, never a gentle placement or floating magical transformation.
+...
+```
+
+<details>
+<summary>展开完整提示词（773 词）</summary>
+
+```text
+Use @[character ref] as the exact and only reference for the character's identity and final appearance. Preserve the face, hairstyle, body proportions, costume, armor, accessories, materials, colors and overall visual style exactly.
+
+Create an explosive cinematic character assembly sequence in a seamless, minimal three-dimensional space.
+
+The character begins wearing only a simple, fitted, opaque base garment. All outer clothing, armor, footwear and accessories are initially absent.
+
+Costume and armor components enter from outside the frame at tremendous velocity, violently colliding with their corresponding body regions and instantly locking into their exact final positions. Every attachment must feel like a powerful physical collision, never a gentle placement or floating magical transformation.
+
+Make IMPACT the central principle of the entire sequence.
+
+Every collision transfers visible kinetic energy into the character's body. A chest component slams into place and drives the torso backward. A shoulder plate strikes and violently rotates the upper body. A forearm component impacts and redirects the entire arm. Leg armor hits with enough force to disrupt the character's stance, forcing an immediate corrective step. Heavy components produce stronger full-body recoil.
+
+The character actively absorbs, redirects and exploits these forces. Each impact becomes the beginning of the next physical movement. Sudden recoils transform into aggressive body turns, explosive steps, sharp gestures, powerful stomps and dramatic changes in posture. The character appears exceptionally powerful, maintaining control despite the tremendous incoming momentum.
+
+Use sharp acceleration, abrupt physical stops, forceful directional changes, exaggerated follow-through and explosive recovery movements. Avoid soft, graceful or overly smooth choreography. Every movement must have weight, intention and aggression.
+
+The camera behaves as if physically affected by the same kinetic forces. Race alongside incoming armor components at extreme speed. Follow their trajectories directly into the collision. At the exact moment of contact, execute a violent impact jolt, abrupt camera roll, instantaneous perspective shift or explosive recoil.
+
+Immediately recover from each impact through aggressive reframing, high-speed counter-orbits, worm's-eye rises, overhead dives, crash zooms, rapid pullbacks and tight corkscrew trajectories. Camera impacts must be brief, directional and precisely synchronized with physical collisions, never continuous random shaking.
+
+Use extreme close-ups of components approaching the body at tremendous speed, followed by violent attachment and immediate full-body reveals that communicate the resulting force. Skim across armor surfaces, whip around rotating limbs and aggressively change elevation as the character absorbs incoming impacts.
+
+Every collision produces a distinct audiovisual impact signature: single-frame impact accents, directional shockwaves, compressed air bursts, material-appropriate sparks, sharp motion smears, secondary vibration, metallic resonance and deep percussive sound effects.
+
+Hard armor components slam together with thunderous mechanical impacts. Flexible costume sections strike, violently unfurl, wrap around the body and snap tight. Straps whip into position. Buckles close with explosive precision. Fabric and hair react to every sudden acceleration and collision.
+
+Progressively escalate from individual heavy impacts to rapid combinations of simultaneous attachments. Components arrive from opposing directions, striking different body regions in rapid succession. The character is driven through a continuous chain of forceful rotations, recoils, recoveries and powerful poses.
+
+Never allow the character to stand passively while components attach. The entire assembly must feel like a physical struggle against tremendous kinetic forces that the character gradually transforms into absolute control.
+
+Every attached component remains securely integrated into the final costume. Preserve exact design, placement, proportions and materials. Impacts never injure the character or damage the costume.
+
+Build toward a relentless final barrage. The remaining components converge at extreme velocity from multiple directions, producing a rapid chain of increasingly powerful collisions. The character absorbs the accumulated momentum through an explosive full-body rotation.
+
+The final major armor component strikes with the strongest impact of the entire sequence. The character forcefully plants their feet, releasing a massive directional shockwave as the camera violently recoils, dives toward ground level and accelerates into a dramatic low-angle counter-orbit.
+
+If the reference includes a weapon, it arrives at extreme velocity. The character catches it with a powerful physical recoil that transitions directly into the final pose.
+
+Finish with an overwhelming power pose. Strong grounded stance, commanding silhouette, intense expression and direct eye contact. The camera slams into its final hero composition with a sharp, decisive stop. Residual vibration, drifting particles and settling fabric communicate the tremendous energy of the completed transformation.
+
+One continuous, uninterrupted 45-second shot. Explosive physical choreography, aggressive impact-driven camera movement, extreme kinetic energy, heavy collision dynamics, precise audiovisual synchronization and relentless escalation.
+
+No cuts, no slow motion, no gentle attachments, no floating assembly, no passive mannequin behavior, no magical materialization, no teleportation, no continuous random camera shake, no costume damage, no injuries, no duplicated components, no broken anatomy, no redesign, no text, no logos and no background music.
+```
+
+</details>
+
+<p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p56&utm_term=zh-CN"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上试这条提示词"></a></p>
+
+---
+
 <br>
 
 <a id="cat5"></a>
@@ -3025,7 +3105,7 @@ A heartwarming hand-drawn animated short film in which a girl helps a drenched l
 
 **指南与来源:** fal (official model guide), Runway (official HappyWan prompt pack), each::labs (Eftal Yurtseven), Flixly Team, happywan.run (third-party guide)
 
-**X 创作者:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`
+**X 创作者:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`, `@aimikoda`
 
 **机器可读索引:** [sources.csv](sources.csv)
 
