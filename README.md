@@ -6,7 +6,7 @@
 
 <h1>Awesome HappyWan Prompts</h1>
 
-<p><b>59 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
+<p><b>60 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
 
 <p><a href="https://github.com/gankun2024/awesome-happywan-prompts"><img src="https://img.shields.io/github/stars/gankun2024/awesome-happywan-prompts?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub stars"></a></p>
 
@@ -33,7 +33,7 @@
 
 ## About
 
-A curated collection of **59 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
+A curated collection of **60 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
 
 Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you want to try it.
 
@@ -64,12 +64,12 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 <tr>
 <td align="center" width="33%"><a href="#cat4"><img src="assets/covers/thumbs/cat4-reference.jpg" width="400" alt="Reference &amp; Remake (character sheets, product, motion, audio)"></a><br><a href="#cat4"><b>Reference &amp; Remake (character sheets, product, motion, audio) (8)</b></a></td>
 <td align="center" width="33%"><a href="#cat5"><img src="assets/covers/thumbs/cat5-ugc.jpg" width="400" alt="UGC, Ads &amp; Product"></a><br><a href="#cat5"><b>UGC, Ads &amp; Product (10)</b></a></td>
-<td align="center" width="33%"><a href="#cat6"><img src="assets/covers/thumbs/cat6-anime.jpg" width="400" alt="Anime &amp; Stylized"></a><br><a href="#cat6"><b>Anime &amp; Stylized (8)</b></a></td>
+<td align="center" width="33%"><a href="#cat6"><img src="assets/covers/thumbs/cat6-anime.jpg" width="400" alt="Anime &amp; Stylized"></a><br><a href="#cat6"><b>Anime &amp; Stylized (9)</b></a></td>
 </tr>
 </table>
 
 <details>
-<summary>All 59 prompts</summary>
+<summary>All 60 prompts</summary>
 
 **Cinematic & Multi-shot Storytelling** (19)
 
@@ -137,7 +137,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 - [57. Beach UGC: Sunscreen Stick Explainer (15s, vertical)](#p57)
 - [58. Christmas Bakery Commercial (45s, 5 shots)](#p58)
 
-**Anime & Stylized** (8)
+**Anime & Stylized** (9)
 
 - [44. AAA Fantasy Game Cinematic Trailer](#p44)
 - [45. LAST PETAL: Sumi-e Ink Anime Action Short](#p45)
@@ -147,6 +147,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 - [49. Wool-Felt Fox (style first)](#p49)
 - [50. Hand-drawn Short: The Girl and the Orange Cat](#p50)
 - [59. Saved Every Coin: 1950s Hand-Drawn Feature Animation (45s)](#p59)
+- [60. 80s Anime Mech Duel: White Vane Knight vs Corrupted Bull Knight (11 shots, 23s)](#p60)
 
 - [Tips from the sources](#tips)
 - [Credits](#credits)
@@ -156,7 +157,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 
 <br>
 
-## All 59 at a glance
+## All 60 at a glance
 
 Tap any thumbnail to jump to its prompt, or use the small link under it to try that prompt on Cuty AI.
 
@@ -264,7 +265,7 @@ Tap any thumbnail to jump to its prompt, or use the small link under it to try t
 </tr>
 </table>
 
-### Anime & Stylized (8)
+### Anime & Stylized (9)
 
 <table>
 <tr>
@@ -278,6 +279,9 @@ Tap any thumbnail to jump to its prompt, or use the small link under it to try t
 <td align="center" width="25%"><a href="#p49"><img src="assets/thumbs/p49.jpg" width="220" alt="Wool-Felt Fox (style first)"></a><br><a href="#p49"><sub><b>#49 Wool-Felt Fox (style first)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p49">Try on Cuty AI</a></sub></td>
 <td align="center" width="25%"><a href="#p50"><img src="assets/thumbs/p50.jpg" width="220" alt="Hand-drawn Short: The Girl and the Orange Cat"></a><br><a href="#p50"><sub><b>#50 Hand-drawn Short: The Girl and the Orange Cat</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p50">Try on Cuty AI</a></sub></td>
 <td align="center" width="25%"><a href="#p59"><img src="assets/thumbs/p59.jpg" width="220" alt="Saved Every Coin: 1950s Hand-Drawn Feature Animation (45s)"></a><br><a href="#p59"><sub><b>#59 Saved Every Coin: 1950s Hand-Drawn Feature Animation (45s)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p59">Try on Cuty AI</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p60"><img src="assets/thumbs/p60.jpg" width="220" alt="80s Anime Mech Duel: White Vane Knight vs Corrupted Bull Knight (11 shots, 23s)"></a><br><a href="#p60"><sub><b>#60 80s Anime Mech Duel: White Vane Knight vs Corrupted Bull Knight (11 shots, 23s)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p60">Try on Cuty AI</a></sub></td>
 </tr>
 </table>
 
@@ -3315,6 +3319,139 @@ Restrictions:
 
 ---
 
+<a id="p60"></a>
+
+### 60. 80s Anime Mech Duel: White Vane Knight vs Corrupted Bull Knight (11 shots, 23s)
+
+**Type:** Reference-to-Video · **Inputs:** Images 1-6 = hero mech, his sword, boss mech, boss cleaver, pilot, plaza
+
+**Notes:** 23s, 11 hard-cut shots in a late-1980s hand-drawn cel look. Six image references lock the mechs, weapons, pilot and plaza.  
+**On X:** ♥ 11 · ↻ 1 · 🔖 3 · 👁 380
+
+<p align="center"><img src="assets/gifs/p60.gif" width="400" alt="80s Anime Mech Duel: White Vane Knight vs Corrupted Bull Knight (11 shots, 23s) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@Haydar_web3</code> on X, 2026-12-12</sub></p>
+
+```text
+MULTI-SHOT SEQUENCE: 11 shots, 23 s, hard cuts.
+
+REFERENCES (identity lock, each mech is one complete figure, head and body together):
+
+Image 1 is the hero mobile suit "White Vane Knight": 18 m, tall, long-legged, narrow waist, broad shoulders. Angular helmet with a riveted center ridge, a narrow turquoise visor, two short swept-back blade antennae, a collar of long flat white armor vanes fanned over the shoulders and upper back, a torn navy cape from the LEFT shoulder only, one small bronze lion emblem on the right shoulder shield. Five-fingered hands. Looks exactly like the image.
+
+Image 2 is his sword: a slim beam longsword with a very narrow straight blade, two thin dark gunmetal rails with a fine turquoise energy line between them, a short angular crossguard that snaps open when ignited and folds shut when off. The film has exactly 1 hero sword, and it stays in his hand. Looks exactly like the image.
+...
+```
+
+<details>
+<summary>Show full prompt (2,268 words)</summary>
+
+```text
+MULTI-SHOT SEQUENCE: 11 shots, 23 s, hard cuts.
+
+REFERENCES (identity lock, each mech is one complete figure, head and body together):
+
+Image 1 is the hero mobile suit "White Vane Knight": 18 m, tall, long-legged, narrow waist, broad shoulders. Angular helmet with a riveted center ridge, a narrow turquoise visor, two short swept-back blade antennae, a collar of long flat white armor vanes fanned over the shoulders and upper back, a torn navy cape from the LEFT shoulder only, one small bronze lion emblem on the right shoulder shield. Five-fingered hands. Looks exactly like the image.
+
+Image 2 is his sword: a slim beam longsword with a very narrow straight blade, two thin dark gunmetal rails with a fine turquoise energy line between them, a short angular crossguard that snaps open when ignited and folds shut when off. The film has exactly 1 hero sword, and it stays in his hand. Looks exactly like the image.
+
+Image 3 is the boss "Corrupted Bull Knight": 20 m, same tall knight frame as the hero but twisted. Skull-like faceplate with a long armored jaw, one horizontal red-orange visor slit, two large curved black horns tipped with red-hot blade edges, an oversized bull-shoulder hump with a spiked ridge on the RIGHT, a stripped exposed left shoulder with cables and pistons, a torn black cape from the right shoulder only, hooved feet with reverse-bent ankles, a welded and chained chest hatch, cracked scorched black armor with dull red-orange glowing seams. Five clawed fingers. Looks exactly like the image.
+
+Image 4 is the boss's cleaver: a huge, thick, single-edged slab blade with a ragged jagged edge, a squared chipped tip, a row of spikes along the back, a horned crossguard, a chain-wrapped grip. The film has exactly 1 cleaver, and it stays in his hand. Looks exactly like the image.
+
+Image 5 is the 16-year-old pilot: messy black wavy hair, thick straight eyebrows, large dark eyes, thin gold rectangular glasses that are slightly too big for him. He appears only as eye-strip close-ups, always the same face.
+
+Image 6 is the plaza: a large circular plaza where four avenues meet, a dry fountain with a broken statue base, neon-covered towers around it, one cracked leaning skyscraper, a huge full moon directly above, wet ring-patterned paving.
+Only these two mechs appear in the whole film. No other units, no civilians, no crowds, no vehicles in motion. Abandoned cars sit with headlights on.
+
+STYLE: Late-1980s Japanese dark urban mecha action, hand-drawn cel animation. 4:3 frame. 12 fps hand-drawn feel, with only two or three key drawings per action and held frames between them, so motion is choppy. 35 mm film grain. Sharp pure black ink lines of varying weight, knife-cut solid black shadows, hard-edged highlights, flat cel color with no gradients. Mech armor is drawn as hard-edged panels with ink panel lines. Hair and cloth are drawn as sharp clumped shapes with one hard highlight. Every hand always has five fingers. Constant fine rain. Each mech keeps the same face, silhouette and proportions in every shot.
+COLOR RULE 60/30/10: 60% is pure black ink masses and silhouettes. 30% is deep sapphire blue fog and sky, or a flood of red-orange glow. 10% is pure white rim light, the moon, sparks, and the hero's turquoise line. In wide shots with a real background, the city's windows and signs glow as dim, flat, small violet, amber, magenta and cyan shapes, never brighter than the moon and never readable as text. Flat-color shots have no neon at all. Every mech surface appears only as black, deep blue or red-orange; the hero's white vanes are the one exception.
+SILHOUETTE RULE: In any shot whose background is not a flat color, the mechs are either pure black silhouettes with no frontal light, outlined only by a thin rim light from behind (deep blue or white), or the whole frame is flooded with red-orange and only red-orange and black exist. Each shot's "Color" line lists the only colors it may use.
+SIGNATURE LIGHTS: the hero's vanes are always pure white. His sword's light is always one perfectly straight, thin turquoise line. The boss's light is always red-orange, as glowing seams and a ragged glowing cleaver edge. Turquoise and red-orange never share a surface.
+HIT RULE: The hero's cut passes through the target and the target freezes, standing, until the sword's crossguard folds shut with a "click". Only then does the whole body fall, a complete black silhouette. The boss's cleaver leaves a ragged red-orange trail with white sparks. Rain turns to white steam near the cleaver. No text anywhere in the picture, no subtitles.
+
+SHOT 1 (0.0-2.2 s | extreme low ground-level angle, tilted 15 degrees): In 
+
+Image 6
+
+ the plaza, the boss's hooved foot 
+
+Image 3
+
+ slams into the wet paving at the left and sends up a sheet of water; his red-orange seams flare once. The tip of the cleaver 
+
+Image 4
+
+ drags across the bottom of the frame from left to right, throwing a line of white sparks. Dim flat neon glows far behind. Color: black, deep blue, red-orange seams, white sparks, moon white. Hard cut.
+
+SHOT 2 (2.2-4.2 s | low-angle medium wide, hero on the right third, blurred black boss shoulder in the left foreground): The hero 
+
+Image 1
+
+ stands in the plaza as a black silhouette, the white vanes rim-lit by the moon, the cape moving in the wind, the sword 
+
+Image 2
+
+ hanging low at his side with its thin turquoise line lit. His visor is a small turquoise slit. He doesn't move. Color: black, deep blue, white vanes and moon, turquoise line and visor, dim flat neon in the distance. Hard cut.
+
+SHOT 3 (4.2-5.4 s | upper-third narrow strip, double-eye close-up, black above and below): The pilot 
+
+Image 5
+
+ , gold glasses pushed up into his hair, eyes wide, eyebrows lifted at the inner ends, the cockpit light turquoise on his face, two small red-orange dots reflected in his pupils. Color: single turquoise tone, black bars, red-orange dots in the pupils. Hard cut.
+
+SHOT 4 (5.4-7.2 s | pure side view, flat deep blue background, fixed camera): All black silhouettes. The boss from the left and the hero from the right both launch toward each other across the open frame, cleaver drawn back, sword held forward, the cape of each trailing behind. Color: flat deep blue background, black silhouettes, white vanes, turquoise line, red-orange cleaver edge. Hard cut.
+
+SHOT 5 (7.2-9.0 s | close-up on the weapons, black background): The thick ragged cleaver edge 
+
+Image 4
+
+ comes down onto the thin turquoise line 
+
+Image 2
+
+ . The turquoise line does not bend, and a chunk of the cleaver's edge snaps off and spins away. The frame freezes for 0.3 s, white sparks hanging in the air. Color: black background, turquoise line, red-orange edge, white sparks. Hard cut.
+
+SHOT 6 (9.0-11.2 s | low-angle medium, tilted 18 degrees, hero on the right third): The whole frame floods with red-orange. The hero is thrown back, slides on the wet paving and drops to one knee, the turquoise line of his sword sputters and goes out. Behind him on the left, the boss's black silhouette raises the cleaver high against the moon. Color: only red-orange and black, with the white vanes and moon white. Hard cut.
+
+SHOT 7 (11.2-12.8 s | lower-third narrow strip, double-eye close-up, black above and below): The pilot 
+
+Image 5
+
+ breathes hard, tears at the corner of his eye, a red-orange glare in his pupils. At 12.0 s he lowers the gold glasses over his eyes with one hand. At 12.1 s he says in Japanese, in a quiet young voice: «父さん…借りるよ。» Color: single turquoise tone, gold glasses, red-orange glare in the lenses. Hard cut.
+
+SHOT 8 (12.8-15.0 s | extreme close-up on the crossguard, 80% pure black): All the neon signs, holograms and windows in the city go dark in the same frame, and only the moon and the boss's red-orange seams remain. The hero's hand grips the hilt. The crossguard of 
+
+Image 2
+
+ snaps open with a "click", and a single perfectly straight, thin turquoise line ignites along the whole blade. Color: black, one turquoise line, a rim of deep blue, a red-orange glow at the very edge. Hard cut.
+
+SHOT 9 (15.0-18.4 s | pure side view, flat pure white background, fixed camera): The boss at the left raises the cleaver over his head, and the hero at the right stands low with the sword. At 15.6 s the hero's silhouette disappears. In the next drawing he stands at the far left with his back turned, leaving a translucent deep-blue afterimage where he was. One perfectly straight turquoise line runs through the cleaver blade and the boss's whole body at once. The frame freezes for 0.3 s, the boss still standing. At 17.4 s the crossguard folds shut with a "click" and the turquoise line vanishes. Color: flat white background, black silhouettes, afterimage deep blue, turquoise line. Hard cut.
+
+SHOT 10 (18.4-20.6 s | low-angle wide, tilted 12 degrees, boss in the left two-thirds): The top third of the cleaver slides off and drops. Then the whole boss silhouette falls to the left onto the plaza, throwing up a wall of white water, and the frame shakes. His red-orange seams go out one by one. Color: black, deep blue, red-orange seams fading to black, white water, moon. Hard cut.
+
+SHOT 11 (20.6-23.0 s | close-up on the visor): The hero stands in the rain, the turquoise visor slit lit, rain streaming down the white vanes. Behind him, the city's dim flat neon slowly comes back on, window by window. The last frame is the visor and the moon in a puddle. Color: black, deep blue, white vanes, turquoise visor, dim flat neon.
+
+SOUND: No background music anywhere in the film, no score, no synth, no drums, only sound effects and the one voice line. Constant fine rain from the first frame. The boss's heavy hooved footfalls like thunder, each step shaking the ground, and the cleaver scraping across wet paving with a long metal rasp and a crackle of sparks; water splashing; the hero's cape snapping in the wind; the clash is a sharp metal screech followed by a short ringing silence, and the snapped-off chunk of the cleaver spinning away and clinking on the ground. At 11.2 s the sound thins to rain only, a low servo whine from the hero's sword as it sputters out; at 12.1 s the pilot's quiet Japanese line, then only rain and the faint hum of his cockpit; at 12.8 s all the neon signs die with a series of electrical pops and the city hum drops out, leaving only rain; the crossguard snaps open with a sharp "click" and the ignition is a low rising hum, then a thin steady hum along the blade; the vanish is a sudden air-cutting whoosh; at 17.4 s the crossguard folds shut with a "click" and the hum cuts out; the top of the cleaver sliding off and hitting the ground with a heavy clang; the boss's crash like a collapsing building and a roar of water, his seams going out with faint hisses. At the end only rain, and the city's neon flickering back on with soft electrical buzzes. The only voice in the film is the Japanese line at 12.1 s, delivered like a Japanese anime voice actor, with no subtitles.
+
+NEGATIVE (never do any of these):
+- Style: no 3D rendering, CGI, photorealism, live-action look, painterly or watercolor texture, soft gradients, glossy plastic shading, bloom or lens flare, motion blur, smooth interpolated 60 fps motion, modern digital anime look, or chibi or cute proportions.
+- Characters: no extra mechs, no third unit, no hounds, no crowds, no civilians, no pilots visible outside the eye-strip shots, no second sword or second cleaver, no sword or cleaver changing shape, size or color between shots, no weapon dropped, swapped or duplicated.
+- Design drift: the hero never loses his white vanes or his single left-shoulder cape; the boss never gets white or blue parts, a right-side cape change, or a visible face or pilot behind the welded hatch. No animal faces, fur, muscles or leather on either mech. No existing Gundam, Evangelion or other franchise design.
+- Color: turquoise never appears on the boss or his weapon; red-orange never appears on the hero or his sword. No pink, green or purple on the mechs. No neon in flat-color shots. No city light brighter than the moon. No color outside each shot's "Color" line.
+- Light: no frontal light on silhouettes, no glow or light bloom around the turquoise line, no curved or wavy turquoise line (it is always perfectly straight), no multiple slash lines.
+- Anatomy: no extra or missing fingers, no melted or merged limbs, no head and body mismatch, no mechs fused into one another during the clash.
+- Story: the boss never speaks or shows a face; the hero's sword never lights before shot 2 or after the click in shot 9, except in shot 11 where only the visor glows; the boss does not fall before the click.
+- Text: no subtitles, captions, logos, watermarks, signs with readable letters or kanji, or any writing anywhere in the picture.
+- Sound: no background music, no score, no synth, no drums, no crowd or traffic noise, no narrator, no voice except the single Japanese line at 12.1 s.
+- Camera: no shaky handheld look, no zooms or pans during hard cuts, no dissolves, fades or wipes. Every transition is a hard cut.
+```
+
+</details>
+
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p60"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
 <a id="tips"></a>
 
 ## Tips from the sources
@@ -3332,7 +3469,7 @@ All prompts and preview videos belong to their original creators and are shared 
 
 **Guides and sources:** fal (official model guide), Runway (official HappyWan prompt pack), each::labs (Eftal Yurtseven), Flixly Team, happywan.run (third-party guide)
 
-**X creators:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`, `@aimikoda`, `@VibloAI`, `@iam_chonchol`, `@Diplomeme`
+**X creators:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`, `@aimikoda`, `@VibloAI`, `@iam_chonchol`, `@Diplomeme`, `@Haydar_web3`
 
 **Machine-readable index:** [sources.csv](sources.csv)
 
