@@ -6,7 +6,7 @@
 
 <h1>Awesome HappyWan Prompts</h1>
 
-<p><b>57 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
+<p><b>58 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
 
 <p><a href="https://github.com/gankun2024/awesome-happywan-prompts"><img src="https://img.shields.io/github/stars/gankun2024/awesome-happywan-prompts?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub stars"></a></p>
 
@@ -33,7 +33,7 @@
 
 ## About
 
-A curated collection of **57 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
+A curated collection of **58 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
 
 Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you want to try it.
 
@@ -63,13 +63,13 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 </tr>
 <tr>
 <td align="center" width="33%"><a href="#cat4"><img src="assets/covers/thumbs/cat4-reference.jpg" width="400" alt="Reference &amp; Remake (character sheets, product, motion, audio)"></a><br><a href="#cat4"><b>Reference &amp; Remake (character sheets, product, motion, audio) (8)</b></a></td>
-<td align="center" width="33%"><a href="#cat5"><img src="assets/covers/thumbs/cat5-ugc.jpg" width="400" alt="UGC, Ads &amp; Product"></a><br><a href="#cat5"><b>UGC, Ads &amp; Product (9)</b></a></td>
+<td align="center" width="33%"><a href="#cat5"><img src="assets/covers/thumbs/cat5-ugc.jpg" width="400" alt="UGC, Ads &amp; Product"></a><br><a href="#cat5"><b>UGC, Ads &amp; Product (10)</b></a></td>
 <td align="center" width="33%"><a href="#cat6"><img src="assets/covers/thumbs/cat6-anime.jpg" width="400" alt="Anime &amp; Stylized"></a><br><a href="#cat6"><b>Anime &amp; Stylized (7)</b></a></td>
 </tr>
 </table>
 
 <details>
-<summary>All 57 prompts</summary>
+<summary>All 58 prompts</summary>
 
 **Cinematic & Multi-shot Storytelling** (19)
 
@@ -124,7 +124,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 - [35. A Voice for the Mascot (plush fox)](#p35)
 - [56. Explosive Armor Assembly Sequence (character reference)](#p56)
 
-**UGC, Ads & Product** (9)
+**UGC, Ads & Product** (10)
 
 - [36. 45s Talking AI Influencer in a Car (5 shots)](#p36)
 - [37. AI Gym Beaver Mascot Ad (vertical)](#p37)
@@ -135,6 +135,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 - [42. Product Page Video (sneaker, 1:1)](#p42)
 - [43. Skincare Product Shot (serum dropper, 3:4)](#p43)
 - [57. Beach UGC: Sunscreen Stick Explainer (15s, vertical)](#p57)
+- [58. Christmas Bakery Commercial (45s, 5 shots)](#p58)
 
 **Anime & Stylized** (7)
 
@@ -154,7 +155,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 
 <br>
 
-## All 57 at a glance
+## All 58 at a glance
 
 Tap any thumbnail to jump to its prompt, or use the small link under it to try that prompt on Cuty AI.
 
@@ -241,7 +242,7 @@ Tap any thumbnail to jump to its prompt, or use the small link under it to try t
 </tr>
 </table>
 
-### UGC, Ads & Product (9)
+### UGC, Ads & Product (10)
 
 <table>
 <tr>
@@ -258,6 +259,7 @@ Tap any thumbnail to jump to its prompt, or use the small link under it to try t
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#p57"><img src="assets/thumbs/p57.jpg" width="220" alt="Beach UGC: Sunscreen Stick Explainer (15s, vertical)"></a><br><a href="#p57"><sub><b>#57 Beach UGC: Sunscreen Stick Explainer (15s, vertical)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p57">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p58"><img src="assets/thumbs/p58.jpg" width="220" alt="Christmas Bakery Commercial (45s, 5 shots)"></a><br><a href="#p58"><sub><b>#58 Christmas Bakery Commercial (45s, 5 shots)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p58">Try on Cuty AI</a></sub></td>
 </tr>
 </table>
 
@@ -2859,6 +2861,32 @@ Keep the first video’s natural movement, with a friend filming her from beginn
 
 ---
 
+<a id="p58"></a>
+
+### 58. Christmas Bakery Commercial (45s, 5 shots)
+
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 45s, 16:9. Five numbered shots ending on an end card with on-screen text. Swap in your own shop name and dates.  
+**On X:** ♥ 199 · ↻ 11 · 🔖 4 · 👁 70.9K
+
+<p align="center"><img src="assets/gifs/p58.gif" width="360" alt="Christmas Bakery Commercial (45s, 5 shots) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@iam_chonchol</code> on X, 2026-12-11</sub></p>
+
+```text
+A 45-second Christmas commercial for a small family bakery called "Holly & Hearth Bakery". Warm, cinematic. One continuous story in 5 shots:
+
+1. Early morning, snow outside. Slow dolly-in through the bakery window; the baker dusts flour on a wooden counter.
+2. Close-up of hands decorating a white frosted cake with red berries and a sprig of rosemary.
+3. A young family walks in from the snow as the bell above the door rings.
+4. The baker hands over a cake box tied with burgundy ribbon. The child's face lights up.
+5. The glowing shopfront at dusk with the text "Holly & Hearth Bakery" and "Christmas preorders open · Order by Dec 20".
+```
+
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p58"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
 <br>
 
 <a id="cat6"></a>
@@ -3236,7 +3264,7 @@ All prompts and preview videos belong to their original creators and are shared 
 
 **Guides and sources:** fal (official model guide), Runway (official HappyWan prompt pack), each::labs (Eftal Yurtseven), Flixly Team, happywan.run (third-party guide)
 
-**X creators:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`, `@aimikoda`, `@VibloAI`
+**X creators:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`, `@aimikoda`, `@VibloAI`, `@iam_chonchol`
 
 **Machine-readable index:** [sources.csv](sources.csv)
 

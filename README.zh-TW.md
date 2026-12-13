@@ -6,7 +6,7 @@
 
 <h1>Awesome HappyWan Prompts</h1>
 
-<p><b>57 條可直接複製的 HappyWan 提示詞：文生影片、參考生影片、多鏡頭敘事。</b></p>
+<p><b>58 條可直接複製的 HappyWan 提示詞：文生影片、參考生影片、多鏡頭敘事。</b></p>
 
 <p><a href="https://github.com/gankun2024/awesome-happywan-prompts"><img src="https://img.shields.io/github/stars/gankun2024/awesome-happywan-prompts?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub stars"></a></p>
 
@@ -33,7 +33,7 @@
 
 ## 簡介
 
-這是一份精選的 **HappyWan 提示詞合集**，共 57 條，覆蓋 **AI 影片提示詞**的主要玩法：**文生影片（text-to-video）**、**參考生影片（reference-to-video）**、圖生影片和**多鏡頭（multi-shot）**敘事。提示詞來自創作者的帖子和提示詞指南，收集於 HappyWan 上線後的頭幾天（2026-12-05 至 12-12），每條都對照原文核對並署名。很多條目附有創作者影片的迴圈預覽。
+這是一份精選的 **HappyWan 提示詞合集**，共 58 條，覆蓋 **AI 影片提示詞**的主要玩法：**文生影片（text-to-video）**、**參考生影片（reference-to-video）**、圖生影片和**多鏡頭（multi-shot）**敘事。提示詞來自創作者的帖子和提示詞指南，收集於 HappyWan 上線後的頭幾天（2026-12-05 至 12-12），每條都對照原文核對並署名。很多條目附有創作者影片的迴圈預覽。
 
 覺得有用的話，點個 Star 收藏，需要時隨時回來複製。想直接動手，就用下面的按鈕在 Cuty AI 上跑。
 
@@ -63,13 +63,13 @@
 </tr>
 <tr>
 <td align="center" width="33%"><a href="#cat4"><img src="assets/covers/thumbs/cat4-reference.jpg" width="400" alt="參考與復刻（角色設定圖、產品、動作、音訊）"></a><br><a href="#cat4"><b>參考與復刻（角色設定圖、產品、動作、音訊） (8)</b></a></td>
-<td align="center" width="33%"><a href="#cat5"><img src="assets/covers/thumbs/cat5-ugc.jpg" width="400" alt="UGC、廣告與產品"></a><br><a href="#cat5"><b>UGC、廣告與產品 (9)</b></a></td>
+<td align="center" width="33%"><a href="#cat5"><img src="assets/covers/thumbs/cat5-ugc.jpg" width="400" alt="UGC、廣告與產品"></a><br><a href="#cat5"><b>UGC、廣告與產品 (10)</b></a></td>
 <td align="center" width="33%"><a href="#cat6"><img src="assets/covers/thumbs/cat6-anime.jpg" width="400" alt="動漫與風格化"></a><br><a href="#cat6"><b>動漫與風格化 (7)</b></a></td>
 </tr>
 </table>
 
 <details>
-<summary>全部 57 條提示詞</summary>
+<summary>全部 58 條提示詞</summary>
 
 **電影感與多鏡頭敘事** (19)
 
@@ -124,7 +124,7 @@
 - [35. 給吉祥物配聲音（毛絨狐狸）](#p35)
 - [56. 爆裂的盔甲組裝序列（角色參考圖）](#p56)
 
-**UGC、廣告與產品** (9)
+**UGC、廣告與產品** (10)
 
 - [36. 車內 45 秒 AI 網紅口播（5 個鏡頭）](#p36)
 - [37. 健身房河狸吉祥物廣告（豎屏）](#p37)
@@ -135,6 +135,7 @@
 - [42. 產品頁影片（運動鞋，1:1）](#p42)
 - [43. 護膚產品鏡頭（精華滴管，3:4）](#p43)
 - [57. 海灘 UGC：防曬棒講解（15 秒，豎屏）](#p57)
+- [58. 聖誕麵包店廣告（45 秒，5 個鏡頭）](#p58)
 
 **動漫與風格化** (7)
 
@@ -154,7 +155,7 @@
 
 <br>
 
-## 57 條一覽
+## 58 條一覽
 
 點擊縮圖跳轉到對應提示詞，也可以點下方小連結直接在 Cuty AI 上試這條提示詞。
 
@@ -241,7 +242,7 @@
 </tr>
 </table>
 
-### UGC、廣告與產品 (9)
+### UGC、廣告與產品 (10)
 
 <table>
 <tr>
@@ -258,6 +259,7 @@
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#p57"><img src="assets/thumbs/p57.jpg" width="220" alt="海灘 UGC：防曬棒講解（15 秒，豎屏）"></a><br><a href="#p57"><sub><b>#57 海灘 UGC：防曬棒講解（15 秒，豎屏）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p57&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p58"><img src="assets/thumbs/p58.jpg" width="220" alt="聖誕麵包店廣告（45 秒，5 個鏡頭）"></a><br><a href="#p58"><sub><b>#58 聖誕麵包店廣告（45 秒，5 個鏡頭）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p58&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
 </tr>
 </table>
 
@@ -2859,6 +2861,32 @@ Keep the first video’s natural movement, with a friend filming her from beginn
 
 ---
 
+<a id="p58"></a>
+
+### 58. 聖誕麵包店廣告（45 秒，5 個鏡頭）
+
+**類型：** 文生影片 · **輸入：** 僅文字
+
+**備註：** 45 秒，16:9。五個編號鏡頭，最後是帶文字的片尾卡。換成你自己的店名和日期即可。  
+**X 資料：** ♥ 199 · ↻ 11 · 🔖 4 · 👁 70.9K
+
+<p align="center"><img src="assets/gifs/p58.gif" width="360" alt="聖誕麵包店廣告（45 秒，5 個鏡頭）"></p>
+<p align="center"><sub>影片與提示詞來自 X 上的 <code>@iam_chonchol</code>，2026-12-11</sub></p>
+
+```text
+A 45-second Christmas commercial for a small family bakery called "Holly & Hearth Bakery". Warm, cinematic. One continuous story in 5 shots:
+
+1. Early morning, snow outside. Slow dolly-in through the bakery window; the baker dusts flour on a wooden counter.
+2. Close-up of hands decorating a white frosted cake with red berries and a sprig of rosemary.
+3. A young family walks in from the snow as the bell above the door rings.
+4. The baker hands over a cake box tied with burgundy ribbon. The child's face lights up.
+5. The glowing shopfront at dusk with the text "Holly & Hearth Bakery" and "Christmas preorders open · Order by Dec 20".
+```
+
+<p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p58&utm_term=zh-TW"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上試這條提示詞"></a></p>
+
+---
+
 <br>
 
 <a id="cat6"></a>
@@ -3236,7 +3264,7 @@ A heartwarming hand-drawn animated short film in which a girl helps a drenched l
 
 **指南與來源:** fal (official model guide), Runway (official HappyWan prompt pack), each::labs (Eftal Yurtseven), Flixly Team, happywan.run (third-party guide)
 
-**X 創作者:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`, `@aimikoda`, `@VibloAI`
+**X 創作者:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`, `@aimikoda`, `@VibloAI`, `@iam_chonchol`
 
 **機器可讀索引:** [sources.csv](sources.csv)
 
