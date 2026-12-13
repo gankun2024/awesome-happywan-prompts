@@ -1813,6 +1813,8 @@ THE GENERAL: older general in his 60s, gray stubble, lined face, combat helmet w
 
 **Notes:** One-line prompt; the guide says HappyWan builds the city, crowd, rain and the apology on its own.
 
+<p align="center"><img src="assets/previews/p22.jpg" width="400" alt="The Polite Monster"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by fal (official model guide)</sub></p>
 
 ```text
@@ -1831,6 +1833,8 @@ A disaster-movie-style comedy where a polite hundred-metre monster in a tiny nec
 
 **Notes:** Duration: 10s. Numbered shot list + SOUND line.
 
+<p align="center"><img src="assets/previews/p23.jpg" width="400" alt="The Fruit Bites Back (farmers' market horror-comedy)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by Runway (official HappyWan prompt pack)</sub></p>
 
 ```text
@@ -1849,6 +1853,8 @@ Photorealistic live action. Warm afternoon sun, rich natural color. Shot on an A
 
 **Notes:** Duration: 31s · two clips back to back. Numbered shot list + SOUND line.
 
+<p align="center"><img src="assets/previews/p24.jpg" width="400" alt="Spider Babies of Midtown"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by Runway (official HappyWan prompt pack)</sub></p>
 
 ```text
@@ -1867,6 +1873,8 @@ Photorealistic live action. Shot on an ARRI ALEXA 65 with a wide-angle lens, han
 
 **Notes:** Numbered shot list + SOUND line.
 
+<p align="center"><img src="assets/previews/p25.jpg" width="400" alt="Merfolk vs. the Crab Army (underwater)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by Runway (official HappyWan prompt pack)</sub></p>
 
 ```text
@@ -1885,6 +1893,8 @@ LOOK: Sunbeams through clear blue-green water, rich saturated color. Red crab sh
 
 **Notes:** 12s, 720p 9:16 (first-take test). A fight written as beats.
 
+<p align="center"><img src="assets/previews/p26.jpg" width="400" alt="Duel at a Sunset Lake"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by Flixly Team</sub></p>
 
 ```text

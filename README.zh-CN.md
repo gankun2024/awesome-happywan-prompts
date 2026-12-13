@@ -1813,6 +1813,8 @@ THE GENERAL: older general in his 60s, gray stubble, lined face, combat helmet w
 
 **备注：** 单句提示词；指南称 HappyWan 会自己补全城市、人群、雨和道歉的情节。
 
+<p align="center"><img src="assets/previews/p22.jpg" width="400" alt="有礼貌的怪物"></p>
+<p align="center"><sub>示意图：根据本条提示词的场景生成，并非 HappyWan 的实际输出。</sub></p>
 <p align="center"><sub>提示词来自 fal (official model guide)</sub></p>
 
 ```text
@@ -1831,6 +1833,8 @@ A disaster-movie-style comedy where a polite hundred-metre monster in a tiny nec
 
 **备注：** 10 秒。编号镜头列表 + 声音行。
 
+<p align="center"><img src="assets/previews/p23.jpg" width="400" alt="水果反咬一口（农夫市集恐怖喜剧）"></p>
+<p align="center"><sub>示意图：根据本条提示词的场景生成，并非 HappyWan 的实际输出。</sub></p>
 <p align="center"><sub>提示词来自 Runway (official HappyWan prompt pack)</sub></p>
 
 ```text
@@ -1849,6 +1853,8 @@ Photorealistic live action. Warm afternoon sun, rich natural color. Shot on an A
 
 **备注：** 31 秒，两段前后衔接的片段。编号镜头列表 + 声音行。
 
+<p align="center"><img src="assets/previews/p24.jpg" width="400" alt="中城蜘蛛宝宝"></p>
+<p align="center"><sub>示意图：根据本条提示词的场景生成，并非 HappyWan 的实际输出。</sub></p>
 <p align="center"><sub>提示词来自 Runway (official HappyWan prompt pack)</sub></p>
 
 ```text
@@ -1867,6 +1873,8 @@ Photorealistic live action. Shot on an ARRI ALEXA 65 with a wide-angle lens, han
 
 **备注：** 编号镜头列表 + 声音行。
 
+<p align="center"><img src="assets/previews/p25.jpg" width="400" alt="人鱼大战蟹军（水下）"></p>
+<p align="center"><sub>示意图：根据本条提示词的场景生成，并非 HappyWan 的实际输出。</sub></p>
 <p align="center"><sub>提示词来自 Runway (official HappyWan prompt pack)</sub></p>
 
 ```text
@@ -1885,6 +1893,8 @@ LOOK: Sunbeams through clear blue-green water, rich saturated color. Red crab sh
 
 **备注：** 12 秒，720p 9:16（首次生成测试）。把打斗写成节拍。
 
+<p align="center"><img src="assets/previews/p26.jpg" width="400" alt="日落湖畔对决"></p>
+<p align="center"><sub>示意图：根据本条提示词的场景生成，并非 HappyWan 的实际输出。</sub></p>
 <p align="center"><sub>提示词来自 Flixly Team</sub></p>
 
 ```text
