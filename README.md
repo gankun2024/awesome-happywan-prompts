@@ -6,7 +6,7 @@
 
 <h1>Awesome HappyWan Prompts</h1>
 
-<p><b>56 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
+<p><b>57 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
 
 <p><a href="https://github.com/gankun2024/awesome-happywan-prompts"><img src="https://img.shields.io/github/stars/gankun2024/awesome-happywan-prompts?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub stars"></a></p>
 
@@ -33,7 +33,7 @@
 
 ## About
 
-A curated collection of **56 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
+A curated collection of **57 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
 
 Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you want to try it.
 
@@ -63,13 +63,13 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 </tr>
 <tr>
 <td align="center" width="33%"><a href="#cat4"><img src="assets/covers/thumbs/cat4-reference.jpg" width="400" alt="Reference &amp; Remake (character sheets, product, motion, audio)"></a><br><a href="#cat4"><b>Reference &amp; Remake (character sheets, product, motion, audio) (8)</b></a></td>
-<td align="center" width="33%"><a href="#cat5"><img src="assets/covers/thumbs/cat5-ugc.jpg" width="400" alt="UGC, Ads &amp; Product"></a><br><a href="#cat5"><b>UGC, Ads &amp; Product (8)</b></a></td>
+<td align="center" width="33%"><a href="#cat5"><img src="assets/covers/thumbs/cat5-ugc.jpg" width="400" alt="UGC, Ads &amp; Product"></a><br><a href="#cat5"><b>UGC, Ads &amp; Product (9)</b></a></td>
 <td align="center" width="33%"><a href="#cat6"><img src="assets/covers/thumbs/cat6-anime.jpg" width="400" alt="Anime &amp; Stylized"></a><br><a href="#cat6"><b>Anime &amp; Stylized (7)</b></a></td>
 </tr>
 </table>
 
 <details>
-<summary>All 56 prompts</summary>
+<summary>All 57 prompts</summary>
 
 **Cinematic & Multi-shot Storytelling** (19)
 
@@ -124,7 +124,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 - [35. A Voice for the Mascot (plush fox)](#p35)
 - [56. Explosive Armor Assembly Sequence (character reference)](#p56)
 
-**UGC, Ads & Product** (8)
+**UGC, Ads & Product** (9)
 
 - [36. 45s Talking AI Influencer in a Car (5 shots)](#p36)
 - [37. AI Gym Beaver Mascot Ad (vertical)](#p37)
@@ -134,6 +134,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 - [41. Packshot to Lifestyle (pour shot)](#p41)
 - [42. Product Page Video (sneaker, 1:1)](#p42)
 - [43. Skincare Product Shot (serum dropper, 3:4)](#p43)
+- [57. Beach UGC: Sunscreen Stick Explainer (15s, vertical)](#p57)
 
 **Anime & Stylized** (7)
 
@@ -153,7 +154,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 
 <br>
 
-## All 56 at a glance
+## All 57 at a glance
 
 Tap any thumbnail to jump to its prompt, or use the small link under it to try that prompt on Cuty AI.
 
@@ -240,7 +241,7 @@ Tap any thumbnail to jump to its prompt, or use the small link under it to try t
 </tr>
 </table>
 
-### UGC, Ads & Product (8)
+### UGC, Ads & Product (9)
 
 <table>
 <tr>
@@ -254,6 +255,9 @@ Tap any thumbnail to jump to its prompt, or use the small link under it to try t
 <td align="center" width="25%"><a href="#p41"><img src="assets/thumbs/p41.jpg" width="220" alt="Packshot to Lifestyle (pour shot)"></a><br><a href="#p41"><sub><b>#41 Packshot to Lifestyle (pour shot)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p41">Try on Cuty AI</a></sub></td>
 <td align="center" width="25%"><a href="#p42"><img src="assets/thumbs/p42.jpg" width="220" alt="Product Page Video (sneaker, 1:1)"></a><br><a href="#p42"><sub><b>#42 Product Page Video (sneaker, 1:1)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p42">Try on Cuty AI</a></sub></td>
 <td align="center" width="25%"><a href="#p43"><img src="assets/thumbs/p43.jpg" width="220" alt="Skincare Product Shot (serum dropper, 3:4)"></a><br><a href="#p43"><sub><b>#43 Skincare Product Shot (serum dropper, 3:4)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p43">Try on Cuty AI</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p57"><img src="assets/thumbs/p57.jpg" width="220" alt="Beach UGC: Sunscreen Stick Explainer (15s, vertical)"></a><br><a href="#p57"><sub><b>#57 Beach UGC: Sunscreen Stick Explainer (15s, vertical)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p57">Try on Cuty AI</a></sub></td>
 </tr>
 </table>
 
@@ -2728,6 +2732,133 @@ A clear glass dropper bottle of serum stands in shallow water in front of a soft
 
 ---
 
+<a id="p57"></a>
+
+### 57. Beach UGC: Sunscreen Stick Explainer (15s, vertical)
+
+**Type:** Reference-to-Video · **Inputs:** image1 = the woman, image2 = the product, image3 = the beach setting
+
+**Notes:** 15s 9:16 UGC clip as if a friend were filming her on a phone, with exact dialogue and product-continuity locks.  
+**On X:** ♥ 44 · ↻ 0 · 🔖 58 · 👁 3.2K
+
+<p align="center"><img src="assets/gifs/p57.gif" width="202" alt="Beach UGC: Sunscreen Stick Explainer (15s, vertical) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@VibloAI</code> on X, 2026-12-10</sub></p>
+
+```text
+Create a realistic 15-second beach UGC video.
+
+A friend sitting opposite the approved woman records her explaining a sunscreen stick using an iPhone. 
+
+It feels like an ordinary holiday recording: relaxed, slightly imperfect and conversational.
+
+ACTIVE REFERENCES
+@ image1 establishes the woman’s exact face, body proportions, forest-green bikini, matching crochet hat, shell necklace, hair and skin tone.
+@ image2 establishes the exact Shiseido Clear Suncare Stick, its compact flattened-oval blue container, orange adjustment wheel, translucent printed cap and pale translucent application surface.
+@ image3 establishes the beach shelter, cream lounger, wooden side table, sand, palms and ocean.
+Use the references for their respective subjects. Present one continuous beach scene rather than reproducing reference-sheet panels.
+...
+```
+
+<details>
+<summary>Show full prompt (1,168 words)</summary>
+
+```text
+Create a realistic 15-second beach UGC video.
+
+A friend sitting opposite the approved woman records her explaining a sunscreen stick using an iPhone. 
+
+It feels like an ordinary holiday recording: relaxed, slightly imperfect and conversational.
+
+ACTIVE REFERENCES
+@ image1 establishes the woman’s exact face, body proportions, forest-green bikini, matching crochet hat, shell necklace, hair and skin tone.
+@ image2 establishes the exact Shiseido Clear Suncare Stick, its compact flattened-oval blue container, orange adjustment wheel, translucent printed cap and pale translucent application surface.
+@ image3 establishes the beach shelter, cream lounger, wooden side table, sand, palms and ocean.
+Use the references for their respective subjects. Present one continuous beach scene rather than reproducing reference-sheet panels.
+FIRST FRAME / BLOCKING
+She sits comfortably on the lounger beneath the shelter. Frame her from just above the hat to her waist, with her face and product-handling space clearly visible. Her bikini neckline appears naturally within the normal seated composition.
+Her left fingertips, carrying a few clearly visible grains of sand, are already raised beside her cheek. Her clean right hand holds ONE uncapped sunscreen stick low beside her torso. A short amount of sunscreen is exposed. Its detached cap rests on the side table throughout.
+
+CAMERA — HANDHELD iPHONE RECORDING
+The viewer sees directly through the recording iPhone’s camera. The friend holds it approximately at the woman’s eye level, around 60 cm away. Neither the friend nor the recording device appears in frame. She never holds or handles a phone.
+
+Use an ordinary 1× phone-camera perspective, approximately 63° FOV, with natural facial proportions and a readable beach background.
+Maintain subtle, irregular handheld movement throughout the entire recording: small sideways drifts, tiny vertical movements and occasional gentle changes in camera roll. Movement continues during pauses. The shelter edge and horizon shift slightly against the frame, making the handheld capture visibly readable.
+
+When she raises the product, the operator makes a small framing correction to include it alongside her face. During application, the operator leans forward slightly, then eases back as she lowers it. These are modest human movements, not a zoom or a smooth cinematic push.
+
+Keep the movement gentle enough for clear product handling and speech. Avoid repetitive shake patterns, bouncing, floating camera motion and abrupt reframing. The camera never becomes tripod-still.
+FORMAT MODE
+One continuous real-time take. No cuts or transitions.
+
+ACTION AND EXACT DIALOGUE
+0.0–2.5 seconds:
+She glances at the sand on her raised left fingertips, stops them short of touching her cheek and looks into the lens with a small amused eyebrow lift.
+“Sunscreen with sandy hands? Yeah, no.”
+
+2.5–6.0 seconds:
+She lowers her left hand onto her lap and raises the uncapped sunscreen in her right hand beside her face, clearly showing its exposed application surface.
+“This Shiseido stick goes straight onto your skin.”
+
+6.0–10.5 seconds:
+She turns her head slightly to her left to present her right cheek. Rotate the stick so its broad exposed sunscreen surface faces her skin.
+
+Make two short, gentle, overlapping downward strokes along the cheek, clearly lifting the stick between strokes. Only the exposed sunscreen touches her skin; the blue plastic housing remains clear of her cheek. Her grip stays below the application surface.
+
+Continue naturally:
+“So you’re not rubbing sand across your face.”
+10.5–15.0 seconds:
+She lowers the stick completely away from her cheek and holds it beside her shoulder. Her sandy left hand stays on her lap, and the detached cap stays on the table.
+“Much better.”
+
+Finish with a small closed-mouth smile, a natural breath and relaxed eye contact. Keep the handheld camera movement alive through the final frame.
+PERFORMANCE
+She explains a practical convenience to the friend recording her. Speak in a connected conversational flow, with brief natural breaths rather than long gaps between sentences. Warm young-adult female voice, clear casual English, lightly textured and unforced.
+Keep her reactions restrained: a brief glance at her fingers, a small eyebrow lift and a satisfied smile at the end. Natural blinking, small gaze changes and relaxed mouth movements. Her expression follows what she is doing rather than remaining in a constant presenter smile.
+LIGHTING AND PHONE IMAGE
+Soft open shade beneath the shelter, with light reflected from the pale sand gently illuminating her face. Preserve the bright ocean and palms in the background.
+
+Natural phone-camera colour, moderate contrast, ordinary sharpening and subtle compression. Preserve fine soft pores, natural facial asymmetry, delicate under-eye detail and individual hair strands. Small focus adjustments respond to the product moving beside her face, while her eyes remain readable. Exposure adapts subtly rather than pumping.
+A light breeze moves loose hair and distant palm leaves. Skin retains its natural tone and texture throughout.
+PRODUCT AND HAND CONTINUITY
+One uncapped sunscreen remains in her right hand for the whole recording. One detached cap remains on the side table. Keep the same product size, container shape, orange wheel and sunscreen surface in every frame.
+
+The product stays rigid. Fingers maintain a believable grip. Show clear contact and separation during each application stroke. The sunscreen leaves a restrained natural finish. This is a short application detail rather than a demonstration of complete sunscreen coverage.
+AUDIO MIX — REAL iPHONE MICROPHONE
+
+VOICE
+Her synchronized voice is captured live by the recording iPhone’s built-in microphone, approximately 60 cm away in an open-air beach setting. Mildly boxy midrange, gentle high-frequency roll-off and subtle phone-mic compression. Small breaths and natural mouth sounds remain audible. Her voice stays clearly above the background, without sounding like a studio voiceover.
+
+Use subtle automatic gain adjustment: the beach noise rises slightly between phrases. Open-air acoustics with minimal reflections and no long reverberation.
+AMBIENCE
+Continuous gentle surf and light breeze, approximately 20–25 dB below her voice as a mix target. Faint distant beach conversation remains unintelligible. Maintain the same background throughout, without wind masking her words.
+
+HANDLING AND BODY SFX
+Include quiet chair creaks and delicate shell-necklace contact only when her movements justify them. Application friction remains very soft. A tiny grip rustle may accompany a slightly larger handheld framing correction; most camera movement stays acoustically unobtrusive. No artificial camera-placement thuds or blocked-microphone dips.
+LEVELS AND DON'TS
+STRICTLY NO MUSIC OF ANY KIND.
+The music layer remains completely silent from beginning to end.
+Only her live synchronized speech, realistic beach ambience and subtle physical sound effects are audible.
+No instrumental backing, beat, percussion, melody, musical drone, cinematic score, singing, humming or ending sting.
+No decorative whooshes, bass impacts, laugh track, studio reverb or external voiceover.
+Quiet gaps contain only the natural beach background. Never fill them with music.
+
+OUTPUT SETTINGS
+15 seconds. 9:16 vertical. 30 fps. One continuous handheld iPhone recording.
+
+FINAL LOCKS
+Preserve the approved woman, outfit, hat, necklace, product and beach setting. Keep her face and demonstration clearly readable.
+No visible phone, phone reflection or camera operator.
+No captions, graphics, beauty filters, dramatic zooms or separate end card.
+Maintain subtle irregular handheld motion through
+Keep the first video’s natural movement, with a friend filming her from beginning to end. The recording phone stays outside the frame.
+```
+
+</details>
+
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p57"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
 <br>
 
 <a id="cat6"></a>
@@ -3105,7 +3236,7 @@ All prompts and preview videos belong to their original creators and are shared 
 
 **Guides and sources:** fal (official model guide), Runway (official HappyWan prompt pack), each::labs (Eftal Yurtseven), Flixly Team, happywan.run (third-party guide)
 
-**X creators:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`, `@aimikoda`
+**X creators:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`, `@AIwithSynthia`, `@aimikoda`, `@VibloAI`
 
 **Machine-readable index:** [sources.csv](sources.csv)
 
