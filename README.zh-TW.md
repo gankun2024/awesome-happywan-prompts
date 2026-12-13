@@ -6,7 +6,7 @@
 
 <h1>Awesome HappyWan Prompts</h1>
 
-<p><b>50 條可直接複製的 HappyWan 提示詞：文生影片、參考生影片、多鏡頭敘事。</b></p>
+<p><b>51 條可直接複製的 HappyWan 提示詞：文生影片、參考生影片、多鏡頭敘事。</b></p>
 
 <p><a href="https://github.com/gankun2024/awesome-happywan-prompts"><img src="https://img.shields.io/github/stars/gankun2024/awesome-happywan-prompts?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub stars"></a></p>
 
@@ -33,7 +33,7 @@
 
 ## 簡介
 
-這是一份精選的 **HappyWan 提示詞合集**，共 50 條，覆蓋 **AI 影片提示詞**的主要玩法：**文生影片（text-to-video）**、**參考生影片（reference-to-video）**、圖生影片和**多鏡頭（multi-shot）**敘事。提示詞來自創作者的帖子和提示詞指南，收集於 HappyWan 上線後的頭幾天（2026-12-05 至 12-10），每條都對照原文核對並署名。很多條目附有創作者影片的迴圈預覽。
+這是一份精選的 **HappyWan 提示詞合集**，共 51 條，覆蓋 **AI 影片提示詞**的主要玩法：**文生影片（text-to-video）**、**參考生影片（reference-to-video）**、圖生影片和**多鏡頭（multi-shot）**敘事。提示詞來自創作者的帖子和提示詞指南，收集於 HappyWan 上線後的頭幾天（2026-12-05 至 12-12），每條都對照原文核對並署名。很多條目附有創作者影片的迴圈預覽。
 
 覺得有用的話，點個 Star 收藏，需要時隨時回來複製。想直接動手，就用下面的按鈕在 Cuty AI 上跑。
 
@@ -57,7 +57,7 @@
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="#cat1"><img src="assets/covers/thumbs/cat1-cinematic.jpg" width="400" alt="電影感與多鏡頭敘事"></a><br><a href="#cat1"><b>電影感與多鏡頭敘事 (16)</b></a></td>
+<td align="center" width="33%"><a href="#cat1"><img src="assets/covers/thumbs/cat1-cinematic.jpg" width="400" alt="電影感與多鏡頭敘事"></a><br><a href="#cat1"><b>電影感與多鏡頭敘事 (17)</b></a></td>
 <td align="center" width="33%"><a href="#cat2"><img src="assets/covers/thumbs/cat2-action.jpg" width="400" alt="動作、生物與物理"></a><br><a href="#cat2"><b>動作、生物與物理 (10)</b></a></td>
 <td align="center" width="33%"><a href="#cat3"><img src="assets/covers/thumbs/cat3-dance.jpg" width="400" alt="角色、舞蹈與音樂 MV"></a><br><a href="#cat3"><b>角色、舞蹈與音樂 MV (2)</b></a></td>
 </tr>
@@ -69,9 +69,9 @@
 </table>
 
 <details>
-<summary>全部 50 條提示詞</summary>
+<summary>全部 51 條提示詞</summary>
 
-**電影感與多鏡頭敘事** (16)
+**電影感與多鏡頭敘事** (17)
 
 - [1. 末日營地大門對峙（9 個鏡頭，30 秒）](#p01)
 - [2. 小狐狸與北極熊（時間軸故事）](#p02)
@@ -89,6 +89,7 @@
 - [14. 爭吵之後的無聲落淚（表演）](#p14)
 - [15. 黎明古村（21:9 航拍）](#p15)
 - [16. 婚禮開場：三個鏡頭，從初遇到婚禮當天](#p16)
+- [51. 死神留下吃晚飯：外婆與死神（15 個鏡頭，23 秒）](#p51)
 
 **動作、生物與物理** (10)
 
@@ -147,11 +148,11 @@
 
 <br>
 
-## 50 條一覽
+## 51 條一覽
 
 點擊縮圖跳轉到對應提示詞，也可以點下方小連結直接在 Cuty AI 上試這條提示詞。
 
-### 電影感與多鏡頭敘事 (16)
+### 電影感與多鏡頭敘事 (17)
 
 <table>
 <tr>
@@ -177,6 +178,9 @@
 <td align="center" width="25%"><a href="#p14"><img src="assets/thumbs/p14.jpg" width="220" alt="爭吵之後的無聲落淚（表演）"></a><br><a href="#p14"><sub><b>#14 爭吵之後的無聲落淚（表演）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p14&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
 <td align="center" width="25%"><a href="#p15"><img src="assets/thumbs/p15.jpg" width="220" alt="黎明古村（21:9 航拍）"></a><br><a href="#p15"><sub><b>#15 黎明古村（21:9 航拍）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p15&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
 <td align="center" width="25%"><a href="#p16"><img src="assets/thumbs/p16.jpg" width="220" alt="婚禮開場：三個鏡頭，從初遇到婚禮當天"></a><br><a href="#p16"><sub><b>#16 婚禮開場：三個鏡頭，從初遇到婚禮當天</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p16&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#p51"><img src="assets/thumbs/p51.jpg" width="220" alt="死神留下吃晚飯：外婆與死神（15 個鏡頭，23 秒）"></a><br><a href="#p51"><sub><b>#51 死神留下吃晚飯：外婆與死神（15 個鏡頭，23 秒）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p51&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
 </tr>
 </table>
 
@@ -989,6 +993,106 @@ Sound: rain fading into a gentle piano melody, ending with guests applauding.
 ```
 
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p16&utm_term=zh-TW"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上試這條提示詞"></a></p>
+
+---
+
+<a id="p51"></a>
+
+### 51. 死神留下吃晚飯：外婆與死神（15 個鏡頭，23 秒）
+
+**類型：** 參考生影片 · **輸入：** 圖 1 = 外婆三格角色設定圖，圖 2 = 死神角色設定圖
+
+**備註：** 23 秒，4:3，15 個硬切鏡頭，無音樂。作者把提示詞分成 7 則回覆發布，這裡按順序合併，並省略了開頭的標籤行。  
+**X 資料：** ♥ 4 · ↻ 0 · 🔖 1 · 👁 217
+
+<p align="center"><img src="assets/gifs/p51.gif" width="320" alt="死神留下吃晚飯：外婆與死神（15 個鏡頭，23 秒）"></p>
+<p align="center"><sub>影片與提示詞來自 X 上的 <code>@hubert_adjetey</code>，2026-12-11</sub></p>
+
+```text
+Image1 = Grandma's 3 panel sheet, Image2 = grim reaper sheet
+
+NO MUSIC ANYWHERE IN THIS FILM. Real recorded sound and two spoken lines only.
+
+FIFTEEN SHOTS, TWENTY THREE SECONDS, JOINED BY HARD CUTS. PHOTOREAL LIVE ACTION, A WARM 1990s FAMILY COMEDY LOOK, SHOT ON ARRI ALEXA 35 WITH SPHERICAL PRIME LENSES, 4:3 FRAME.
+
+INPUTS:
+
+Image1 = THE GRANDMA, THE ONLY SOURCE OF HER LOOK. Take her face, her deep brown skin with fine wrinkles and small dark freckles, her long grey and silver locs gathered into a big high bun on top of her head with a few thin loose locs falling beside her face, the small silver stud in her nostril, the thin gold chain with a round gold coin pendant, and her exact outfit: a knee-length dark teal dress with a small cream and white flower print, a rounded cream-edged collar and small buttons down the front; a soft fuzzy olive mustard mohair cardigan worn open over it; skin-tone tights; brown felt slippers. She wears no glasses. Ignore the sheet's white background, its panel layout and the white oval over the face in the full body panel. She wears this same outfit in all fifteen shots.
+...
+```
+
+<details>
+<summary>展開完整提示詞（2,100 詞）</summary>
+
+```text
+Image1 = Grandma's 3 panel sheet, Image2 = grim reaper sheet
+
+NO MUSIC ANYWHERE IN THIS FILM. Real recorded sound and two spoken lines only.
+
+FIFTEEN SHOTS, TWENTY THREE SECONDS, JOINED BY HARD CUTS. PHOTOREAL LIVE ACTION, A WARM 1990s FAMILY COMEDY LOOK, SHOT ON ARRI ALEXA 35 WITH SPHERICAL PRIME LENSES, 4:3 FRAME.
+
+INPUTS:
+
+Image1 = THE GRANDMA, THE ONLY SOURCE OF HER LOOK. Take her face, her deep brown skin with fine wrinkles and small dark freckles, her long grey and silver locs gathered into a big high bun on top of her head with a few thin loose locs falling beside her face, the small silver stud in her nostril, the thin gold chain with a round gold coin pendant, and her exact outfit: a knee-length dark teal dress with a small cream and white flower print, a rounded cream-edged collar and small buttons down the front; a soft fuzzy olive mustard mohair cardigan worn open over it; skin-tone tights; brown felt slippers. She wears no glasses. Ignore the sheet's white background, its panel layout and the white oval over the face in the full body panel. She wears this same outfit in all fifteen shots.
+
+Image2 = THE GRIM REAPER, THE ONLY SOURCE OF HIS LOOK. Take the tall slim figure, about 1m95, in a floor-length hooded robe of heavy coarse matte black wool with a faint dark brown tint, wide bell sleeves past the wrists and deep soft vertical folds; the deep peaked hood; inside the hood a pure black void with no face, no skull and no features, only two small round glowing amber-orange eyes set close together; fully skeletal hands of aged ivory bone with brownish joints; and the scythe exactly as in the front full body panel: a tall dark weathered wooden shaft with a long curved dark steel blade at the top. Ignore the sheet's white background and panel layout
+
+THE REAPER NEVER SPEAKS AND HIS FACE IS ALWAYS A BLACK VOID WITH TWO AMBER EYES. His eyes glow with a steady soft amber light and never change colour. His hands are always bare bone.
+
+ONLY TWO CHARACTERS EXIST IN THIS FILM: THE GRANDMA AND THE REAPER. NO OTHER PEOPLE in any shot, not in the garden, not in the windows, not at the table.
+
+THE LOCATIONS, DESCRIBED IN WORDS:
+
+THE FRONT GARDEN (Shots 1 to 4): a quiet American suburban front garden in soft late afternoon overcast light. A path of grey hexagonal paving stones runs along a long, tall, neatly clipped dark green hedge about 1m60 high. A bed of pink and white impatiens grows along the foot of the hedge. A green lawn on the left, a cream house with a grey gabled roof and white windows in the back, leafy green trees and a golden yellow shrub behind the hedge.
+
+THE HEDGE TOP (Shot 2): a close low view along the flat, freshly trimmed top of the long hedge, dense small leaves in focus, cut leaves scattered on top, green and golden trees soft behind it.
+
+THE KITCHEN (Shots 5 to 8): a bright cosy 1990s American kitchen. Cream raised-panel cabinets, upper cabinets with glass fronts showing dishes, honey-coloured butcher block countertops and a butcher block island in the foreground, a wall oven built in under the counter with a black glass door, a white side by side refrigerator with a few magnets, floral cafe curtains with a red and cream floral valance on the window over the sink, a potted green plant. A white-framed glass back door opens onto green garden bushes with small white flowers. A woven basket of green apples and lemons and a small white toaster on the counter
+
+THE DINNER TABLE (Shots 9 to 15): the same kitchen, a table covered with a white tablecloth printed with small pink flowers, cream-painted wooden spindle-back chairs, the floral curtained window over the sink and the cabinets behind. On the table a Thanksgiving dinner: a whole glossy golden-brown roast turkey on a platter garnished with herbs; a white rectangular baking dish full of small roast golden potatoes; soft dinner rolls; a bowl of green peas; fresh carrots; a bowl of mashed potatoes; a dish of dark red cranberry sauce; a gravy boat; a lattice-top pie; a white soup tureen with a silver ladle; white plates and silver cutlery.
+
+SUNDAY KITCHEN GRADE: natural skin is the hero tone. In the garden, soft flat overcast daylight about 5800K, natural greens with a little golden warmth in the trees, the pink flowers the brightest colour, low contrast. In the kitchen, warm soft window daylight about 4300K from the window and the glass back door, cream walls and honey wood glowing warm amber, medium contrast, moderate saturation. The turkey close-up is the warmest and richest golden brown of the film. The robe and the hood void are neutral black with no colour cast. Highlights roll off softly, fine 35mm film grain, no sharpening, no HDR.
+
+SHOT 1, THE SWING (0.00 TO 1.58): On the paved path, the grandma bends over the impatiens at the foot of the hedge, picking flowers. The reaper stands behind her and swings his scythe in one big sideways sweep across the top of the hedge, the curved blade passing just over her bent back without touching her. He holds the follow-through, the blade out over the hedge. Wide shot at eye height, 32mm, locked. Soft overcast light. HARD CUT
+
+SHOT 2, THE HEDGE (1.58 TO 3.12): The top of the hedge is freshly trimmed perfectly flat. Cut green leaves flutter down onto it and settle. Low camera at hedge-top height, 50mm, locked. Soft overcast light, deep green leaves. HARD CUT.
+
+SHOT 3, THE LAUGH (3.12 TO 5.17): The grandma straightens up holding a small white flower in both hands and turns to the reaper, whose black robe and scythe shaft fill the left edge of the frame. A big warm smile spreads across her face and she laughs, a real grandma laugh. She swings her right hand up and lays it on the front of his robe, keeping it there while she laughs. Medium shot at chest height, 40mm, locked. Soft overcast light, her deep brown skin warm and natural against the dark green hedge. HARD CUT.
+
+SHOT 4, HIS REACTION (5.17 TO 6.54): The reaper, close, holding the scythe shaft in one bony hand, the grandma's grey locs at the right edge of the frame. His hood tilts slightly toward her. His free hand lifts and opens palm up with the finger bones spread, a stunned "huh?", and holds there. Medium close-up at chest height, 50mm, locked. Green leafy trees soft behind him. HARD CUT.
+
+SHOT 5, THE COUNTER (6.54 TO 7.79): In the kitchen, the grandma leans on the butcher block island, looking down. Behind her, the reaper stands in the open glass back door. He slowly raises one bony hand toward her, fingers curled, hesitating, and holds it there. She never notices him. Low camera across the butcher block island, 35mm, locked. Warm light, green garden behind him. HARD CUT
+
+SHOT 6, THE OVEN (7.79 TO 9.17): The grandma bends into the wall oven with white quilted oven mitts, pulling out a baking tray. The reaper stands close beside her holding his scythe upright in one hand, his other bony hand hovering just above her grey locs bun, inching closer and closer without touching her. She never notices. Side angle medium shot, 35mm, locked. Warm window light, the white refrigerator and glass-front cabinets behind. HARD CUT.
+
+SHOT 7, HERE, HOLD THIS (9.17 TO 10.00): The grandma turns holding a black baking tray of golden dinner rolls in her white quilted oven mitts and holds it out to the reaper on the right, saying "Here, hold this." His bony hands reach out for the tray. Medium shot at chest height, 40mm, locked. The glass back door and green garden behind her. HARD CUT.
+
+SHOT 8, HOLDING THE TRAY (10.00 TO 11.54): The reaper faces the camera holding the black tray of hot rolls with both bony hands. The grandma's white mitts let go of the tray and she leaves frame to the left. Steam rises from the rolls in front of his black hood. His hood slowly turns toward where she went, then he freezes, holding the tray. Close shot at chest height, 50mm, locked. Floral curtains and cabinets soft behind, warm light catching the steam. HARD CUT.
+
+SHOT 9, THE FEAST (11.54 TO 13.17): The Thanksgiving dinner on the floral tablecloth: the glossy roast turkey on its platter, the baking dish of roast potatoes, the dinner rolls, the peas, the carrots, the mashed potatoes, the cranberry sauce, the gravy and the lattice pie. Nothing moves. Close table-level shot, 40mm, a slow pan right with a slight push-in. Warm rich browns and golds. HARD CUT
+
+SHOT 10, COME SIT DOWN (13.17 TO 14.29): The grandma stands at the table and turns her head to the reaper, off frame to the right, and says warmly "Come sit down", sweeping her right hand out palm up toward the chair, then smiles at him with her hand still held out. Medium shot at chest height, 40mm, locked. Floral curtains and the window behind her. HARD CUT.
+
+SHOT 11, HIS REACTION (14.29 TO 15.54): The reaper, close, holding his scythe, the grandma's shoulder at the left edge. He stays still, amber eyes on her. His free bony hand lifts slightly and turns palm up, a hesitant "me?". Medium shot at chest height, 50mm, locked. Cream cabinets and floral curtains behind. HARD CUT.
+
+SHOT 12, HE SITS (15.54 TO 18.00): The reaper leans his scythe against the counter, turns to the camera and shyly clasps his bony hands together in front of his robe. Then he bends and lowers himself into the cream wooden chair at the table. Wide shot, 32mm, a small pan left following him. Warm window light. HARD CUT.
+
+SHOT 13, SERVING (18.00 TO 19.96): Both sit side by side behind the turkey, the grandma on the left, the reaper on the right. She ladles roast potatoes across onto his plate with a long silver ladle, smiling. He brings both bony hands up onto the table. Two-shot at seated eye height, 35mm, locked. Warm window light. HARD CUT.
+
+SHOT 14, THE CARVING (19.96 TO 21.79): Extreme close-up of the roast turkey. A skeletal hand pushes a long silver carving knife into the glossy golden breast while a silver carving fork holds it, and a thick pale slice folds over. Extreme close-up at table level, 65mm, a slight push-in. The warmest, richest golden browns of the film, shallow depth of field. HARD CUT
+
+SHOT 15, DINNER (21.79 TO 23.04): Both sit at the table. The reaper hunches over his plate, holding a knife and fork in his bony hands, sawing at his food. The grandma eats on the left, chewing happily. Two-shot at seated eye height, 35mm, locked. Warm window light.
+
+DIALOGUE: only the grandma speaks, and only these two lines, word for word: "Here, hold this." in Shot 7 and "Come sit down" in Shot 10. Her voice: a warm, gentle, slightly husky elderly woman's voice, kind and matter of fact. Her laugh in Shot 3 is a soft, delighted elderly laugh. She keeps her mouth closed whenever she is not speaking, laughing or eating. The reaper never makes a sound with his voice.
+
+SOUND: Shot 1: soft wind and birds, the whoosh of the scythe. Shot 2: cut leaves rustling down. Shot 3: her soft laugh. Shot 4: quiet garden ambience. Shot 5: a quiet kitchen hum. Shot 6: the oven door creaking open, the tray sliding on the rack. Shot 7: her line. Shot 8: a faint sizzle of the hot tray. Shot 9: quiet kitchen ambience. Shot 10: her line. Shot 11: silence with a faint clock tick. Shot 12: the chair creaking as he sits. Shot 13: the ladle clinking on a plate. Shot 14: the knife slicing through crisp turkey skin. Shot 15: cutlery clinking softly.
+
+AVOID: any third person, glasses on the grandma, a white curled bob haircut, red lipstick, a polka dot cardigan or burgundy skirt, her outfit changing between shots, a white oval on her face, a skull or face inside the hood, skin on the reaper's hands, red or white eyes, the scythe changing shape, the blade touching the grandma, her hand missing his robe in Shot 3, the tray not being handed over, the reaper not sitting down, the turkey slice not folding over, the reaper speaking, slow motion, fades, readable text, watermark, logo
+```
+
+</details>
+
+<p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p51&utm_term=zh-TW"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上試這條提示詞"></a></p>
 
 ---
 
@@ -2510,7 +2614,7 @@ A heartwarming hand-drawn animated short film in which a girl helps a drenched l
 
 **指南與來源:** fal (official model guide), Runway (official HappyWan prompt pack), each::labs (Eftal Yurtseven), Flixly Team, happywan.run (third-party guide)
 
-**X 創作者:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`
+**X 創作者:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`
 
 **機器可讀索引:** [sources.csv](sources.csv)
 
