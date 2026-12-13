@@ -2354,7 +2354,8 @@ OBJECTIVE: Deliver an emotionally intense, visually spectacular anime duel that 
 **Notes:** 1080p 16:9. Author submitted the same prompts to HappyWan and Seedance 2.5.  
 **On X:** ♥ 2 · ↻ 0 · 🔖 0 · 👁 88
 
-<p align="center"><sub>Prompt by <code>@insmind_com</code> on X, 2026-12-08</sub></p>
+<p align="center"><img src="assets/gifs/p47.gif" width="400" alt="Three Styles in 15 Seconds: 2D Cel, Yarn Stop-Motion, 35mm Live-Action preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@insmind_com</code> on X, 2026-12-08 (preview shows the HappyWan half of their side-by-side clip)</sub></p>
 
 ```text
 Scene 1 (00:00-00:05 | 2D Cel Anime):

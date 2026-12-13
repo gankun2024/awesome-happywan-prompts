@@ -2354,7 +2354,8 @@ OBJECTIVE: Deliver an emotionally intense, visually spectacular anime duel that 
 **備註：** 1080p 16:9。作者把同樣的提示詞提交給了 HappyWan 和 Seedance 2.5。  
 **X 資料：** ♥ 2 · ↻ 0 · 🔖 0 · 👁 88
 
-<p align="center"><sub>提示詞來自 X 上的 <code>@insmind_com</code>，2026-12-08</sub></p>
+<p align="center"><img src="assets/gifs/p47.gif" width="400" alt="15 秒三種風格：2D 賽璐璐、毛線定格、35mm 實拍"></p>
+<p align="center"><sub>影片與提示詞來自 X 上的 <code>@insmind_com</code>，2026-12-08（預覽取自其並排對比影片中 HappyWan 的一半）</sub></p>
 
 ```text
 Scene 1 (00:00-00:05 | 2D Cel Anime):
