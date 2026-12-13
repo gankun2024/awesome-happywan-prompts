@@ -6,7 +6,7 @@
 
 <h1>Awesome HappyWan Prompts</h1>
 
-<p><b>52 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
+<p><b>53 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
 
 <p><a href="https://github.com/gankun2024/awesome-happywan-prompts"><img src="https://img.shields.io/github/stars/gankun2024/awesome-happywan-prompts?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub stars"></a></p>
 
@@ -33,7 +33,7 @@
 
 ## About
 
-A curated collection of **52 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
+A curated collection of **53 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
 
 Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you want to try it.
 
@@ -57,7 +57,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="#cat1"><img src="assets/covers/thumbs/cat1-cinematic.jpg" width="400" alt="Cinematic &amp; Multi-shot Storytelling"></a><br><a href="#cat1"><b>Cinematic &amp; Multi-shot Storytelling (18)</b></a></td>
+<td align="center" width="33%"><a href="#cat1"><img src="assets/covers/thumbs/cat1-cinematic.jpg" width="400" alt="Cinematic &amp; Multi-shot Storytelling"></a><br><a href="#cat1"><b>Cinematic &amp; Multi-shot Storytelling (19)</b></a></td>
 <td align="center" width="33%"><a href="#cat2"><img src="assets/covers/thumbs/cat2-action.jpg" width="400" alt="Action, Creature &amp; Physics"></a><br><a href="#cat2"><b>Action, Creature &amp; Physics (10)</b></a></td>
 <td align="center" width="33%"><a href="#cat3"><img src="assets/covers/thumbs/cat3-dance.jpg" width="400" alt="Character, Dance &amp; Music Video"></a><br><a href="#cat3"><b>Character, Dance &amp; Music Video (2)</b></a></td>
 </tr>
@@ -69,9 +69,9 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 </table>
 
 <details>
-<summary>All 52 prompts</summary>
+<summary>All 53 prompts</summary>
 
-**Cinematic & Multi-shot Storytelling** (18)
+**Cinematic & Multi-shot Storytelling** (19)
 
 - [1. Post-Apocalyptic Gate Standoff (9 shots, 30s)](#p01)
 - [2. The Fox Cub and the Polar Bear (timeline story)](#p02)
@@ -91,6 +91,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 - [16. Wedding Opening: Three Shots, First Meeting to Wedding Day](#p16)
 - [51. Death Stays for Dinner: Grandma and the Reaper (15 shots, 23s)](#p51)
 - [52. Military Thriller and Family Drama (45s, one prompt)](#p52)
+- [53. NYC Holiday Bistro Rom-Com: Hiding from a Blind Date (45s)](#p53)
 
 **Action, Creature & Physics** (10)
 
@@ -149,11 +150,11 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 
 <br>
 
-## All 52 at a glance
+## All 53 at a glance
 
 Tap any thumbnail to jump to its prompt, or use the small link under it to try that prompt on Cuty AI.
 
-### Cinematic & Multi-shot Storytelling (18)
+### Cinematic & Multi-shot Storytelling (19)
 
 <table>
 <tr>
@@ -183,6 +184,7 @@ Tap any thumbnail to jump to its prompt, or use the small link under it to try t
 <tr>
 <td align="center" width="25%"><a href="#p51"><img src="assets/thumbs/p51.jpg" width="220" alt="Death Stays for Dinner: Grandma and the Reaper (15 shots, 23s)"></a><br><a href="#p51"><sub><b>#51 Death Stays for Dinner: Grandma and the Reaper (15 shots, 23s)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p51">Try on Cuty AI</a></sub></td>
 <td align="center" width="25%"><a href="#p52"><img src="assets/thumbs/p52.jpg" width="220" alt="Military Thriller and Family Drama (45s, one prompt)"></a><br><a href="#p52"><sub><b>#52 Military Thriller and Family Drama (45s, one prompt)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p52">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p53"><img src="assets/thumbs/p53.jpg" width="220" alt="NYC Holiday Bistro Rom-Com: Hiding from a Blind Date (45s)"></a><br><a href="#p53"><sub><b>#53 NYC Holiday Bistro Rom-Com: Hiding from a Blind Date (45s)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p53">Try on Cuty AI</a></sub></td>
 </tr>
 </table>
 
@@ -1366,6 +1368,48 @@ The final audience reaction should be emotional silence, not excitement alone.
 </details>
 
 <p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p52"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p53"></a>
+
+### 53. NYC Holiday Bistro Rom-Com: Hiding from a Blind Date (45s)
+
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 45s, 16:9. Five timed shots in a 35mm romantic-comedy look with whip-pans and no on-screen text.  
+**On X:** ♥ 2 · ↻ 0 · 🔖 1 · 👁 164
+
+<p align="center"><img src="assets/gifs/p53.gif" width="360" alt="NYC Holiday Bistro Rom-Com: Hiding from a Blind Date (45s) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@bmx_ai13</code> on X, 2026-12-12</sub></p>
+
+```text
+Cinematic 35mm film, fast-paced romantic comedy scene set inside a cozy, upscale New York City bistro overlooking a snowy Fifth Avenue street during the holiday season, warm golden interior lighting contrasting with cool winter daylight outside the tall windows, glowing bokeh Christmas tree lights in the background, dynamic handheld camera with energetic whip-pans and shallow depth of field, completely clean frame with no text, no subtitles, no watermarks, and no brand logos.
+
+[0:00–0:08] Medium wide shot as a glamorous young American woman in her mid-20s with sleek platinum-blonde hair, red lipstick, and a tailored red sequined tweed mini-suit rushes into the café and slides urgently into a velvet armchair across from an unsuspecting handsome American man in his late 20s with tousled dark hair, silver hoop earring, and a cozy brown bouclé cardigan. She places a dark burgundy structured leather handbag on the white tablecloth and leans in with an anxious, pleading expression, whispering rapidly to him. Fast whip-pan to the man holding a porcelain espresso cup beside a garnished pink cocktail; he raises an eyebrow with an amused, charming smirk and responds playfully.
+...
+```
+
+<details>
+<summary>Show full prompt (479 words)</summary>
+
+```text
+Cinematic 35mm film, fast-paced romantic comedy scene set inside a cozy, upscale New York City bistro overlooking a snowy Fifth Avenue street during the holiday season, warm golden interior lighting contrasting with cool winter daylight outside the tall windows, glowing bokeh Christmas tree lights in the background, dynamic handheld camera with energetic whip-pans and shallow depth of field, completely clean frame with no text, no subtitles, no watermarks, and no brand logos.
+
+[0:00–0:08] Medium wide shot as a glamorous young American woman in her mid-20s with sleek platinum-blonde hair, red lipstick, and a tailored red sequined tweed mini-suit rushes into the café and slides urgently into a velvet armchair across from an unsuspecting handsome American man in his late 20s with tousled dark hair, silver hoop earring, and a cozy brown bouclé cardigan. She places a dark burgundy structured leather handbag on the white tablecloth and leans in with an anxious, pleading expression, whispering rapidly to him. Fast whip-pan to the man holding a porcelain espresso cup beside a garnished pink cocktail; he raises an eyebrow with an amused, charming smirk and responds playfully.
+
+[0:08–0:18] Whip-pan back to the blonde woman glancing nervously over her shoulder toward the café entrance before turning back to him, gesturing dramatically as she explains her predicament. Whip-pan to the man setting his cup down with a warm, intrigued smile, leaning forward to ask a question. Cut back to the woman leaning across the table, eyes darting toward the snowy Manhattan window as she describes something specific.
+
+[0:18–0:28] Cut to a medium shot of the man smiling knowingly as a sharp-dressed waiter in a classic white tuxedo jacket and black bow tie approaches from behind, holding a single long-stemmed vibrant red rose. The waiter politely hands the rose to the man. Close-up rack focus on the man’s hand placing the red rose onto the crisp white tablecloth in the foreground. Fast whip-pan to a close-up of the woman’s face as her eyes widen and her jaw drops in stunned, comedic realization.
+
+[0:28–0:37] Whip-pan back to the man smoothly picking up the red rose and extending it across the table toward her with a confident, teasing grin. Cut to a wider side-profile two-shot framed against the large window with soft snow falling over classic New York brownstones and yellow cabs blurred outside; the woman bursts into an embarrassed, delighted laugh, covering her face briefly before tucking her hair behind her ear while he leans in, charming her.
+
+[0:37–0:45] Close-up on the woman smiling playfully with a confident, flirty expression; she raises both hands to form a cute heart shape with her fingers over the table. Final whip-pan to a close-up of the man’s face framed behind the softly blurred red rose in the foreground; he laughs warmly with genuine affection, nodding enthusiastically as the camera holds on his joyful expression in soft golden holiday light.
+```
+
+</details>
+
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p53"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
 
 ---
 
@@ -2887,7 +2931,7 @@ All prompts and preview videos belong to their original creators and are shared 
 
 **Guides and sources:** fal (official model guide), Runway (official HappyWan prompt pack), each::labs (Eftal Yurtseven), Flixly Team, happywan.run (third-party guide)
 
-**X creators:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`
+**X creators:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`
 
 **Machine-readable index:** [sources.csv](sources.csv)
 

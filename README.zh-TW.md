@@ -6,7 +6,7 @@
 
 <h1>Awesome HappyWan Prompts</h1>
 
-<p><b>52 條可直接複製的 HappyWan 提示詞：文生影片、參考生影片、多鏡頭敘事。</b></p>
+<p><b>53 條可直接複製的 HappyWan 提示詞：文生影片、參考生影片、多鏡頭敘事。</b></p>
 
 <p><a href="https://github.com/gankun2024/awesome-happywan-prompts"><img src="https://img.shields.io/github/stars/gankun2024/awesome-happywan-prompts?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub stars"></a></p>
 
@@ -33,7 +33,7 @@
 
 ## 簡介
 
-這是一份精選的 **HappyWan 提示詞合集**，共 52 條，覆蓋 **AI 影片提示詞**的主要玩法：**文生影片（text-to-video）**、**參考生影片（reference-to-video）**、圖生影片和**多鏡頭（multi-shot）**敘事。提示詞來自創作者的帖子和提示詞指南，收集於 HappyWan 上線後的頭幾天（2026-12-05 至 12-12），每條都對照原文核對並署名。很多條目附有創作者影片的迴圈預覽。
+這是一份精選的 **HappyWan 提示詞合集**，共 53 條，覆蓋 **AI 影片提示詞**的主要玩法：**文生影片（text-to-video）**、**參考生影片（reference-to-video）**、圖生影片和**多鏡頭（multi-shot）**敘事。提示詞來自創作者的帖子和提示詞指南，收集於 HappyWan 上線後的頭幾天（2026-12-05 至 12-12），每條都對照原文核對並署名。很多條目附有創作者影片的迴圈預覽。
 
 覺得有用的話，點個 Star 收藏，需要時隨時回來複製。想直接動手，就用下面的按鈕在 Cuty AI 上跑。
 
@@ -57,7 +57,7 @@
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="#cat1"><img src="assets/covers/thumbs/cat1-cinematic.jpg" width="400" alt="電影感與多鏡頭敘事"></a><br><a href="#cat1"><b>電影感與多鏡頭敘事 (18)</b></a></td>
+<td align="center" width="33%"><a href="#cat1"><img src="assets/covers/thumbs/cat1-cinematic.jpg" width="400" alt="電影感與多鏡頭敘事"></a><br><a href="#cat1"><b>電影感與多鏡頭敘事 (19)</b></a></td>
 <td align="center" width="33%"><a href="#cat2"><img src="assets/covers/thumbs/cat2-action.jpg" width="400" alt="動作、生物與物理"></a><br><a href="#cat2"><b>動作、生物與物理 (10)</b></a></td>
 <td align="center" width="33%"><a href="#cat3"><img src="assets/covers/thumbs/cat3-dance.jpg" width="400" alt="角色、舞蹈與音樂 MV"></a><br><a href="#cat3"><b>角色、舞蹈與音樂 MV (2)</b></a></td>
 </tr>
@@ -69,9 +69,9 @@
 </table>
 
 <details>
-<summary>全部 52 條提示詞</summary>
+<summary>全部 53 條提示詞</summary>
 
-**電影感與多鏡頭敘事** (18)
+**電影感與多鏡頭敘事** (19)
 
 - [1. 末日營地大門對峙（9 個鏡頭，30 秒）](#p01)
 - [2. 小狐狸與北極熊（時間軸故事）](#p02)
@@ -91,6 +91,7 @@
 - [16. 婚禮開場：三個鏡頭，從初遇到婚禮當天](#p16)
 - [51. 死神留下吃晚飯：外婆與死神（15 個鏡頭，23 秒）](#p51)
 - [52. 軍事驚悚與家庭情感劇（45 秒，一條提示詞）](#p52)
+- [53. 紐約聖誕小酒館愛情喜劇：躲相親（45 秒）](#p53)
 
 **動作、生物與物理** (10)
 
@@ -149,11 +150,11 @@
 
 <br>
 
-## 52 條一覽
+## 53 條一覽
 
 點擊縮圖跳轉到對應提示詞，也可以點下方小連結直接在 Cuty AI 上試這條提示詞。
 
-### 電影感與多鏡頭敘事 (18)
+### 電影感與多鏡頭敘事 (19)
 
 <table>
 <tr>
@@ -183,6 +184,7 @@
 <tr>
 <td align="center" width="25%"><a href="#p51"><img src="assets/thumbs/p51.jpg" width="220" alt="死神留下吃晚飯：外婆與死神（15 個鏡頭，23 秒）"></a><br><a href="#p51"><sub><b>#51 死神留下吃晚飯：外婆與死神（15 個鏡頭，23 秒）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p51&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
 <td align="center" width="25%"><a href="#p52"><img src="assets/thumbs/p52.jpg" width="220" alt="軍事驚悚與家庭情感劇（45 秒，一條提示詞）"></a><br><a href="#p52"><sub><b>#52 軍事驚悚與家庭情感劇（45 秒，一條提示詞）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p52&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
+<td align="center" width="25%"><a href="#p53"><img src="assets/thumbs/p53.jpg" width="220" alt="紐約聖誕小酒館愛情喜劇：躲相親（45 秒）"></a><br><a href="#p53"><sub><b>#53 紐約聖誕小酒館愛情喜劇：躲相親（45 秒）</b></sub></a><br><sub><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p53&utm_term=zh-TW">在 Cuty AI 上試</a></sub></td>
 </tr>
 </table>
 
@@ -1366,6 +1368,48 @@ The final audience reaction should be emotional silence, not excitement alone.
 </details>
 
 <p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p52&utm_term=zh-TW"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上試這條提示詞"></a></p>
+
+---
+
+<a id="p53"></a>
+
+### 53. 紐約聖誕小酒館愛情喜劇：躲相親（45 秒）
+
+**類型：** 文生影片 · **輸入：** 僅文字
+
+**備註：** 45 秒，16:9。五個帶時間點的鏡頭，35mm 愛情喜劇質感，帶快速甩鏡，畫面無文字。  
+**X 資料：** ♥ 2 · ↻ 0 · 🔖 1 · 👁 164
+
+<p align="center"><img src="assets/gifs/p53.gif" width="360" alt="紐約聖誕小酒館愛情喜劇：躲相親（45 秒）"></p>
+<p align="center"><sub>影片與提示詞來自 X 上的 <code>@bmx_ai13</code>，2026-12-12</sub></p>
+
+```text
+Cinematic 35mm film, fast-paced romantic comedy scene set inside a cozy, upscale New York City bistro overlooking a snowy Fifth Avenue street during the holiday season, warm golden interior lighting contrasting with cool winter daylight outside the tall windows, glowing bokeh Christmas tree lights in the background, dynamic handheld camera with energetic whip-pans and shallow depth of field, completely clean frame with no text, no subtitles, no watermarks, and no brand logos.
+
+[0:00–0:08] Medium wide shot as a glamorous young American woman in her mid-20s with sleek platinum-blonde hair, red lipstick, and a tailored red sequined tweed mini-suit rushes into the café and slides urgently into a velvet armchair across from an unsuspecting handsome American man in his late 20s with tousled dark hair, silver hoop earring, and a cozy brown bouclé cardigan. She places a dark burgundy structured leather handbag on the white tablecloth and leans in with an anxious, pleading expression, whispering rapidly to him. Fast whip-pan to the man holding a porcelain espresso cup beside a garnished pink cocktail; he raises an eyebrow with an amused, charming smirk and responds playfully.
+...
+```
+
+<details>
+<summary>展開完整提示詞（479 詞）</summary>
+
+```text
+Cinematic 35mm film, fast-paced romantic comedy scene set inside a cozy, upscale New York City bistro overlooking a snowy Fifth Avenue street during the holiday season, warm golden interior lighting contrasting with cool winter daylight outside the tall windows, glowing bokeh Christmas tree lights in the background, dynamic handheld camera with energetic whip-pans and shallow depth of field, completely clean frame with no text, no subtitles, no watermarks, and no brand logos.
+
+[0:00–0:08] Medium wide shot as a glamorous young American woman in her mid-20s with sleek platinum-blonde hair, red lipstick, and a tailored red sequined tweed mini-suit rushes into the café and slides urgently into a velvet armchair across from an unsuspecting handsome American man in his late 20s with tousled dark hair, silver hoop earring, and a cozy brown bouclé cardigan. She places a dark burgundy structured leather handbag on the white tablecloth and leans in with an anxious, pleading expression, whispering rapidly to him. Fast whip-pan to the man holding a porcelain espresso cup beside a garnished pink cocktail; he raises an eyebrow with an amused, charming smirk and responds playfully.
+
+[0:08–0:18] Whip-pan back to the blonde woman glancing nervously over her shoulder toward the café entrance before turning back to him, gesturing dramatically as she explains her predicament. Whip-pan to the man setting his cup down with a warm, intrigued smile, leaning forward to ask a question. Cut back to the woman leaning across the table, eyes darting toward the snowy Manhattan window as she describes something specific.
+
+[0:18–0:28] Cut to a medium shot of the man smiling knowingly as a sharp-dressed waiter in a classic white tuxedo jacket and black bow tie approaches from behind, holding a single long-stemmed vibrant red rose. The waiter politely hands the rose to the man. Close-up rack focus on the man’s hand placing the red rose onto the crisp white tablecloth in the foreground. Fast whip-pan to a close-up of the woman’s face as her eyes widen and her jaw drops in stunned, comedic realization.
+
+[0:28–0:37] Whip-pan back to the man smoothly picking up the red rose and extending it across the table toward her with a confident, teasing grin. Cut to a wider side-profile two-shot framed against the large window with soft snow falling over classic New York brownstones and yellow cabs blurred outside; the woman bursts into an embarrassed, delighted laugh, covering her face briefly before tucking her hair behind her ear while he leans in, charming her.
+
+[0:37–0:45] Close-up on the woman smiling playfully with a confident, flirty expression; she raises both hands to form a cute heart shape with her fingers over the table. Final whip-pan to a close-up of the man’s face framed behind the softly blurred red rose in the foreground; he laughs warmly with genuine affection, nodding enthusiastically as the camera holds on his joyful expression in soft golden holiday light.
+```
+
+</details>
+
+<p align="center"><a href="https://www.cuty.ai/zh-CN/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p53&utm_term=zh-TW"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8_Cuty_AI_%E4%B8%8A%E8%AF%95%E8%BF%99%E6%9D%A1%E6%8F%90%E7%A4%BA%E8%AF%8D-7C3AED?style=flat-square" alt="▶ 在 Cuty AI 上試這條提示詞"></a></p>
 
 ---
 
@@ -2887,7 +2931,7 @@ A heartwarming hand-drawn animated short film in which a girl helps a drenched l
 
 **指南與來源:** fal (official model guide), Runway (official HappyWan prompt pack), each::labs (Eftal Yurtseven), Flixly Team, happywan.run (third-party guide)
 
-**X 創作者:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`
+**X 創作者:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`, `@bmx_ai13`
 
 **機器可讀索引:** [sources.csv](sources.csv)
 
