@@ -6,7 +6,7 @@
 
 <h1>Awesome HappyWan Prompts</h1>
 
-<p><b>51 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
+<p><b>52 copy-ready HappyWan prompts for AI video: text-to-video, reference-to-video and multi-shot storytelling.</b></p>
 
 <p><a href="https://github.com/gankun2024/awesome-happywan-prompts"><img src="https://img.shields.io/github/stars/gankun2024/awesome-happywan-prompts?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub stars"></a></p>
 
@@ -33,7 +33,7 @@
 
 ## About
 
-A curated collection of **51 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
+A curated collection of **52 HappyWan prompts** covering the main ways to use **AI video prompts**: **text-to-video**, **reference-to-video**, image-to-video and **multi-shot** storytelling. The prompts come from creators' posts and prompt guides in the first days after HappyWan launched (Dec 5-12, 2026). Each one was checked against its original text and credited to its author. Many entries include a short looping preview of the creator's video.
 
 Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you want to try it.
 
@@ -57,7 +57,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="#cat1"><img src="assets/covers/thumbs/cat1-cinematic.jpg" width="400" alt="Cinematic &amp; Multi-shot Storytelling"></a><br><a href="#cat1"><b>Cinematic &amp; Multi-shot Storytelling (17)</b></a></td>
+<td align="center" width="33%"><a href="#cat1"><img src="assets/covers/thumbs/cat1-cinematic.jpg" width="400" alt="Cinematic &amp; Multi-shot Storytelling"></a><br><a href="#cat1"><b>Cinematic &amp; Multi-shot Storytelling (18)</b></a></td>
 <td align="center" width="33%"><a href="#cat2"><img src="assets/covers/thumbs/cat2-action.jpg" width="400" alt="Action, Creature &amp; Physics"></a><br><a href="#cat2"><b>Action, Creature &amp; Physics (10)</b></a></td>
 <td align="center" width="33%"><a href="#cat3"><img src="assets/covers/thumbs/cat3-dance.jpg" width="400" alt="Character, Dance &amp; Music Video"></a><br><a href="#cat3"><b>Character, Dance &amp; Music Video (2)</b></a></td>
 </tr>
@@ -69,9 +69,9 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 </table>
 
 <details>
-<summary>All 51 prompts</summary>
+<summary>All 52 prompts</summary>
 
-**Cinematic & Multi-shot Storytelling** (17)
+**Cinematic & Multi-shot Storytelling** (18)
 
 - [1. Post-Apocalyptic Gate Standoff (9 shots, 30s)](#p01)
 - [2. The Fox Cub and the Polar Bear (timeline story)](#p02)
@@ -90,6 +90,7 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 - [15. Old Village at Dawn (21:9 drone)](#p15)
 - [16. Wedding Opening: Three Shots, First Meeting to Wedding Day](#p16)
 - [51. Death Stays for Dinner: Grandma and the Reaper (15 shots, 23s)](#p51)
+- [52. Military Thriller and Family Drama (45s, one prompt)](#p52)
 
 **Action, Creature & Physics** (10)
 
@@ -148,11 +149,11 @@ Star the repo to keep the list handy, and run any prompt on Cuty AI whenever you
 
 <br>
 
-## All 51 at a glance
+## All 52 at a glance
 
 Tap any thumbnail to jump to its prompt, or use the small link under it to try that prompt on Cuty AI.
 
-### Cinematic & Multi-shot Storytelling (17)
+### Cinematic & Multi-shot Storytelling (18)
 
 <table>
 <tr>
@@ -181,6 +182,7 @@ Tap any thumbnail to jump to its prompt, or use the small link under it to try t
 </tr>
 <tr>
 <td align="center" width="25%"><a href="#p51"><img src="assets/thumbs/p51.jpg" width="220" alt="Death Stays for Dinner: Grandma and the Reaper (15 shots, 23s)"></a><br><a href="#p51"><sub><b>#51 Death Stays for Dinner: Grandma and the Reaper (15 shots, 23s)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p51">Try on Cuty AI</a></sub></td>
+<td align="center" width="25%"><a href="#p52"><img src="assets/thumbs/p52.jpg" width="220" alt="Military Thriller and Family Drama (45s, one prompt)"></a><br><a href="#p52"><sub><b>#52 Military Thriller and Family Drama (45s, one prompt)</b></sub></a><br><sub><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p52">Try on Cuty AI</a></sub></td>
 </tr>
 </table>
 
@@ -1093,6 +1095,277 @@ AVOID: any third person, glasses on the grandma, a white curled bob haircut, red
 </details>
 
 <p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p51"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
+
+---
+
+<a id="p52"></a>
+
+### 52. Military Thriller and Family Drama (45s, one prompt)
+
+**Type:** Text-to-Video · **Inputs:** Text only
+
+**Notes:** 45s, 16:9. Eight numbered scenes, plus lock sections for look, characters, performance, props and audio, and a closing list of negative requirements.  
+**On X:** ♥ 28 · ↻ 9 · 🔖 3 · 👁 1.5K
+
+<p align="center"><img src="assets/gifs/p52.gif" width="400" alt="Military Thriller and Family Drama (45s, one prompt) preview"></p>
+<p align="center"><sub>Video &amp; prompt by <code>@thatguy_cyrix</code> on X, 2026-12-11</sub></p>
+
+```text
+Generate exactly 45 seconds of ultra-photorealistic live-action military geopolitical thriller and emotional family drama. Premium Hollywood feature-film production quality, sophisticated Netflix thriller cinematography, realistic human performances and precise cinematic editing.
+
+This is a finished movie sequence, not a promotional montage or AI demonstration.
+
+VISUAL MASTER LOCK
+
+ARRI Alexa 35 aesthetic, cinematic anamorphic lenses, realistic skin pores, subtle 35mm film grain, natural motion blur, physically believable lighting, deep cinematic shadows, realistic depth of field and restrained color grading.
+
+Military command center: cold steel-blue and teal lighting with controlled red emergency illumination.
+
+Presidential situation room: dark walnut interiors, warm tungsten lighting, formal atmosphere.
+...
+```
+
+<details>
+<summary>Show full prompt (1,079 words)</summary>
+
+```text
+Generate exactly 45 seconds of ultra-photorealistic live-action military geopolitical thriller and emotional family drama. Premium Hollywood feature-film production quality, sophisticated Netflix thriller cinematography, realistic human performances and precise cinematic editing.
+
+This is a finished movie sequence, not a promotional montage or AI demonstration.
+
+VISUAL MASTER LOCK
+
+ARRI Alexa 35 aesthetic, cinematic anamorphic lenses, realistic skin pores, subtle 35mm film grain, natural motion blur, physically believable lighting, deep cinematic shadows, realistic depth of field and restrained color grading.
+
+Military command center: cold steel-blue and teal lighting with controlled red emergency illumination.
+
+Presidential situation room: dark walnut interiors, warm tungsten lighting, formal atmosphere.
+
+Family apartment: intimate amber bedside lighting, peaceful coastal city skyline at midnight.
+
+Exterior: dark ocean, dramatic storm clouds, atmospheric moonlight.
+
+Maintain consistent facial identities, hairstyles, ages, uniforms, clothing and props throughout.
+
+CHARACTER LOCK
+
+C1 — Captain Elizabeth Hayes: 34-year-old female military intelligence officer, dark brown hair in a neat low military bun, blue-grey eyes, defined cheekbones, olive-green uniform, simple gold wedding ring on left ring finger. Restrained, disciplined, emotionally vulnerable.
+
+C2 — General Richard Mitchell: 58-year-old military commander, short silver-grey hair, weathered clean-shaven face, dark olive-green senior officer uniform. Calm, authoritative, never screams.
+
+C3 — President James Bennett: fictional 62-year-old president, swept-back silver-grey hair, navy suit, white shirt, burgundy tie. Quiet presidential authority.
+
+C4 — Daniel Hayes: 36-year-old husband and father, chestnut-brown hair, light stubble, charcoal-grey knitted sweater, gold wedding ring.
+
+C5 — Oliver Hayes: innocent six-year-old boy, tousled chestnut-brown hair, blue-grey eyes, navy-blue star-patterned pajamas, worn brown teddy bear.
+
+SCENE 01 — THE WARNING
+00:00–00:04
+
+Begin with an extreme cinematic close-up of a military operator's eyes reflecting a sudden red warning.
+
+Rapid controlled camera pullback reveals the enormous underground military command center. Emergency alarms activate. Officers react with disciplined urgency.
+
+OPERATOR:
+"General! Incoming hostile missile!"
+
+Hard cut toward General Mitchell and Elizabeth.
+
+SCENE 02 — THE HUMAN COST
+00:04–00:09
+
+Medium close-up of General Mitchell and Elizabeth beside the illuminated command table.
+
+A fictional coastal city is highlighted on the display.
+
+GENERAL, calmly:
+"Projected casualties?"
+
+Elizabeth recognizes the threatened city. Her expression subtly changes.
+
+ELIZABETH:
+"Two hundred thousand, sir."
+
+Insert a brief macro shot of Elizabeth nervously turning her gold wedding ring with her thumb.
+
+She immediately regains her professional composure.
+
+SCENE 03 — PRESIDENTIAL AUTHORIZATION
+00:09–00:16
+
+General Mitchell holds a black secure telephone handset against his ear.
+
+GENERAL:
+"Mr. President, two hundred thousand lives are at risk."
+
+Hard cut to President Bennett physically holding the matching secure telephone handset against his ear inside the presidential situation room.
+
+Silent advisers watch him.
+
+PRESIDENT:
+"Can we stop it?"
+
+GENERAL, through telephone:
+"One chance, sir."
+
+The President pauses briefly.
+
+PRESIDENT:
+"Do it."
+
+His delivery is quiet, decisive and burdened with responsibility.
+
+SCENE 04 — EVERYTHING SHE LOVES
+00:16–00:20
+
+Hard cut to the peaceful family apartment.
+
+Brief close-up of a framed family photograph showing Elizabeth, Daniel and Oliver smiling together.
+
+Daniel gently tucks Oliver into bed. Oliver hugs his brown teddy bear.
+
+OLIVER:
+"When's Mommy coming home?"
+
+A modern black smartphone vibrates on the bedside table.
+
+Daniel picks it up.
+
+SCENE 05 — THE UNSPOKEN GOODBYE
+00:20–00:29
+
+Elizabeth stands slightly away from the other officers, holding a modern black smartphone against her ear.
+
+DANIEL, through phone:
+"Hey, honey. Everything okay?"
+
+Elizabeth struggles to control her breathing.
+
+ELIZABETH:
+"Put Oliver on. Please."
+
+Cut to Daniel's concerned expression as he hands the smartphone to Oliver.
+
+Oliver smiles innocently.
+
+OLIVER:
+"Mommy!"
+
+Extreme cinematic close-up of Elizabeth.
+
+She attempts a small smile. Her eyes become watery. Her lower lip trembles subtly.
+
+She cannot disclose classified information to her family.
+
+ELIZABETH, softly and lovingly:
+"I love you, baby."
+
+A single tear forms naturally.
+
+Do not add any other dialogue to Elizabeth's emotional moment.
+
+SCENE 06 — INTERCEPTION
+00:29–00:35
+
+Spectacular wide cinematic shot of the fictional coastal defense facility at midnight.
+
+A defensive interceptor launches in a dramatic burst of orange light and atmospheric smoke.
+
+Cut to the distant night sky above the ocean, showing two luminous objects converging.
+
+A brilliant distant atmospheric flash illuminates the surrounding storm clouds.
+
+The explosion is brief, immense and physically believable, not an oversized gasoline fireball.
+
+Cross-cut to President Bennett and General Mitchell waiting in silence.
+
+SCENE 07 — FALSE RELIEF
+00:35–00:40
+
+Return to the command center.
+
+OPERATOR:
+"Threat neutralized."
+
+GENERAL:
+"Civilian casualties?"
+
+OPERATOR:
+"None confirmed, sir."
+
+The officers visibly relax.
+
+Elizabeth closes her eyes and exhales in relief.
+
+Her smartphone remains against her ear. The call with Oliver has never disconnected.
+
+SCENE 08 — THE QUESTION
+00:40–00:45
+
+Emergency alarms suddenly return.
+
+Red emergency lighting washes across Elizabeth's face.
+
+OPERATOR:
+"General! Multiple incoming threats!"
+
+All background music stops immediately.
+
+Slow cinematic push toward Elizabeth's face as her expression changes from relief to silent dread.
+
+OLIVER, innocently through the connected phone:
+"Mommy... will you be home for breakfast?"
+
+Elizabeth's lips part slightly. She cannot answer.
+
+Hold her expression briefly.
+
+Hard cut to complete black before the end of the 45-second sequence.
+
+No additional dialogue.
+
+PERFORMANCE LOCK
+
+Elizabeth is a highly trained military officer suppressing her maternal fear. Her emotional performance relies on microexpressions, shallow breathing, trembling lips and watery eyes. Never exaggerated crying or theatrical panic.
+
+Daniel remains unaware of the classified threat but senses that something is wrong.
+
+Oliver remains cheerful, affectionate and innocent.
+
+The General and President remain composed.
+
+PROP CONTINUITY LOCK
+
+Elizabeth and Daniel use modern black smartphones for the family call.
+
+The General and President use secure black telephone handsets for their official conversation.
+
+Elizabeth keeps her smartphone against her ear from the family conversation until the final cut.
+
+Oliver retains his teddy bear and navy-blue star-patterned pajamas.
+
+Elizabeth's wedding ring remains on her left ring finger.
+
+AUDIO LOCK
+
+Distinct natural American English voices. Correct speaker attribution. Accurate lip synchronization. Realistic telephone voice filtering. Subtle military radio chatter. Controlled emergency alarms. Deep orchestral tension. Intimate emotional underscoring during the family scenes.
+
+Prioritize dialogue intelligibility above all music and effects.
+
+Remove music entirely during Oliver's final question.
+
+NEGATIVE REQUIREMENTS
+
+No narration. No face morphing. No character substitutions. No wardrobe changes. No duplicated principal characters. No misplaced props. No exaggerated acting. No shouting from the General. No random dialogue. No unnecessary camera shake. No cross-dissolves. No futuristic holograms. No video game appearance. No artificial skin smoothing. No visible civilian injuries. No city destruction. No subtitles. No logos. No watermarks.
+
+Preserve the exact emotional storyline and chronological scene order. The family relationship must remain the emotional centerpiece of the film.
+
+The final audience reaction should be emotional silence, not excitement alone.
+```
+
+</details>
+
+<p align="center"><a href="https://www.cuty.ai/studio/video/happy-wan?utm_source=github&utm_medium=awesome-happywan-prompts&utm_campaign=happywan&utm_content=p52"><img src="https://img.shields.io/badge/%E2%96%B6_Try_this_prompt_on_Cuty_AI-7C3AED?style=flat-square" alt="▶ Try this prompt on Cuty AI"></a></p>
 
 ---
 
@@ -2614,7 +2887,7 @@ All prompts and preview videos belong to their original creators and are shared 
 
 **Guides and sources:** fal (official model guide), Runway (official HappyWan prompt pack), each::labs (Eftal Yurtseven), Flixly Team, happywan.run (third-party guide)
 
-**X creators:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`
+**X creators:** `@doctorwasif`, `@NoOneIsHere2603`, `@machina9000`, `@Kiber_Alla`, `@khangnguyen_ai`, `@Ottermind_ai`, `@aru_ai_sns`, `@MadMax_Series`, `@spiritform`, `@EccentrismArt`, `@ivanka_humeniuk`, `@tarumainfo`, `@manibuildsAI`, `@blackbear_room`, `@dantedelao89`, `@Voxyz_ai`, `@hammertime_one`, `@marcusyul`, `@SerJArt7trp`, `@itsPixieVerse`, `@gridzzle`, `@Goodmanprotocol`, `@insmind_com`, `@CHAseUnre`, `@hubert_adjetey`, `@thatguy_cyrix`
 
 **Machine-readable index:** [sources.csv](sources.csv)
 
