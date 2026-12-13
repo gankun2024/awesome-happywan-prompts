@@ -2322,6 +2322,8 @@ Vertical social media ad (like an Instagram Reel). The woman from reference imag
 
 **备注：** 15 秒。每个参考图有编号，各司其职。
 
+<p align="center"><img src="assets/previews/p33.jpg" width="400" alt="角色 + 场景 + 服装（3 张图片参考）"></p>
+<p align="center"><sub>示意图：根据本条提示词的场景生成，并非 HappyWan 的实际输出。</sub></p>
 <p align="center"><sub>提示词来自 each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
@@ -2340,6 +2342,8 @@ The woman in Image 1 walks through the bookshop in Image 2, wearing the coat fro
 
 **备注：** 12 秒。视频 + 音频参考。
 
+<p align="center"><img src="assets/previews/p34.jpg" width="400" alt="借动作不借外观（舞蹈迁移）"></p>
+<p align="center"><sub>示意图：根据本条提示词的场景生成，并非 HappyWan 的实际输出。</sub></p>
 <p align="center"><sub>提示词来自 each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
@@ -2358,6 +2362,8 @@ The robot from Image 1 performs the dance from Video 1, same timing and moves. S
 
 **备注：** 20 秒。
 
+<p align="center"><img src="assets/previews/p35.jpg" width="400" alt="给吉祥物配声音（毛绒狐狸）"></p>
+<p align="center"><sub>示意图：根据本条提示词的场景生成，并非 HappyWan 的实际输出。</sub></p>
 <p align="center"><sub>提示词来自 each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
@@ -2465,6 +2471,8 @@ No cuts, no slow motion, no gentle attachments, no floating assembly, no passive
 **备注：** 45 秒竖屏 9:16，5 个镜头，口型同步的台词。带占位符的模板。  
 **X 数据：** ♥ 112 · ↻ 8 · 🔖 46 · 👁 9K
 
+<p align="center"><img src="assets/previews/p36.jpg" width="400" alt="车内 45 秒 AI 网红口播（5 个镜头）"></p>
+<p align="center"><sub>示意图：根据本条提示词的场景生成，并非 HappyWan 的实际输出。</sub></p>
 <p align="center"><sub>提示词来自 X 上的 <code>@Voxyz_ai</code>，2026-12-08</sub></p>
 
 ```text

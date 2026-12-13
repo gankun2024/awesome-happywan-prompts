@@ -2322,6 +2322,8 @@ Vertical social media ad (like an Instagram Reel). The woman from reference imag
 
 **Notes:** 15s. Each reference gets a number and one job.
 
+<p align="center"><img src="assets/previews/p33.jpg" width="400" alt="Character + Location + Wardrobe (3 image refs)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
@@ -2340,6 +2342,8 @@ The woman in Image 1 walks through the bookshop in Image 2, wearing the coat fro
 
 **Notes:** 12s. Video + audio references.
 
+<p align="center"><img src="assets/previews/p34.jpg" width="400" alt="Borrow the Motion, Keep the Look (dance transfer)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
@@ -2358,6 +2362,8 @@ The robot from Image 1 performs the dance from Video 1, same timing and moves. S
 
 **Notes:** 20s.
 
+<p align="center"><img src="assets/previews/p35.jpg" width="400" alt="A Voice for the Mascot (plush fox)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by each::labs (Eftal Yurtseven)</sub></p>
 
 ```text
@@ -2465,6 +2471,8 @@ No cuts, no slow motion, no gentle attachments, no floating assembly, no passive
 **Notes:** 45s vertical 9:16, five shots, lip-synced script. Template with placeholders.  
 **On X:** ♥ 112 · ↻ 8 · 🔖 46 · 👁 9K
 
+<p align="center"><img src="assets/previews/p36.jpg" width="400" alt="45s Talking AI Influencer in a Car (5 shots)"></p>
+<p align="center"><sub>Illustration generated from this entry's prompt. Not HappyWan output.</sub></p>
 <p align="center"><sub>Prompt by <code>@Voxyz_ai</code> on X, 2026-12-08</sub></p>
 
 ```text
